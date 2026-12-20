@@ -17,8 +17,8 @@ export default function Home() {
           <Link href="/account" className="text-xs font-semibold uppercase tracking-widest text-dim hover:text-paper">Your account</Link>
         </div>
 
-        <h1 className="mt-10 font-display text-[clamp(34px,9vw,56px)] font-extrabold italic uppercase leading-[0.95] tracking-tight">
-          Know the workout.<br />Know your number.<br />Beat it.
+        <h1 className="mt-8 font-display text-[clamp(22px,5.6vw,34px)] font-extrabold italic uppercase leading-[1.05] tracking-tight">
+          Know the workout. Know your number. Beat it.
         </h1>
         <p className="mt-4 max-w-[56ch] text-[17px] leading-relaxed text-dim">
           Every Open workout since 2011, with your scores beside them.
@@ -40,6 +40,27 @@ export default function Home() {
           />
         </div>
         )}
+
+        <div className="mt-6 grid gap-3 sm:grid-cols-2">
+          <div className="rounded-md border border-line p-4">
+            <p className="text-xs font-semibold uppercase tracking-widest text-dim">Free, always</p>
+            <ul className="mt-2 grid gap-1 text-sm text-dim">
+              <li>Search every workout by movement</li>
+              <li>Rx and scaled loads, men&apos;s and women&apos;s</li>
+              <li>Movement standards</li>
+            </ul>
+          </div>
+          <div className="rounded-md border border-paper p-4">
+            <p className="text-xs font-semibold uppercase tracking-widest text-paper">Your 7-day trial adds</p>
+            <ul className="mt-2 grid gap-1 text-sm text-paper">
+              <li>Coaching cues for every movement</li>
+              <li>Pacing and setup tips</li>
+              <li>Three strategies per workout</li>
+              <li>Log scores and see your score to beat</li>
+              <li>The WODVAULT leaderboard</li>
+            </ul>
+          </div>
+        </div>
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <a href="/signup" className="rounded-sm border border-paper bg-paper px-5 py-3 text-sm font-bold text-ink">
