@@ -202,15 +202,16 @@
  },
  "24.3": {
   "standards": [
-   "Thrusters: high elbows, full depth, drive to lockout. Let the bar bounce off the shoulders into the next rep.",
-   "Chest to bar: contact below the collarbone every rep. Short, snappy kip.",
-   "Bar muscle ups: hips to the bar, fast turnover, full lockout on top.",
-   "At 61/43kg, keep the bar close and your chest up. That load punishes a soft front rack."
+   "Thrusters: hip crease below the top of the knee, finish with hips, knees and arms locked and the bar over or behind the middle of your body. No front squat then jerk.",
+   "Chest-to-bar: start from a dead hang, chest clearly touches the bar at or below the collarbone.",
+   "Bar muscle-ups: pass through a dip and lock out with shoulders over the bar. No rolls or uprises.",
+   "The clock keeps running through the 1 minute rest. The bar stays at least 1.5m (5ft) from the pull-up bar. You can use two bars, or have someone change the plates.",
+   "Loads: 43kg then 61kg (95 then 135lb) men, 29kg then 43kg (65 then 95lb) women."
   ],
   "tips": [
    "**The 1 minute rest is on the clock.** Use it to breathe and set up, not to talk yourself out of anything.",
    "**Your tiebreak is the first 5 rounds.** Push that half harder than feels comfortable.",
-   "**Heavy bar loaded before you start.** Don't waste your rest minute changing plates.",
+   "**Use two bars if you can.** Then the rest minute is all yours. If not, get someone to change the plates.",
    "**No bar muscle ups? Part 1 is your score.** Get through it fast, then have a crack at the bar."
   ],
   "strategies": [
@@ -229,26 +230,28 @@
     "who": "10 plus muscle ups and the heavy bar feels light.",
     "plan": "Unbroken part 1, unbroken thrusters in part 2, muscle ups in one or two sets. Well under 15."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "24.2": {
   "standards": [
-   "Row: legs, then lean back, then pull. Hands away first on the return.",
-   "Deadlifts: flat back, bar close, full lockout of hips and knees at the top.",
-   "Double unders: tall posture, small jumps, spin from the wrists.",
-   "The row is metres, not calories. Stop at 300 on the monitor."
+   "Row: start seated with hands off the handle. Reset the monitor to zero every round and stay seated until it reads 300m. Every 10m counts as 1 rep.",
+   "Deadlift: hands outside the knees, no sumo. Finish with hips and knees locked and head and shoulders behind the bar. Don't bounce it.",
+   "Double-unders: rope passes under your feet twice per jump, spinning forwards. Only successful jumps count.",
+   "Load: 83kg (185lb) men, 56kg (125lb) women. No gymnastics grips. No tiebreak."
   ],
   "tips": [
    "**Twenty minutes is a long time.** Pick a row pace you can hold every round and don't chase the monitor.",
-   "**Every metre counts as reps.** So keep moving, even when it's ugly.",
-   "**Off the rower and on to the bar in seconds.** Over 8 to 10 rounds, slow transitions cost you a whole round.",
+   "**Every 10m counts as a rep.** A round is 90 reps. So keep moving, even when it's ugly.",
+   "**Five to seven rounds is a solid score for most people.** About 8 rounds or more puts you near the top 10 percent.",
+   "**Off the rower and on to the bar in seconds.** Slow transitions over 8 rounds cost you most of a round.",
    "**Don't rush the double unders.** Missed reps cost more than a planned break."
   ],
   "strategies": [
    {
     "name": "Steady",
     "who": "Most of you.",
-    "plan": "Steady row, deadlifts unbroken or 5-5, double unders in 25s. Every round about the same time."
+    "plan": "Relaxed row, deadlifts in short sets with short rests, double unders in 25s. Every round about the same time. Aim for 5 to 7 rounds."
    },
    {
     "name": "Negative split",
@@ -258,21 +261,23 @@
    {
     "name": "Send it",
     "who": "Chasing the top of the board.",
-    "plan": "Hard row, unbroken deadlifts and double unders, every round under 2 minutes."
+    "plan": "Row around 1:45 per 500m for men and 1:55 to 2:00 for women, unbroken deadlifts and double unders. The best did 10 to 11 rounds."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "24.1": {
   "standards": [
-   "Dumbbell snatch: dumbbell head touches the floor, hips drive it up, finish with the arm locked out overhead and the dumbbell over the shoulder.",
-   "Lateral burpee over the dumbbell: chest to the floor beside the dumbbell, then a two-foot jump over it sideways.",
-   "Keep your feet in the same place for the snatches so you don't chase the dumbbell.",
-   "Switch arms only when the rep scheme tells you to."
+   "Dumbbell snatch: dumbbell head touches the floor, finish with the arm locked overhead. Each set is done on one arm. Start with whichever arm you like, then switch for the next set.",
+   "Lateral burpee over the dumbbell: chest and thighs to the floor beside the dumbbell, then jump both feet over it sideways.",
+   "Dumbbell: 22.5kg (50lb) men, 15kg (35lb) women."
   ],
   "tips": [
    "**The burpees decide your score, not the dumbbell.** There are 90 of them. Pick a pace you can hold for all 90, not the one that feels good for the first 21.",
+   "**Weaker arm first.** It gets the freshest set. Your strong arm can carry the tired one.",
    "**The 21s are where you stay patient.** Everyone feels great at the start. Push the 9s, not the 21s.",
-   "**Keep the dumbbell where you'll do the burpees.** Extra steps add up when you're cooked."
+   "**Step up out of the burpee if you need to.** It's slower per rep and faster over 90.",
+   "**Around 10 minutes is a realistic target for most people.** The best in the world went just over 6."
   ],
   "strategies": [
    {
@@ -290,7 +295,8 @@
     "who": "Fit and fearless.",
     "plan": "Unbroken snatches, quick burpees from rep one. Hang on through the 15s and empty the tank on the 9s."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "22.3": {
   "standards": [
