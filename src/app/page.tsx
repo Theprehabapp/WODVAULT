@@ -16,7 +16,7 @@ export default function Home() {
           WOD<span className="text-transparent [-webkit-text-stroke:1.3px_var(--paper)]">VAULT</span>
         </div>
 
-        <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.3em] text-gold">Every Open workout, {first} to {last}</p>
+        <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.3em] text-dim">Every Open workout, {first} to {last}</p>
         <h1 className="mt-3 font-display text-[clamp(34px,9vw,56px)] font-extrabold italic uppercase leading-[0.95] tracking-tight">
           Know the workout.<br />Know your number.<br />Beat it.
         </h1>
@@ -43,7 +43,7 @@ export default function Home() {
         )}
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
-          <a href="/signup" className="rounded-md border border-gold bg-gold px-5 py-3 text-xs font-bold uppercase tracking-[0.15em] text-ink">
+          <a href="/signup" className="rounded-md border border-paper bg-paper px-5 py-3 text-xs font-bold uppercase tracking-[0.15em] text-ink">
             Create your free account
           </a>
           <a href="#archive" className="rounded-md border border-line px-5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-dim hover:text-paper">

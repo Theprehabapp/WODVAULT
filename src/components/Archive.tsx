@@ -90,7 +90,7 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
               {showYear && (
                 <h2 className="pt-6 pb-2 font-display text-2xl font-extrabold italic tracking-tight text-line-2">{w.y}</h2>
               )}
-              <div className={`relative mb-2 overflow-hidden rounded-lg border bg-surface ${open ? "border-line-2 shadow-[inset_2px_0_0_var(--gold)]" : "border-line"}`}>
+              <div className={`relative mb-2 overflow-hidden rounded-lg border bg-surface ${open ? "border-line-2 shadow-[inset_2px_0_0_var(--paper)]" : "border-line"}`}>
                 <button
                   type="button"
                   aria-expanded={open}
@@ -110,7 +110,7 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
                   type="button"
                   aria-label={`${saved[w.c] ? "Unsave" : "Save"} ${w.c}`}
                   onClick={() => toggleSaved(w.c)}
-                  className={`absolute top-3.5 right-2 p-1 text-lg leading-none ${saved[w.c] ? "text-gold" : "text-line-2"}`}
+                  className={`absolute top-3.5 right-2 p-1 text-lg leading-none ${saved[w.c] ? "text-paper" : "text-line-2"}`}
                 >
                   {saved[w.c] ? "★" : "☆"}
                 </button>

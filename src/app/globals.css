@@ -8,7 +8,6 @@
   --line-2: #44444b;
   --paper: #f4f2ee;
   --dim: #9a9aa2;
-  --gold: #f2c230;
   --warn: #e4572e;
   color-scheme: dark;
 }
@@ -21,7 +20,6 @@
   --color-line-2: var(--line-2);
   --color-paper: var(--paper);
   --color-dim: var(--dim);
-  --color-gold: var(--gold);
   --color-warn: var(--warn);
   --font-display: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
   --font-sans: var(--font-barlow), -apple-system, BlinkMacSystemFont, sans-serif;
