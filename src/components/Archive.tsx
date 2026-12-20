@@ -1,26 +1,24 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { TAGS, capMinutes, type Workout } from "@/lib/workouts";
-
-function load<T>(key: string, fallback: T): T {
-  try {
-    const v = localStorage.getItem(key);
-    return v ? (JSON.parse(v) as T) : fallback;
-  } catch {
-    return fallback;
-  }
-}
 
 export default function Archive({ workouts }: { workouts: Workout[] }) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState<string[]>([]);
   const [savedOnly, setSavedOnly] = useState(false);
-  const [saved, setSaved] = useState<Record<string, true>>({});
+  const [savedLocal, setSaved] = useState<Record<string, true> | null>(null);
+  const stored = useSyncExternalStore(
+    () => () => {},
+    () => localStorage.getItem("wv_stars") ?? "{}",
+    () => "{}",
+  );
+  const saved = useMemo<Record<string, true>>(() => {
+    if (savedLocal) return savedLocal;
+    try { return JSON.parse(stored); } catch { return {}; }
+  }, [savedLocal, stored]);
   const [openId, setOpenId] = useState<string | null>(null);
   const [clockFor, setClockFor] = useState<Workout | null>(null);
-
-  useEffect(() => setSaved(load("wv_stars", {})), []);
 
   const toggleSaved = (c: string) => {
     const next = { ...saved };
@@ -43,7 +41,6 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
     });
   }, [workouts, query, active, savedOnly, saved]);
 
-  let lastYear = 0;
 
   return (
     <section id="archive" aria-label="Workout archive">
@@ -84,9 +81,8 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
         {rows.length === 0 && (
           <p className="py-10 text-center text-dim">Nothing matches. Reset a filter and try again.</p>
         )}
-        {rows.map((w) => {
-          const showYear = w.y !== lastYear;
-          lastYear = w.y;
+        {rows.map((w, i) => {
+          const showYear = i === 0 || rows[i - 1].y !== w.y;
           const open = openId === w.c;
           const cap = capMinutes(w.b);
           return (

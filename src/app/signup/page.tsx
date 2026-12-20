@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export const metadata = { title: "Create your account - WODVAULT" };
 
 export default function Signup() {
@@ -8,9 +10,9 @@ export default function Signup() {
       <p className="mt-3 text-dim">
         Accounts and score tracking are being built now. The full workout archive is free to use in the meantime.
       </p>
-      <a href="/#archive" className="mt-6 self-start rounded-md border border-line px-5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-dim hover:text-paper">
+      <Link href="/#archive" className="mt-6 self-start rounded-md border border-line px-5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-dim hover:text-paper">
         Browse workouts
-      </a>
+      </Link>
     </main>
   );
 }
