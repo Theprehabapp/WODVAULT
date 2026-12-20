@@ -6,9 +6,24 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
 | 15.4 | verified | wodconnect.com/workouts/open-15-4--9; South Brooklyn gym blog, 2016-02-10 Open 15.4 post | 2026-12-20 | Ladder: HSPU +3 each round, cleans +3 every 3 rounds |
-| 22.1 | verified (official) | official 22.1 Rx scorecard PDF (Games assets site, 2022-02) | 2026-12-20 | Box 24/20in stated on scorecard |
-| 24.3 | verified | coachweb.com 24.3; theprogrm.com 24.3 | 2026-12-20 | Thruster 95/65lb then 135/95lb; tiebreak added |
+| 22.1 | verified (official), advice checked | official 22.1 Rx scorecard PDF (Games assets site, 2022-02); boxrox 22.1 standards | 2026-12-20 | Arms alternate every rep; no rebounding on box jump-overs; wall walk lines 60/55in and 10in |
+| 22.2 | verified (official), advice checked | official 22.2 Rx scorecard (Games assets site, 2022-03); theprogrm 22.2 strategy | 2026-12-20 | No sumo; both feet leave together over the bar; touching the bar is a no-rep |
+| 24.3 | verified, advice checked | coachweb.com 24.3; theprogrm.com 24.3 | 2026-12-20 | Thruster 95/65lb then 135/95lb; tiebreak added |
 | 26.1 | verified (official), advice checked | official 26.1 Rx scorecard V9 (Games assets site, 2026-02); official 26.1 analysis article | 2026-12-20 | Standards from scorecard; under 1% finished Rx; 75th pct Rx women 18-34 = 237 reps |
 | 26.2 | verified (official), advice checked | official 26.2 Rx scorecard V8 (Games assets site, 2026-03); official 26.2 analysis article; theprogrm.com 26.2 | 2026-12-20 | Dumbbell 50/35lb confirmed (16-54); lunge in 20ft sections, unbroken, one arm; 13% men / 4% women finished; pile-up at rep 112 |
 | 26.3 | verified (official), advice checked | official 26.3 Rx scorecard V7 (Games assets site, 2026-03); official 26.3 analysis article | 2026-12-20 | Clean from floor, no hang, no bounce; plates changed only after 2nd and 4th thruster sets; few dozen finished; pile-up at rep 204 |
+| 25.1 | verified, advice checked | barbend.com 25.1 announcement; theprogrm.com 25.1 (standards) | 2026-12-20 | Burpee: two-foot take-off not required; lunge 2 x 15ft sections; no official percentile data found |
+| 25.3 | verified, advice checked | theprogrm.com 25.3; wodprep.com 25.3 standards; morningchalkup 25.3 | 2026-12-20 | No sumo; dead-stop wording on lifts per wodprep (not confirmed officially), so advice uses singles; tiebreak after each wall-walk set |
+| 22.3 | verified (official), advice checked | official 22.3 Rx scorecard (Games assets site, 2022-03); boxrox 22.3 standards | 2026-12-20 | Barbell beyond an 8ft line from the rig; multiple bars allowed; tiebreak at end of 21 or 18 thrusters |
+| 25.2 | verified, advice checked | theprogrm.com 25.2; barbend 25.2 announcement (repeat of 22.3, same standards) | 2026-12-20 | |
+| 24.1 | verified, advice checked | boxrox 24.1 details; coachweb.com 24.1 | 2026-12-20 | Each snatch set on one arm; burpee take-off rule not found, so not stated |
+| 24.2 | verified, advice checked | theprogrm.com 24.2; coachweb.com 24.2; boxrox 24.2 standards | 2026-12-20 | 185/125lb deadlift; 10m row = 1 rep; no tiebreak |
+| 23.1 | verified (official), advice checked | official 23.1 Rx scorecard (Games assets site, 2023-02); barbend 23.1 release | 2026-12-20 | Ring muscle-ups; rig 8ft from rower and bar; tiebreak = last full set of cleans |
+| 23.2a | verified (official), advice checked | official 23.2 class plan PDF (2023-02); coachweb 23.2 standards | 2026-12-20 | Shuttle: both feet and one hand past the line |
+| 23.2b | verified (official), advice checked | official 23.2 class plan PDF; coachweb 23.2 standards | 2026-12-20 | Bars preloaded, unlimited attempts |
+| 23.3 | verified (official), advice checked | official 23.3 Rx scorecard (Games assets site, 2023-03); barbend 23.3 | 2026-12-20 | Snatch loads confirmed; no hang, no bounce |
+| 21.1 | verified, advice checked | boxrox 21.1 standards (from the official scorecard); official 21.1 tips article (head of training) | 2026-12-20 | Start line set at shoulder height per athlete, second line 10in; 55 wall walks, 550 DU |
+| 21.2 | verified, advice checked | boxrox 21.2 standards (from the official scorecard) | 2026-12-20 | Arms alternate every rep; two-foot take-off; no step-ups in Rx |
+| 21.3 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect 21.3/21.4; wodprep 21.3/21.4 | 2026-12-20 | One bar for both; bar beyond 8ft line from rig; 1 min rests |
+| 21.4 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect; morningchalkup 21.3/21.4 | 2026-12-20 | 7 min from end of 21.3; bar touches floor before clean; load own bar |
 | all others | unchecked | | | |
