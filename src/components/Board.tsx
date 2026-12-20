@@ -36,6 +36,18 @@ export default function Board({ rows }: { rows: Record<string, BoardRow[]> }) {
           </button>
         ))}
       </div>
+      {list.length > 0 && (
+        <div className="mt-4 grid grid-cols-3 gap-2" aria-label="Top 3">
+          {list.slice(0, 3).map((r, i) => (
+            <div key={i} className={`rounded-md border p-3 ${i === 0 ? "border-paper" : "border-line"}`}>
+              <p className="font-mono text-[11px] text-dim">{["1st", "2nd", "3rd"][i]}</p>
+              <p className="mt-1 font-display text-2xl font-extrabold italic tabular-nums">{r.raw}</p>
+              <p className="truncate text-xs text-paper">{r.athlete}{r.is_me ? " (you)" : ""}</p>
+              {r.gym && <p className="truncate text-[11px] text-dim">{r.gym}</p>}
+            </div>
+          ))}
+        </div>
+      )}
       {list.length === 0 ? (
         <p className="mt-4 text-sm text-dim">No scores in this division yet. Log yours and be first.</p>
       ) : (
