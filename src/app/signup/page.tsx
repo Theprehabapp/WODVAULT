@@ -1,18 +1,23 @@
 import Link from "next/link";
+import SignupForm from "@/components/SignupForm";
+import { display, kicker } from "@/components/ui";
 
 export const metadata = { title: "Create your account - WODVAULT" };
 
 export default function Signup() {
   return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col justify-center px-4">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.3em] text-dim">Accounts</p>
-      <h1 className="mt-3 font-display text-4xl font-extrabold italic uppercase tracking-tight">Opening shortly</h1>
+    <main className="mx-auto max-w-md px-4 py-10">
+      <Link href="/" className="font-display text-2xl font-extrabold italic tracking-tight">WODVAULT</Link>
+      <p className={`mt-8 ${kicker}`}>Create your account</p>
+      <h1 className={`mt-2 text-4xl ${display}`}>Start tracking</h1>
       <p className="mt-3 text-dim">
-        Accounts and score tracking are being built now. The full workout archive is free to use in the meantime.
+        No password. We email you a link to sign in. Your details help us show you where you stack up against athletes
+        like you.
       </p>
-      <Link href="/#archive" className="mt-6 self-start rounded-md border border-line px-5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-dim hover:text-paper">
-        Browse workouts
-      </Link>
+      <SignupForm />
+      <p className="mt-6 text-sm text-dim">
+        Already have an account? <Link href="/login" className="text-paper underline">Sign in</Link>
+      </p>
     </main>
   );
 }
