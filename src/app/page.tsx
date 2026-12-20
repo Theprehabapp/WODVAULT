@@ -1,7 +1,10 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import Archive from "@/components/Archive";
 import { workouts } from "@/lib/workouts";
 
 const newestFirst = [...workouts].sort((a, b) => b.y - a.y || a.c.localeCompare(b.c, undefined, { numeric: true }));
+const hasVideo = existsSync(join(process.cwd(), "public", "promo.mp4"));
 const first = workouts[0]?.c;
 const last = workouts[workouts.length - 1]?.c;
 
@@ -22,7 +25,8 @@ export default function Home() {
           always know the one you need to beat when a workout comes back around.
         </p>
 
-        {/* Product video slot. Drop /public/promo.mp4 and /public/promo-poster.jpg in to go live. */}
+        {/* Product video slot: shows once /public/promo.mp4 (and promo-poster.jpg) are added. */}
+        {hasVideo && (
         <div className="mt-6 aspect-video w-full overflow-hidden rounded-lg border border-line bg-surface">
           <video
             className="h-full w-full object-cover"
@@ -36,6 +40,7 @@ export default function Home() {
             aria-label="WODVAULT product walkthrough"
           />
         </div>
+        )}
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <a href="/signup" className="rounded-md border border-gold bg-gold px-5 py-3 text-xs font-bold uppercase tracking-[0.15em] text-ink">
