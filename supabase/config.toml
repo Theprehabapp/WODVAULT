@@ -1,0 +1,5 @@
+# Minimal config so the Supabase GitHub integration picks up migrations in ./migrations.
+project_id = "wodvault"
+
+[db]
+major_version = 17
