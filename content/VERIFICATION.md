@@ -30,4 +30,21 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 20.2 | verified, advice checked | boxrox 20.2 standards; official 20.2 analysis (median 449 men / 386 women reps) | 2026-12-20 | No re-dip on thruster; rounds of 34 reps |
 | 20.4 | verified, advice checked | boxrox 20.4 standards; official 20.4 analysis | 2026-12-20 | Pistols alternate every rep; box step-down allowed; no hang cleans |
 | 20.5 | verified, advice checked | boxrox 20.5 standards (from the official scorecard); official 20.5 analysis | 2026-12-20 | 240 reps; tiebreak at 80 cal + 120 WB, so non-finishers bank those first |
+| 19.1 | verified (official), advice checked | official 19.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No tiebreak; rower monitor zeroed each round |
+| 19.2 | verified (official), advice checked | official 19.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | First 8 min = 2 rounds; tiebreak at last DU set; multiple bars allowed |
+| 19.3 | verified (official), advice checked | official 19.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Switch DB arm only after a 5ft section; alternate legs on step-ups; HSPU box 36x24in |
+| 19.4 | verified (official), advice checked | official 19.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | First half must finish by 9:00; tiebreak = last burpee set of first half |
+| 19.5 | verified (official), advice checked | official 19.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No tiebreak; bar from floor |
+| 20.3 | verified (official), advice checked | official 20.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU; heel line per athlete; tiebreak each deadlift set |
+| 18.1 | verified (official), advice checked | official 18.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 5 reps per arm; 14/12 cal; no tiebreak stated |
+| 18.2 | verified (official), advice checked | official 18.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 110 reps; ends on landing after last burpee; no tiebreak |
+| 18.2a | verified (official), advice checked | official 18.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Only if 18.2 done in 12 min; no hang cleans; helper loading allowed; ties by 18.2 time |
+| 18.3 | verified (official), advice checked | official 18.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | DB arms alternate every rep; tiebreak = last full DU set |
+| 18.4 | verified (official), advice checked | official 18.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU; target line formula; tiebreak = last full deadlift set |
+| 18.5 | verified (official), advice checked | official 18.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Bar from floor; 7 min AMRAP |
+| 17.1 | verified (official), advice checked | official 17.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Alternate arms every rep; no step-ups Rx; tiebreak = last BBJO set |
+| 17.2 | verified (official), advice checked | official 17.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | T2B rounds 1-2, BMU rounds 3-4, repeat; tiebreak last full round |
+| 17.3 | verified (official), advice checked | official 17.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Power snatch + OHS not allowed Rx; cutoffs 8/12/16/20/24 |
+| 17.4 | verified (official), advice checked | official 17.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU, 36x24in hand box; tiebreak last full set |
+| 17.5 | verified (official), advice checked | official 17.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 40 min cap; no tiebreak |
 | all others | unchecked | | | |
