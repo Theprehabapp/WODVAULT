@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getViewer } from "@/lib/access";
 import { getCoaching } from "@/lib/coaching";
+import { cuesFor } from "@/lib/movementCues";
 import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
 import { workouts } from "@/lib/workouts";
@@ -45,10 +46,25 @@ export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
       <p className="mt-1 text-lg text-paper">{w.n}</p>
       <pre className="mt-6 whitespace-pre-wrap rounded-md border border-line bg-surface p-4 font-sans text-[15px] leading-relaxed text-paper">{w.b}</pre>
       {w.k && <p className="mt-2 text-sm text-warn">{w.k}</p>}
+      <Standards id={w.c} />
       <Suspense fallback={<p className="mt-10 text-dim">Loading...</p>}>
         <Member id={w.c} tiebreak={/tiebreak/i.test(w.b)} />
       </Suspense>
     </main>
+  );
+}
+
+function Standards({ id }: { id: string }) {
+  const list = getCoaching(id)?.standards;
+  if (!list?.length) return null;
+  return (
+    <section className="mt-8">
+      <p className={kicker}>Movement standards</p>
+      <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
+        {list.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+      </ul>
+      <p className="mt-2 text-xs text-dim">A summary. The official standards for that year are the final word.</p>
+    </section>
   );
 }
 
@@ -82,10 +98,11 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
   if (!viewer?.paid) return <Locked signedIn={!!viewer} />;
 
   const coaching = getCoaching(id);
+  const cues = cuesFor(workouts.find((x) => x.c === id)?.b ?? "");
   const chain = repeatChain(id);
   const supabase = await createClient();
   const [{ data: wRow }, { data: mine }, ...boards] = await Promise.all([
-    supabase.from("workouts").select("score_type").eq("id", id).maybeSingle(),
+    supabase.from("workouts").select("score_type, time_cap_seconds").eq("id", id).maybeSingle(),
     supabase
       .from("scores")
       .select("id, workout_id, scale, raw, comparable, done_on, notes")
@@ -125,9 +142,16 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
         <>
           <section className="mt-10">
             <p className={kicker}>Coaching cues</p>
-            <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
-              {coaching.cues.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
-            </ul>
+            <div className="mt-3 grid gap-4">
+              {cues.map((m) => (
+                <div key={m.name}>
+                  <h3 className="text-sm font-semibold text-paper">{m.name}</h3>
+                  <ul className="mt-1.5 grid gap-1.5 text-[15px] leading-relaxed">
+                    {m.cues.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </section>
           <section className="mt-10">
             <p className={kicker}>Tips</p>
@@ -174,7 +198,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
 
       <section className="mt-10">
         <p className={kicker}>Log a score</p>
-        <div className="mt-3"><ScoreForm workout={id} scoreType={scoreType} tiebreak={tiebreak} today={today} /></div>
+        <div className="mt-3"><ScoreForm workout={id} scoreType={scoreType} capSeconds={wRow?.time_cap_seconds ?? null} tiebreak={tiebreak} today={today} /></div>
       </section>
 
       {!!mine?.length && (

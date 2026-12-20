@@ -38,13 +38,22 @@ export function parseScore(input: string, w: WorkoutScoring): ParsedScore {
     }
     case "time": {
       const t = parseTime(raw);
-      if (t !== null) return { raw, comparable: BIG - t }; // finishers rank above every capped score
+      if (t !== null) {
+        if (w.timeCapSeconds && t > w.timeCapSeconds) {
+          throw new Error(`That's over the ${fmtTime(w.timeCapSeconds)} cap. If you were capped, enter your total reps.`);
+        }
+        return { raw, comparable: BIG - t }; // finishers rank above every capped score
+      }
       const reps = Number(raw.replace(/[^\d]/g, ""));
       if (!raw || Number.isNaN(reps)) throw new Error("Enter a time like 12:41, or reps if capped");
       if (w.totalReps && reps >= w.totalReps) throw new Error("That rep count finishes the workout; enter your time");
       return { raw, comparable: reps }; // capped: ranked by reps done
     }
   }
+}
+
+export function fmtTime(sec: number): string {
+  return `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, "0")}`;
 }
 
 export function best(scores: { comparable: number }[]): number | null {

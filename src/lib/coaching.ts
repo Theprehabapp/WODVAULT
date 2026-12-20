@@ -1,14 +1,14 @@
 import "server-only";
 import data from "../../content/coaching.json";
 
-// Paid content. Only import this from server code so it never ships to free users.
+// Standards are shown to everyone; tips and strategies are paid. Only import this from server code so it never ships to free users.
 export interface Strategy {
   name: string;
   who: string;
   plan: string;
 }
 export interface Coaching {
-  cues: string[];
+  standards: string[];
   tips: string[];
   strategies: Strategy[];
 }
