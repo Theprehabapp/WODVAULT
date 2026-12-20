@@ -100,16 +100,18 @@
  },
  "25.3": {
   "standards": [
-   "Wall walks: start lying face down, hands near the shoulders. Walk feet up and hands in until both hands touch the line, then walk back down to the floor. Control the way down.",
-   "Row: drive with the legs first, then lean back, then pull. Hands away fast on the return.",
-   "Deadlifts: flat back, bar close, hips and shoulders rise together. Lock the hips and knees at the top.",
-   "Cleans and snatches: bar from the floor, full extension, then a fast turnover. Keep it close."
+   "Wall walks: start lying face down, hands on the start line (1.5m/60in men, 1.4m/55in women from the wall). Walk up until both hands touch the line 25cm (10in) from the wall, then walk back down. The rep counts when chest, thighs and feet are on the floor and both hands are back on the start line.",
+   "Row: 50 calories on the monitor, starting from zero. Don't get off before 50.",
+   "Deadlift: hip-width stance, no sumo. Finish with hips and knees locked and shoulders behind the bar.",
+   "Cleans and snatches: every rep starts from the floor, no hang reps. Power, squat or split is fine. The snatch goes floor to overhead in one movement, no stopping at the shoulders. Lock out with feet in line.",
+   "No gymnastics grips. Bars and plates at least 1.5m (5ft) from the rower and the wall-walk station. You can set up more than one bar."
   ],
   "tips": [
    "**25 wall walks will find your shoulders.** Do them steady from the first one, not fast and then ugly.",
-   "**The last row is where tired athletes lose minutes.** Leave some legs for it.",
-   "**Know which bar is which before you start.** Three barbells, three loads. Don't be the person picking up the wrong one.",
-   "**Fast singles beat touch-and-go that falls apart.** Especially on the cleans."
+   "**Your tiebreak is taken after every set of wall walks.** If the cap is close, finish the wall walk set.",
+   "**Set up three bars before you start if you can.** Then the only thing you change is where you stand.",
+   "**Settle the bar on the floor each rep.** The summaries of the standards we found say each lift starts from a dead stop. Quick singles are the safe plan. Don't bounce them.",
+   "**The last row is where tired athletes lose minutes.** Leave some legs for it."
   ],
   "strategies": [
    {
@@ -120,27 +122,31 @@
    {
     "name": "Controlled",
     "who": "You move all three loads well.",
-    "plan": "Hard but sustainable row, deadlifts 10-8-7, cleans and snatches in 5s or fast singles. Wall walks every 10 to 15 seconds."
+    "plan": "Hard but sustainable row, deadlifts in sets of 5 to 10, fast singles on the cleans and snatches, one every 4 to 6 seconds. Wall walks every 10 to 15 seconds."
    },
    {
     "name": "Send it",
     "who": "Finishing well under 20.",
-    "plan": "Big deadlift sets, touch-and-go 5s on the cleans and snatches, no pauses on the wall walks and a hard last row."
+    "plan": "Big deadlift sets, very fast singles on the cleans and snatches, no pauses on the wall walks, and a hard last row."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "25.2": {
   "standards": [
-   "Pull ups: chin over the bar from a full hang. Kip from the shoulders, not the legs.",
-   "Chest to bar: contact below the collarbone every rep. Pull the bar to you, don't reach your chin up.",
-   "Bar muscle ups: hips to the bar, then a fast turnover to a full lockout on top.",
-   "Thrusters: elbows high in the front rack, full depth, drive to lockout. Let the bar ride the momentum from the squat."
+   "Pull-ups: start from a dead hang with arms straight, any grip or style. Chin breaks the plane of the bar.",
+   "Chest-to-bar: chest clearly touches the bar at or below the collarbone.",
+   "Bar muscle-ups: kipping is fine, but no pull-overs, rolls or glide kips. Pass through a dip and lock out with shoulders over the bar. Only your hands touch the bar.",
+   "Double-unders: rope passes under your feet twice per jump, spinning forwards. Only successful jumps count.",
+   "Thrusters: each set starts with the bar on the floor. A squat clean into the first rep is fine. Hip crease below the top of the knee, then one fluid movement to lockout. No front squat then jerk. You and the bar stay on the far side of a line 2.4m (8ft) from the pull-up bar.",
+   "Loads: women 29, 34, 38kg (65, 75, 85lb), men 43, 52, 61kg (95, 115, 135lb). You can set up a bar for each load."
   ],
   "tips": [
    "**Pace round 1 like you're doing it three times.** Because the bar gets heavier and the pulling gets harder. You are.",
+   "**Set up three bars if you've got them.** Then there's no plate changing at all. If you only have one, someone can change the plates for you.",
+   "**The bar lives 2.4m from the rig.** Step on the line with a foot or a plate and it's a no-rep. Mark it and respect it.",
    "**Don't rush the double unders.** A trip costs a few seconds. A run of tangles costs your breathing and your head.",
-   "**Plates on the floor beside the bar before you start.** Load changes should be quick.",
-   "**Your grip goes on the bar muscle ups.** Break before you fail, not after."
+   "**Your tiebreak is the end of the 21 or 18 thrusters.** If you're close, finish the thruster set."
   ],
   "strategies": [
    {
@@ -156,20 +162,22 @@
    {
     "name": "Send it",
     "who": "10 plus bar muscle ups fresh.",
-    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Well under 12."
+    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Coaches picked sub 5 minutes for women and 4:30 for men as elite when it came back in 2025."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "25.1": {
   "standards": [
-   "Lateral burpee over the dumbbell: chest to the floor beside the dumbbell, then two-foot jump over it sideways.",
-   "Hang clean to overhead: dumbbell starts at or above the knee, hips drive it to the shoulder, then press or jerk to a locked elbow with the dumbbell over the shoulder.",
-   "Walking lunge: back knee touches the ground every step, and you stand tall between steps.",
-   "Switch arms on the clean to overhead whenever you like to spread the work."
+   "Lateral burpee over the dumbbell: chest and thighs to the floor, then both feet leave the ground and pass over the dumbbell, not around it. You don't need a two-foot take-off or landing.",
+   "Dumbbell hang clean to overhead: dumbbell cleaned from the hang to the shoulder, then overhead to a locked arm. The first rep of each set can start from the floor. Switch arms any time, after a rep is counted.",
+   "Walking lunge: 30ft, done as two 15ft sections. Back knee touches the ground every step. A no-rep means you redo that whole section.",
+   "Dumbbell: 22.5kg (50lb) men, 15kg (35lb) women."
   ],
   "tips": [
-   "**The reps go up by 3 every round, so round 5 is three times longer than round 1.** Pace the 15 minutes, not the first 3.",
-   "**The lunge is your rest.** Walk it, breathe, don't race it.",
+   "**The reps go up by 3 every round, so round 5 is three times longer than round 1.** Pace the 15 minutes, not the first 3. Start slower than you think.",
+   "**The lunge is your rest.** Walk it, breathe, don't race it. But hit the knee every step. A no-rep sends you back to the start of the section.",
+   "**Push jerk the dumbbell, don't press it.** Your shoulders will need to last 15 minutes.",
    "**Count your rounds out loud.** You will lose track. Everyone does.",
    "**Your score is total reps, so the last minute counts.** Leave nothing on the floor."
   ],
@@ -189,7 +197,8 @@
     "who": "Fit and fearless.",
     "plan": "Hard from the start, unbroken on the dumbbell, quick lunges. You'll be hanging on in the last 4 minutes. That's the deal."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "24.3": {
   "standards": [
@@ -285,16 +294,19 @@
  },
  "22.3": {
   "standards": [
-   "Pull ups: chin over the bar from a full hang. Kip from the shoulders, not the legs.",
-   "Chest to bar: contact below the collarbone every rep. Pull the bar to you, don't reach your chin up.",
-   "Bar muscle ups: hips to the bar, then a fast turnover to a full lockout on top.",
-   "Thrusters: elbows high in the front rack, full depth, drive to lockout. Let the bar ride the momentum from the squat."
+   "Pull-ups: start from a dead hang with arms straight, any grip or style. Chin breaks the plane of the bar.",
+   "Chest-to-bar: chest clearly touches the bar at or below the collarbone.",
+   "Bar muscle-ups: kipping is fine, but no pull-overs, rolls or glide kips. Pass through a dip and lock out with shoulders over the bar. Only your hands touch the bar.",
+   "Double-unders: rope passes under your feet twice per jump, spinning forwards. Only successful jumps count.",
+   "Thrusters: each set starts with the bar on the floor. A squat clean into the first rep is fine. Hip crease below the top of the knee, then one fluid movement to lockout. No front squat then jerk. You and the bar stay on the far side of a line 2.4m (8ft) from the pull-up bar.",
+   "Loads: women 29, 34, 38kg (65, 75, 85lb), men 43, 52, 61kg (95, 115, 135lb). You can set up a bar for each load."
   ],
   "tips": [
    "**Pace round 1 like you're doing it three times.** Because the bar gets heavier and the pulling gets harder. You are.",
+   "**Set up three bars if you've got them.** Then there's no plate changing at all. If you only have one, someone can change the plates for you.",
+   "**The bar lives 2.4m from the rig.** Step on the line with a foot or a plate and it's a no-rep. Mark it and respect it.",
    "**Don't rush the double unders.** A trip costs a few seconds. A run of tangles costs your breathing and your head.",
-   "**Plates on the floor beside the bar before you start.** Load changes should be quick.",
-   "**Your grip goes on the bar muscle ups.** Break before you fail, not after."
+   "**Your tiebreak is the end of the 21 or 18 thrusters.** If you're close, finish the thruster set."
   ],
   "strategies": [
    {
@@ -310,9 +322,10 @@
    {
     "name": "Send it",
     "who": "10 plus bar muscle ups fresh.",
-    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Well under 12."
+    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Coaches picked sub 5 minutes for women and 4:30 for men as elite when it came back in 2025."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "23.3": {
   "standards": [
