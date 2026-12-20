@@ -22,4 +22,8 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 23.2a | verified (official), advice checked | official 23.2 class plan PDF (2023-02); coachweb 23.2 standards | 2026-12-20 | Shuttle: both feet and one hand past the line |
 | 23.2b | verified (official), advice checked | official 23.2 class plan PDF; coachweb 23.2 standards | 2026-12-20 | Bars preloaded, unlimited attempts |
 | 23.3 | verified (official), advice checked | official 23.3 Rx scorecard (Games assets site, 2023-03); barbend 23.3 | 2026-12-20 | Snatch loads confirmed; no hang, no bounce |
+| 21.1 | verified, advice checked | boxrox 21.1 standards (from the official scorecard); official 21.1 tips article (head of training) | 2026-12-20 | Start line set at shoulder height per athlete, second line 10in; 55 wall walks, 550 DU |
+| 21.2 | verified, advice checked | boxrox 21.2 standards (from the official scorecard) | 2026-12-20 | Arms alternate every rep; two-foot take-off; no step-ups in Rx |
+| 21.3 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect 21.3/21.4; wodprep 21.3/21.4 | 2026-12-20 | One bar for both; bar beyond 8ft line from rig; 1 min rests |
+| 21.4 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect; morningchalkup 21.3/21.4 | 2026-12-20 | 7 min from end of 21.3; bar touches floor before clean; load own bar |
 | all others | unchecked | | | |
