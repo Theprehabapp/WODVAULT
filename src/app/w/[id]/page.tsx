@@ -65,7 +65,7 @@ function Locked({ signedIn }: { signedIn: boolean }) {
       </ul>
       <div className="mt-5">
         {signedIn ? (
-          <p className="text-sm text-paper">Your trial has ended. The paid plan opens here soon.</p>
+          <p className="text-sm text-paper">Your trial has ended. <Link href="/account" className="underline">Pick a plan</Link> to keep the coaching, scores and leaderboard.</p>
         ) : (
           <div className="flex flex-wrap gap-3">
             <Link href="/signup" className={primaryBtn}>Start your 7-day free trial</Link>

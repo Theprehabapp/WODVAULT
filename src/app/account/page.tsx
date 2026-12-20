@@ -3,7 +3,9 @@ import { redirect } from "next/navigation";
 import { Suspense } from "react";
 import { createClient } from "@/lib/supabase/server";
 import { logout } from "@/app/auth/actions";
-import { display, ghostBtn, kicker } from "@/components/ui";
+import { display, ghostBtn, kicker, primaryBtn } from "@/components/ui";
+import { billingReady } from "@/lib/stripe/server";
+import { openPortal, startCheckout } from "@/app/billing/actions";
 import { getViewer } from "@/lib/access";
 import { badges, type ScoreRow } from "@/lib/badges";
 
@@ -31,12 +33,35 @@ async function AccountBody() {
 async function Plan() {
   const v = await getViewer();
   if (!v) return null;
-  const text = v.status === "active" && v.paid
+  const active = v.status === "active" && v.paid;
+  const text = active
     ? "Paid plan"
     : v.trialDaysLeft !== null
       ? `Free trial: ${v.trialDaysLeft} ${v.trialDaysLeft === 1 ? "day" : "days"} left`
       : "Free plan: search every workout";
-  return <p className="mt-6 rounded-md border border-line px-4 py-3 text-sm text-paper">{text}</p>;
+  const ready = billingReady();
+  return (
+    <div className="mt-6 rounded-md border border-line px-4 py-3">
+      <p className="text-sm text-paper">{text}</p>
+      {ready && active && (
+        <form action={openPortal} className="mt-3">
+          <button type="submit" className={ghostBtn}>Manage billing</button>
+        </form>
+      )}
+      {ready && !active && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          <form action={startCheckout}>
+            <input type="hidden" name="plan" value="monthly" />
+            <button type="submit" className={primaryBtn}>{process.env.STRIPE_LABEL_MONTHLY ?? "Monthly"}</button>
+          </form>
+          <form action={startCheckout}>
+            <input type="hidden" name="plan" value="yearly" />
+            <button type="submit" className={ghostBtn}>{process.env.STRIPE_LABEL_YEARLY ?? "Yearly"}</button>
+          </form>
+        </div>
+      )}
+    </div>
+  );
 }
 
 async function Progress({ userId }: { userId: string }) {
