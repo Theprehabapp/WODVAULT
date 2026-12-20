@@ -277,5 +277,346 @@
     "plan": "Unbroken snatches and quick burpees from the start. Hold on through the 15s and sprint the 9s."
    }
   ]
+ },
+ "22.3": {
+  "cues": [
+   "Pull ups: chin over the bar from a full hang. Kip from the shoulders, not the legs.",
+   "Chest to bar: contact below the collarbone every rep. Pull the bar to you, don't reach your chin up.",
+   "Bar muscle ups: hips to the bar, then a fast turnover to a full lockout on top.",
+   "Thrusters: elbows high in the front rack, full depth, drive to lockout. Let the bar ride the momentum from the squat."
+  ],
+  "tips": [
+   "The thruster load goes up each round while the pulling gets harder. Pace round 1 like you will do it three times.",
+   "Hold the double unders. A trip costs a few seconds, a rushed tangle costs your breath.",
+   "Plates for rounds 2 and 3 should be on the floor next to the bar so the load changes are fast.",
+   "Grip goes on the bar muscle ups. Break them before you fail."
+  ],
+  "strategies": [
+   {
+    "name": "Get to round 3",
+    "who": "Athletes without bar muscle ups yet, or with only a few.",
+    "plan": "Pull ups in sets of 7, chest to bar in sets of 4 to 6, thrusters in sets of 5. Get to the bar muscle ups with as much time as you can, because every rep there beats anyone stuck in round 2."
+   },
+   {
+    "name": "Controlled",
+    "who": "Athletes with solid bar muscle ups.",
+    "plan": "Pull ups unbroken or 12-9, chest to bar 10-8, muscle ups 5-5-5, thrusters 11-10, 10-8, 8-7. Steady double unders."
+   },
+   {
+    "name": "Send it",
+    "who": "Athletes who can link 10 or more bar muscle ups fresh.",
+    "plan": "Unbroken pull ups, double unders and round 1 thrusters. Chest to bar in two sets, muscle ups in two or three. Finish well under 12."
+   }
+  ]
+ },
+ "23.3": {
+  "cues": [
+   "Wall walks: start face down, walk to the line with both hands, then walk all the way back to the floor.",
+   "Snatches: bar from the floor, hips and shoulders rise together, full extension, then pull under fast to a locked-out catch.",
+   "Strict handstand push ups: no kip. Head to the mat, then press to a full lockout with heels touching the wall.",
+   "As the snatch load climbs, set your back before every rep and take singles."
+  ],
+  "tips": [
+   "This workout is a ladder of gates. Each stage you finish buys 3 more minutes, so finishing a stage matters more than its speed.",
+   "Load every bar before the clock starts and put them in order. Plate changes eat the clock.",
+   "Strict handstand push ups are where most people stop. Small sets from rep 1, with short rests, beat big sets and failure.",
+   "Your score is total reps, so attempts that don't count don't help. Take your time on the heavy snatches."
+  ],
+  "strategies": [
+   {
+    "name": "Clear stage 2",
+    "who": "Athletes without strict handstand push ups or a 61/43kg snatch that feels light.",
+    "plan": "Steady wall walks and double unders, quick singles on the 15 snatches. Get through stage 2 inside the 9 minutes and start chipping at the handstand push ups."
+   },
+   {
+    "name": "Into stage 4",
+    "who": "Athletes with 5 or more strict handstand push ups fresh.",
+    "plan": "Move well through stages 1 and 2, then sets of 3 to 4 on the handstand push ups. Singles on all snatches from stage 2."
+   },
+   {
+    "name": "Send it",
+    "who": "Strong gymnasts with a big snatch.",
+    "plan": "Touch-and-go snatches in stage 1, fast singles after. Handstand push ups in sets of 5 to 7. The goal is a full finish."
+   }
+  ]
+ },
+ "23.2b": {
+  "cues": [
+   "Thruster from the floor: clean the bar to the shoulders first, then squat and drive it overhead in one movement.",
+   "Hip crease below the knee at the bottom, elbows high, full lockout on top.",
+   "Squat clean straight into the thruster if you can. It saves a full squat.",
+   "Keep the bar over the middle of your foot the whole way."
+  ],
+  "tips": [
+   "This starts as soon as 23.2a ends, with no rest. Have your bars loaded and ready.",
+   "Five minutes is enough for three or four good attempts. Don't rush the jumps.",
+   "Pick an opener you can hit tired. A missed opener is a long day.",
+   "Write your three loads down before you start so you're not doing maths tired."
+  ],
+  "strategies": [
+   {
+    "name": "Safe total",
+    "who": "Athletes newer to heavy thrusters.",
+    "plan": "Open at about 80 percent of your best, then two jumps of 5 to 10kg. Bank a lift early."
+   },
+   {
+    "name": "Three lifts",
+    "who": "Most athletes.",
+    "plan": "Open at 85 percent, then 93 percent, then a PB attempt if the second one moved well."
+   },
+   {
+    "name": "Big jump",
+    "who": "Experienced lifters who know their numbers.",
+    "plan": "Open at 90 percent and use the rest of the 5 minutes for one or two heavy attempts with full rest."
+   }
+  ]
+ },
+ "23.2a": {
+  "cues": [
+   "Burpee pull up: chest to the floor, then jump to the bar and pull until the chin is clearly over it.",
+   "Shuttle runs: one rep is down and back 25ft. Touch the line with a foot each time.",
+   "Turn low and fast on the shuttles. Short steps into the line, push off hard.",
+   "Jump to the bar with some height so the pull is short."
+  ],
+  "tips": [
+   "Burpee pull ups grow by 5 each round while the shuttle runs stay the same. Round 6 is long. Pace for it.",
+   "Use the shuttle run as a moving rest without walking it.",
+   "Count shuttles on your fingers or with a partner.",
+   "23.2b starts the second this ends. Have the bar ready."
+  ],
+  "strategies": [
+   {
+    "name": "Steady",
+    "who": "Most athletes.",
+    "plan": "Even pace from the start. Short breath before every set of burpee pull ups."
+   },
+   {
+    "name": "Negative split",
+    "who": "Athletes with a good engine.",
+    "plan": "Hold back for the first 8 minutes, then push the burpees in the last 7."
+   },
+   {
+    "name": "Send it",
+    "who": "Very fit athletes.",
+    "plan": "Fast from the start, unbroken burpee pull ups and quick turns. Expect the final round to hurt."
+   }
+  ]
+ },
+ "23.1": {
+  "cues": [
+   "Row: legs, then lean back, then pull. Watch the calorie count, not the clock.",
+   "Toes to bar: both feet touch the bar together. Keep the kip short and tight.",
+   "Wall balls: full squat, drive the ball through the target, catch high.",
+   "Cleans: bar from the floor every rep. Fast elbows to a full stand."
+  ],
+  "tips": [
+   "This is a chipper. You only get one pass, so arrive at the cleans with legs left.",
+   "The row is long. Hold a pace you could keep for 4 minutes.",
+   "Break toes to bar early, in sets of 10, before your grip starts to burn.",
+   "Every clean beats every wall ball on the leaderboard, so get there fast."
+  ],
+  "strategies": [
+   {
+    "name": "Into the cleans",
+    "who": "Athletes for whom muscle ups are not yet there.",
+    "plan": "Steady row, toes to bar in sets of 5 to 10, wall balls in sets of 10. Get to the cleans with time, then fast singles."
+   },
+   {
+    "name": "Controlled",
+    "who": "Athletes with muscle ups.",
+    "plan": "Row at a hard steady pace, toes to bar 15-15-10-10, wall balls 20-20, cleans in sets of 5, muscle ups in small sets."
+   },
+   {
+    "name": "Send it",
+    "who": "Athletes chasing a finish.",
+    "plan": "Hard row, toes to bar 25-25, wall balls unbroken or 25-15, touch-and-go cleans, muscle ups in sets of 5 or more."
+   }
+  ]
+ },
+ "22.2": {
+  "cues": [
+   "Deadlifts: flat back, bar close, full lockout of hips and knees at the top.",
+   "Bar facing burpees: chest to the floor, facing the bar, two-foot jump over it.",
+   "Touch-and-go deadlifts only when your back stays flat.",
+   "Land the burpee jump close to the bar so you're ready for the next one."
+  ],
+  "tips": [
+   "The ladder peaks at 10, so the middle sets are the biggest. Stay patient there.",
+   "Burpees are your rest from the bar. Keep them steady.",
+   "Count your sets on the way down. It's easy to lose your place at 10.",
+   "Plan your deadlift breaks before the 10, 9 and 8."
+  ],
+  "strategies": [
+   {
+    "name": "Finish under 10",
+    "who": "Athletes for whom 102/70kg is heavy.",
+    "plan": "Singles on the deadlifts from the start. Steady burpees."
+   },
+   {
+    "name": "Controlled",
+    "who": "Most athletes.",
+    "plan": "Touch-and-go up to 6, then break into 5s or smaller. Burpees at a steady rhythm."
+   },
+   {
+    "name": "Send it",
+    "who": "Strong athletes.",
+    "plan": "Unbroken deadlifts throughout and fast burpees."
+   }
+  ]
+ },
+ "22.1": {
+  "cues": [
+   "Wall walks: start face down, walk to the line with both hands, then walk all the way back.",
+   "Dumbbell snatch: head of the dumbbell touches the floor, hips drive it overhead to a locked elbow.",
+   "Box jump overs: two-foot take off. You can jump over or land on top.",
+   "Switch arms on the snatch when you like."
+  ],
+  "tips": [
+   "Your shoulders will slow down on the wall walks first. Keep them controlled from round 1.",
+   "Score is total reps, so the last minute matters.",
+   "Keep the box, dumbbell and wall close together to save steps.",
+   "Step down from the box rather than jumping off it."
+  ],
+  "strategies": [
+   {
+    "name": "Steady",
+    "who": "Most athletes.",
+    "plan": "Wall walks on a steady rhythm, snatches unbroken, box jump overs at a jog."
+   },
+   {
+    "name": "Negative split",
+    "who": "Athletes who know their engine.",
+    "plan": "Steady for 10 minutes, then push the box and snatches."
+   },
+   {
+    "name": "Send it",
+    "who": "Very fit athletes.",
+    "plan": "No rest between movements and fast box jump overs from the start."
+   }
+  ]
+ },
+ "21.4": {
+  "cues": [
+   "Deadlift, clean, hang clean and jerk, all without letting go of the bar.",
+   "Take a breath at the top of the deadlift and again with the bar on your shoulders before the jerk.",
+   "Hang clean: bar starts above the knee. Push the hips back, then drive.",
+   "Jerk: dip straight down, drive hard, lock out overhead."
+  ],
+  "tips": [
+   "It starts right after 21.3. Have your bar loaded and plates ready before 21.3 begins.",
+   "Seven minutes is enough for several attempts. Rest between them.",
+   "Your weakest part of the complex sets your number. For most people it's the hang clean.",
+   "Open with a load you can hit tired."
+  ],
+  "strategies": [
+   {
+    "name": "Safe total",
+    "who": "Athletes new to heavy complexes.",
+    "plan": "Open at 75 percent of your clean and jerk, then jumps of 5kg."
+   },
+   {
+    "name": "Three lifts",
+    "who": "Most athletes.",
+    "plan": "Open at 80 percent, then 90, then a PB attempt."
+   },
+   {
+    "name": "Big jump",
+    "who": "Strong, experienced lifters.",
+    "plan": "Open at 85 percent and take two heavy attempts with long rests."
+   }
+  ]
+ },
+ "21.3": {
+  "cues": [
+   "Front squats: elbows high, hip crease below the knee, stand all the way up.",
+   "Toes to bar: both feet touch the bar together.",
+   "Chest to bar: contact below the collarbone.",
+   "Bar muscle ups: hips to the bar, then a fast turnover to lockout."
+  ],
+  "tips": [
+   "The barbell stays at 43/29kg, so the gymnastics decide the score.",
+   "21.4 starts right after this ends. Don't leave your grip on the pull up bar.",
+   "Break the gymnastics early before your grip fails.",
+   "Have your bar close to the pull up bar so the transitions are short."
+  ],
+  "strategies": [
+   {
+    "name": "Into round 3",
+    "who": "Athletes without bar muscle ups yet.",
+    "plan": "Fast through round 1, toes to bar in sets of 10, chest to bar in sets of 5. Then muscle up attempts."
+   },
+   {
+    "name": "Controlled",
+    "who": "Athletes with bar muscle ups.",
+    "plan": "Bar unbroken, toes to bar 15-15, chest to bar 10-10-10, muscle ups in sets of 5."
+   },
+   {
+    "name": "Send it",
+    "who": "Strong gymnasts.",
+    "plan": "Unbroken bar and toes to bar, chest to bar in two sets, muscle ups in two or three sets."
+   }
+  ]
+ },
+ "21.2": {
+  "cues": [
+   "Dumbbell snatch: dumbbell head touches the floor, hips drive it overhead to a locked elbow.",
+   "Burpee box jump over: chest to the floor, then jump over the box with a two-foot take off.",
+   "Switch arms on the snatch whenever you like.",
+   "Step down from the box rather than jumping off it."
+  ],
+  "tips": [
+   "There are 75 burpee box jump overs and 150 snatches. Pick a pace you can hold the whole way.",
+   "The snatch sets grow by 10 each round. The 40s and 50s are where people stall.",
+   "Keep the dumbbell close to the box.",
+   "Breathe at the top of every snatch."
+  ],
+  "strategies": [
+   {
+    "name": "Finish under 20",
+    "who": "Most athletes.",
+    "plan": "Snatches in sets of 10, burpee box jump overs at a steady pace."
+   },
+   {
+    "name": "Controlled",
+    "who": "Fit athletes.",
+    "plan": "Unbroken snatches until 40, then 25s. Burpee box jump overs steady."
+   },
+   {
+    "name": "Send it",
+    "who": "Very fit athletes.",
+    "plan": "Unbroken snatches and fast burpee box jump overs."
+   }
+  ]
+ },
+ "21.1": {
+  "cues": [
+   "Wall walks: start face down, walk to the line with both hands, then walk all the way back.",
+   "Double unders: tall posture, small jumps, spin from the wrists.",
+   "Keep your hands close to the wall on the wall walk.",
+   "Control the way down on the wall walk."
+  ],
+  "tips": [
+   "In total it's 55 wall walks and 550 double unders, and more than half come in the last two rounds. Pace for the 21s, not the 6s.",
+   "Planned breaks on the double unders beat tangles. A trip costs a few seconds, frustration costs a minute.",
+   "Your shoulders go first. Rest at the bottom of the wall walk, lying down, not stuck at the top.",
+   "Score is time, or total reps if you're capped, so every wall walk in the 21s counts."
+  ],
+  "strategies": [
+   {
+    "name": "Get to the 21s",
+    "who": "Athletes newer to wall walks or with patchy double unders.",
+    "plan": "Wall walks on a 15 to 20 second rhythm with a short rest every 3. Double unders in sets of 20 to 30. Get to the final round with as much time as you can."
+   },
+   {
+    "name": "Controlled",
+    "who": "Most athletes.",
+    "plan": "Wall walks back to back in the early rounds, then sets of 5 in the 15s and 21s. Double unders in sets of 50."
+   },
+   {
+    "name": "Send it",
+    "who": "Athletes with strong shoulders and unbroken double unders.",
+    "plan": "No rest on the wall walks until the 15s, double unders unbroken or in two sets per round. Aim to finish under the cap."
+   }
+  ]
  }
 }
