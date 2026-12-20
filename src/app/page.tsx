@@ -1,6 +1,7 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import Link from "next/link";
+import Logo from "@/components/Logo";
 import Archive from "@/components/Archive";
 import { workouts } from "@/lib/workouts";
 
@@ -12,9 +13,7 @@ export default function Home() {
     <main>
       <header className="mx-auto max-w-3xl px-4 pt-6 pb-8">
         <div className="flex items-center justify-between">
-          <div className="font-display text-[clamp(28px,8vw,38px)] font-extrabold italic leading-none tracking-tight">
-            WOD<span className="text-transparent [-webkit-text-stroke:1.3px_var(--paper)]">VAULT</span>
-          </div>
+          <Logo size={34} />
           <Link href="/account" className="text-xs font-semibold uppercase tracking-widest text-dim hover:text-paper">Your account</Link>
         </div>
 
