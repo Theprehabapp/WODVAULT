@@ -4,6 +4,8 @@ import { Suspense } from "react";
 import { createClient } from "@/lib/supabase/server";
 import { logout } from "@/app/auth/actions";
 import { display, ghostBtn, kicker } from "@/components/ui";
+import { getViewer } from "@/lib/access";
+import { badges, type ScoreRow } from "@/lib/badges";
 
 export const metadata = { title: "Your account - WODVAULT" };
 
@@ -16,10 +18,62 @@ async function AccountBody() {
     <>
       <h1 className={`mt-2 text-4xl ${display}`}>{profile?.full_name ?? user.email}</h1>
       <p className="mt-2 text-dim">{[profile?.gym, profile?.region, profile?.country].filter(Boolean).join(" · ")}</p>
+      <Plan />
+      <Progress userId={user.id} />
       <div className="mt-8 flex gap-3">
         <Link href="/#archive" className={ghostBtn}>Workouts</Link>
         <form action={logout}><button type="submit" className={ghostBtn}>Sign out</button></form>
       </div>
+    </>
+  );
+}
+
+async function Plan() {
+  const v = await getViewer();
+  if (!v) return null;
+  const text = v.status === "active" && v.paid
+    ? "Paid plan"
+    : v.trialDaysLeft !== null
+      ? `Free trial: ${v.trialDaysLeft} ${v.trialDaysLeft === 1 ? "day" : "days"} left`
+      : "Free plan: search every workout";
+  return <p className="mt-6 rounded-md border border-line px-4 py-3 text-sm text-paper">{text}</p>;
+}
+
+async function Progress({ userId }: { userId: string }) {
+  const supabase = await createClient();
+  const { data } = await supabase
+    .from("scores")
+    .select("workout_id, scale, raw, comparable, done_on, created_at")
+    .eq("user_id", userId)
+    .order("done_on", { ascending: false });
+  const scores = (data ?? []).map((s) => ({ ...s, comparable: Number(s.comparable) })) as (ScoreRow & { raw: string })[];
+  const list = badges(scores);
+  return (
+    <>
+      <p className={`mt-10 ${kicker}`}>Badges</p>
+      <ul className="mt-3 grid grid-cols-2 gap-2">
+        {list.map((b) => (
+          <li key={b.name} className={`rounded-md border p-3 ${b.earned ? "border-paper" : "border-line opacity-50"}`}>
+            <p className={`text-base ${display}`}>{b.name}</p>
+            <p className="text-xs text-dim">{b.detail}</p>
+          </li>
+        ))}
+      </ul>
+      <p className={`mt-10 ${kicker}`}>Recent scores</p>
+      {scores.length ? (
+        <ul className="mt-3 divide-y divide-line border-y border-line">
+          {scores.slice(0, 10).map((s, i) => (
+            <li key={i} className="flex gap-3 py-2 text-sm">
+              <Link href={`/w/${s.workout_id}`} className="w-14 font-semibold text-paper underline">{s.workout_id}</Link>
+              <span className="flex-1 text-paper">{s.raw}</span>
+              <span className="text-xs uppercase text-dim">{s.scale}</span>
+              <span className="font-mono text-xs text-dim">{s.done_on}</span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="mt-2 text-sm text-dim">No scores yet. Open a workout and log one.</p>
+      )}
     </>
   );
 }

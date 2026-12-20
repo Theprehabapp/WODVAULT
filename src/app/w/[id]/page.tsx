@@ -1,0 +1,210 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { getViewer } from "@/lib/access";
+import { getCoaching } from "@/lib/coaching";
+import { repeatChain, yearOf } from "@/lib/chain";
+import { createClient } from "@/lib/supabase/server";
+import { workouts } from "@/lib/workouts";
+import { deleteScore } from "@/app/w/actions";
+import ScoreForm from "@/components/ScoreForm";
+import Board, { type BoardRow } from "@/components/Board";
+import { display, ghostBtn, kicker, primaryBtn } from "@/components/ui";
+
+export function generateStaticParams() {
+  return workouts.map((w) => ({ id: w.c }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/w/[id]">) {
+  const { id } = await params;
+  const w = workouts.find((x) => x.c === id);
+  return { title: w ? `${w.c} ${w.n} - WODVAULT` : "WODVAULT" };
+}
+
+const scaleName: Record<string, string> = { rx: "Rx", scaled: "Scaled", foundations: "Foundations" };
+
+function showScore(raw: string, scoreType: string) {
+  if (scoreType === "time" && !raw.includes(":")) return `${raw} reps (capped)`;
+  if (scoreType === "load") return `${raw} kg`;
+  if (scoreType === "reps") return `${raw} reps`;
+  return raw;
+}
+
+export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
+  const { id } = await params;
+  const w = workouts.find((x) => x.c === id);
+  if (!w) notFound();
+  return (
+    <main className="mx-auto max-w-2xl px-4 py-8">
+      <nav className="flex items-center justify-between">
+        <Link href="/" className="font-display text-2xl font-extrabold italic tracking-tight">WODVAULT</Link>
+        <Link href="/#archive" className="text-xs uppercase tracking-widest text-dim hover:text-paper">All workouts</Link>
+      </nav>
+      <p className={`mt-10 ${kicker}`}>{w.y}{w.r ? ` · Repeat of ${w.r}` : ""}</p>
+      <h1 className={`mt-2 text-5xl ${display}`}>{w.c}</h1>
+      <p className="mt-1 text-lg text-paper">{w.n}</p>
+      <pre className="mt-6 whitespace-pre-wrap rounded-md border border-line bg-surface p-4 font-sans text-[15px] leading-relaxed text-paper">{w.b}</pre>
+      {w.k && <p className="mt-2 text-sm text-warn">{w.k}</p>}
+      <Suspense fallback={<p className="mt-10 text-dim">Loading...</p>}>
+        <Member id={w.c} tiebreak={/tiebreak/i.test(w.b)} />
+      </Suspense>
+    </main>
+  );
+}
+
+function Locked({ signedIn }: { signedIn: boolean }) {
+  return (
+    <section className="mt-10 rounded-md border border-line p-5">
+      <p className={kicker}>Paid plan</p>
+      <h2 className={`mt-2 text-2xl ${display}`}>Coaching for this workout</h2>
+      <ul className="mt-3 grid gap-1 text-sm text-dim">
+        <li>Coaching cues for every movement</li>
+        <li>Pacing and setup tips</li>
+        <li>Three strategies, from finish-the-workout to send-it</li>
+        <li>Log your score, see your score to beat, climb the leaderboard</li>
+      </ul>
+      <div className="mt-5">
+        {signedIn ? (
+          <p className="text-sm text-paper">Your trial has ended. The paid plan opens here soon.</p>
+        ) : (
+          <div className="flex flex-wrap gap-3">
+            <Link href="/signup" className={primaryBtn}>Start your 7-day free trial</Link>
+            <Link href="/login" className={ghostBtn}>Sign in</Link>
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
+
+async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
+  const viewer = await getViewer();
+  if (!viewer?.paid) return <Locked signedIn={!!viewer} />;
+
+  const coaching = getCoaching(id);
+  const chain = repeatChain(id);
+  const supabase = await createClient();
+  const [{ data: wRow }, { data: mine }, ...boards] = await Promise.all([
+    supabase.from("workouts").select("score_type").eq("id", id).maybeSingle(),
+    supabase
+      .from("scores")
+      .select("id, workout_id, scale, raw, comparable, done_on, notes")
+      .eq("user_id", viewer.userId)
+      .in("workout_id", chain)
+      .order("done_on", { ascending: false }),
+    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard", { p_workout: id, p_scale: s, p_limit: 100 })),
+  ]);
+  const scoreType = wRow?.score_type ?? "reps";
+  const rows: Record<string, BoardRow[]> = {
+    rx: (boards[0].data ?? []) as BoardRow[],
+    scaled: (boards[1].data ?? []) as BoardRow[],
+    foundations: (boards[2].data ?? []) as BoardRow[],
+  };
+
+  // Score to beat: your best on this workout or any repeat of it, per division.
+  const toBeat = (["rx", "scaled", "foundations"] as const)
+    .map((s) => {
+      const list = (mine ?? []).filter((m) => m.scale === s);
+      if (!list.length) return null;
+      const best = list.reduce((a, b) => (Number(b.comparable) > Number(a.comparable) ? b : a));
+      return { scale: s, best };
+    })
+    .filter((x) => x !== null);
+
+  const today = new Date().toISOString().slice(0, 10);
+
+  return (
+    <>
+      {viewer.trialDaysLeft !== null && (
+        <p className="mt-6 text-xs uppercase tracking-widest text-dim">
+          Trial: {viewer.trialDaysLeft} {viewer.trialDaysLeft === 1 ? "day" : "days"} left
+        </p>
+      )}
+
+      {coaching ? (
+        <>
+          <section className="mt-10">
+            <p className={kicker}>Coaching cues</p>
+            <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
+              {coaching.cues.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+            </ul>
+          </section>
+          <section className="mt-10">
+            <p className={kicker}>Tips</p>
+            <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
+              {coaching.tips.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+            </ul>
+          </section>
+          <section className="mt-10">
+            <p className={kicker}>Three ways to attack it</p>
+            <div className="mt-3 grid gap-3">
+              {coaching.strategies.map((s, i) => (
+                <div key={s.name} className="rounded-md border border-line bg-surface p-4">
+                  <p className="font-mono text-[11px] text-dim">0{i + 1}</p>
+                  <h3 className={`text-xl ${display}`}>{s.name}</h3>
+                  <p className="mt-1 text-xs text-dim">{s.who}</p>
+                  <p className="mt-2 text-[15px] leading-relaxed">{s.plan}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        </>
+      ) : (
+        <p className="mt-10 text-sm text-dim">Coaching notes for this workout are being written. Score logging and the leaderboard work now.</p>
+      )}
+
+      <section className="mt-12">
+        <p className={kicker}>Score to beat</p>
+        {toBeat.length ? (
+          <ul className="mt-3 grid gap-1">
+            {toBeat.map((t) => (
+              <li key={t.scale} className="flex items-baseline gap-3">
+                <span className="w-24 text-xs uppercase tracking-widest text-dim">{scaleName[t.scale]}</span>
+                <span className={`text-3xl ${display}`}>{showScore(t.best.raw, scoreType)}</span>
+                <span className="text-xs text-dim">
+                  {t.best.workout_id !== id ? `on ${t.best.workout_id} (${yearOf(t.best.workout_id)})` : t.best.done_on}
+                </span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p className="mt-2 text-sm text-dim">Log your first score and it becomes the one to beat{chain.length > 1 ? `, here and on ${chain.filter((c) => c !== id).join(", ")}` : ""}.</p>
+        )}
+      </section>
+
+      <section className="mt-10">
+        <p className={kicker}>Log a score</p>
+        <div className="mt-3"><ScoreForm workout={id} scoreType={scoreType} tiebreak={tiebreak} today={today} /></div>
+      </section>
+
+      {!!mine?.length && (
+        <section className="mt-10">
+          <p className={kicker}>Your history</p>
+          <ul className="mt-3 divide-y divide-line border-y border-line">
+            {mine.map((m) => (
+              <li key={m.id} className="flex items-center gap-3 py-2.5 text-sm">
+                <span className="w-24 font-mono text-xs text-dim">{m.done_on}</span>
+                <span className="w-16 text-xs uppercase tracking-widest text-dim">{scaleName[m.scale]}</span>
+                <span className="flex-1 text-paper">
+                  {showScore(m.raw, scoreType)}
+                  {m.workout_id !== id && <span className="ml-2 text-xs text-dim">on {m.workout_id}</span>}
+                  {m.notes && <span className="ml-2 text-xs text-dim">{m.notes}</span>}
+                </span>
+                <form action={deleteScore}>
+                  <input type="hidden" name="id" value={m.id} />
+                  <button type="submit" className="text-xs text-dim hover:text-warn" aria-label={`Delete score from ${m.done_on}`}>Delete</button>
+                </form>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section className="mt-10">
+        <p className={kicker}>Leaderboard</p>
+        <p className="mt-1 text-xs text-dim">WODVAULT athletes only. Best score per athlete.</p>
+        <div className="mt-3"><Board rows={rows} /></div>
+      </section>
+    </>
+  );
+}

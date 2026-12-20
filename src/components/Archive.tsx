@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import { TAGS, capMinutes, type Workout } from "@/lib/workouts";
 
 export default function Archive({ workouts }: { workouts: Workout[] }) {
@@ -160,6 +161,9 @@ function Panel({ w, onClock }: { w: Workout; onClock: () => void }) {
         <button type="button" onClick={onClock} className="rounded-md border border-paper bg-paper px-3.5 py-2 text-[11px] font-semibold uppercase tracking-widest text-ink">
           Clock
         </button>
+        <Link href={`/w/${w.c}`} className="rounded-md border border-line px-3.5 py-2 text-[11px] font-semibold uppercase tracking-widest text-dim hover:text-paper">
+          Coaching, scores and leaderboard
+        </Link>
       </div>
       <div className="mt-3 flex flex-wrap gap-1.5">
         {w.r && <Tag className="border-line-2 text-paper">Repeat of {w.r}</Tag>}

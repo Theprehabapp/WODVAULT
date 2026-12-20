@@ -9,10 +9,11 @@ export default function Signup() {
     <main className="mx-auto max-w-md px-4 py-10">
       <Link href="/" className="font-display text-2xl font-extrabold italic tracking-tight">WODVAULT</Link>
       <p className={`mt-8 ${kicker}`}>Create your account</p>
-      <h1 className={`mt-2 text-4xl ${display}`}>Start tracking</h1>
+      <h1 className={`mt-2 text-4xl ${display}`}>7 days free</h1>
       <p className="mt-3 text-dim">
-        No password. We email you a link to sign in. Your details help us show you where you stack up against athletes
-        like you.
+        Every workout stays free to search. Your account also unlocks 7 days of the paid plan: coaching cues, tips,
+        three strategies per workout, score logging and the leaderboard. No card needed. We email you a link to sign in,
+        no password.
       </p>
       <SignupForm />
       <p className="mt-6 text-sm text-dim">
