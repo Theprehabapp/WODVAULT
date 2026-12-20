@@ -26,4 +26,8 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 21.2 | verified, advice checked | boxrox 21.2 standards (from the official scorecard) | 2026-12-20 | Arms alternate every rep; two-foot take-off; no step-ups in Rx |
 | 21.3 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect 21.3/21.4; wodprep 21.3/21.4 | 2026-12-20 | One bar for both; bar beyond 8ft line from rig; 1 min rests |
 | 21.4 | verified, advice checked | boxrox 21.3/21.4 standards; wodconnect; morningchalkup 21.3/21.4 | 2026-12-20 | 7 min from end of 21.3; bar touches floor before clean; load own bar |
+| 20.1 | verified, advice checked | boxrox 20.1 standards (from the official scorecard) | 2026-12-20 | Every rep from the floor; bar-facing burpee two-foot take-off, perpendicular |
+| 20.2 | verified, advice checked | boxrox 20.2 standards; official 20.2 analysis (median 449 men / 386 women reps) | 2026-12-20 | No re-dip on thruster; rounds of 34 reps |
+| 20.4 | verified, advice checked | boxrox 20.4 standards; official 20.4 analysis | 2026-12-20 | Pistols alternate every rep; box step-down allowed; no hang cleans |
+| 20.5 | verified, advice checked | boxrox 20.5 standards (from the official scorecard); official 20.5 analysis | 2026-12-20 | 240 reps; tiebreak at 80 cal + 120 WB, so non-finishers bank those first |
 | all others | unchecked | | | |
