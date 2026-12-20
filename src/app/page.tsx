@@ -18,10 +18,10 @@ export default function Home() {
         </div>
 
         <h1 className="mt-8 font-display text-[clamp(22px,5.6vw,34px)] font-extrabold italic uppercase leading-[1.05] tracking-tight">
-          One app. Every Open. Everyone in.
+          One app. Every workout<br />just one click away.
         </h1>
         <p className="mt-4 max-w-[56ch] text-[17px] leading-relaxed text-dim">
-          Every Open workout since 2011, just a few clicks away. Log your score and take your place on the board.
+          Every Open workout since 2011.
         </p>
 
         {/* Product video slot: shows once /public/promo.mp4 (and promo-poster.jpg) are added. */}
