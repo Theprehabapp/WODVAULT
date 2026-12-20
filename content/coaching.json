@@ -463,65 +463,70 @@
  },
  "22.2": {
   "standards": [
-   "Deadlifts: flat back, bar close, full lockout of hips and knees at the top.",
-   "Bar facing burpees: chest to the floor, facing the bar, two-foot jump over it.",
-   "Touch-and-go deadlifts only when your back stays flat.",
-   "Land the burpee jump close to the bar so you're ready for the next one."
+   "Deadlift: 102kg (225lb) men, 70kg (155lb) women. Hands outside the knees, so no sumo. Hips and knees fully locked out at the top.",
+   "Bar-facing burpee: face the bar, chest and thighs to the floor. Jump over with both feet leaving the floor together. No stepping over in Rx.",
+   "Touching the bar on the burpee is a no-rep.",
+   "The reps go 1 to 10 and back down to 1. That's 100 deadlifts and 100 burpees. 10 minute cap, no tiebreak."
   ],
   "tips": [
-   "The ladder peaks at 10, so the middle sets are the biggest. Stay patient there.",
-   "Burpees are your rest from the bar. Keep them steady.",
-   "Count your sets on the way down. It's easy to lose your place at 10.",
-   "Plan your deadlift breaks before the 10, 9 and 8."
+   "**Plan for the cap.** If you don't finish inside 10 minutes, your score is total reps, so the middle of the ladder is where it's won. Don't spend everything on the way up.",
+   "**Break the deadlifts before you need to.** I'd go unbroken to about 5 or 6, then split the bigger sets. Your grip and back go before your lungs do.",
+   "**Don't clip the bar.** Jumping wide over a 102kg bar with tired legs is where no-reps happen. A slightly bigger jump costs less than a repeated rep.",
+   "**Count out loud on the way back down.** Losing your place at 9 or 8 is common and costly.",
+   "**Burpees are your rest from the bar.** Steady, never stopped."
   ],
   "strategies": [
    {
-    "name": "Finish under 10",
-    "who": "Athletes for whom 102/70kg is heavy.",
-    "plan": "Singles on the deadlifts from the start, every 4 to 5 seconds. Steady burpees with no stops."
+    "name": "Get it done",
+    "who": "102/70kg is heavy for you.",
+    "plan": "Singles on the deadlift from about set 4, one every 5 or 6 seconds. Steady burpees. Your goal is getting through the 10s before the cap."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Touch-and-go up to 6, then break into 5s or smaller. Burpees at a steady rhythm. Aim to finish in 8 to 9 minutes."
+    "who": "Most of you.",
+    "plan": "Unbroken to 5, then split 6s and up into two sets. Steady burpees. Aim to hit the 10s around halfway and push the way down."
    },
    {
     "name": "Send it",
-    "who": "Strong athletes.",
-    "plan": "Unbroken deadlifts throughout and fast burpees. Sub 7 minutes is a strong time."
+    "who": "This weight is light for you.",
+    "plan": "Unbroken deadlifts up to the 8s, quick burpees, and chase a finish under the cap. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "22.1": {
   "standards": [
-   "Wall walks: start face down, walk to the line with both hands, then walk all the way back.",
-   "Dumbbell snatch: head of the dumbbell touches the floor, hips drive it overhead to a locked elbow.",
-   "Box jump overs: two-foot take off. You can jump over or land on top.",
-   "Switch arms on the snatch when you like."
+   "Wall walk: tape a start line 60in (152cm) from the wall for men, 55in (140cm) for women, and a second line 10in (25cm) out from the wall. Each rep starts and finishes with both hands on the start line. Both hands touch the 10in line at the top. Feet stay on the wall on the way down until both hands are back on the start line.",
+   "Dumbbell snatch: both heads of the dumbbell on the floor to start, overhead in one motion to full lockout. Arms alternate every rep. Touch-and-go is fine, bouncing isn't. No clean and jerk.",
+   "Box jump-over: both feet start on one side, two-foot take-off, only your feet touch the box. Jump clean over or land on top and step down. No rebounding into the next jump, and the box can't be angled.",
+   "Loads: 22.5kg (50lb) dumbbell and 60cm (24in) box for men, 15kg (35lb) and 50cm (20in) for women."
   ],
   "tips": [
-   "Wall walks are the slowest part of every round and they get slower. Hold a steady rhythm from round 1 rather than racing the first few.",
-   "Score is total reps, so a round is 30 reps. Knowing your round time tells you early whether you're on track.",
-   "Set the box, dumbbell and wall in a tight triangle so each transition is two or three steps.",
-   "Step down off the box instead of jumping down. It saves your calves and your breath."
+   "**The wall walks decide this one.** Three a round doesn't sound like much. By round 6 your shoulders will disagree. Pace them from round 1.",
+   "**Switch arms every rep on the snatch.** That's the standard, not a choice. Twelve reps is six a side, so plan your grip change into the movement.",
+   "**No rebounding on the box.** Land, settle both feet, then go again. If you're bouncing straight into the next jump, you're giving away reps to a judge.",
+   "**Lie down for a breath between wall walks if you need it.** It's faster than failing one halfway up.",
+   "**A round is 30 reps.** Time your first two rounds. If round 3 is more than 15 seconds slower, you went out too hard.",
+   "**Set up tight.** Wall, dumbbell and box close enough that every transition is two or three steps."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes, especially if wall walks are new.",
-    "plan": "Wall walks with a short rest lying on the floor between reps if you need it. Snatches unbroken, switching arms at 6. Box jump overs at a steady jog. Aim for every round within 10 seconds of the last."
+    "name": "Get it done",
+    "who": "Wall walks are new or hard for you.",
+    "plan": "Rest on the floor between every wall walk. Snatches in two sets of 6. Box jump-overs at a walk-and-jump pace. Your aim is every round looking the same."
    },
    {
-    "name": "Negative split",
-    "who": "Athletes who know their engine.",
-    "plan": "Hold back for 10 minutes at a pace that feels too easy, then lift the box and snatch pace for the last 5. Most of your gain comes in the final 3 rounds."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "Wall walks with a breath on the floor between reps. Snatches unbroken, alternating every rep. Steady box jump-overs. Hold that for 10 minutes, then lift the snatch and box pace for the last 5."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes with strong shoulders.",
-    "plan": "No rest between wall walks, unbroken snatches and rebounding box jump overs from the start. Round times under 1 minute for as long as you can hold them."
+    "who": "Strong shoulders and a big engine.",
+    "plan": "Wall walks linked with no floor rest, unbroken snatches, quick box jump-overs with a tight reset on landing. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "21.4": {
   "standards": [

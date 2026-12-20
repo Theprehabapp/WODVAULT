@@ -6,7 +6,8 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
 | 15.4 | verified | wodconnect.com/workouts/open-15-4--9; South Brooklyn gym blog, 2016-02-10 Open 15.4 post | 2026-12-20 | Ladder: HSPU +3 each round, cleans +3 every 3 rounds |
-| 22.1 | verified (official) | official 22.1 Rx scorecard PDF (Games assets site, 2022-02) | 2026-12-20 | Box 24/20in stated on scorecard |
+| 22.1 | verified (official), advice checked | official 22.1 Rx scorecard PDF (Games assets site, 2022-02); boxrox 22.1 standards | 2026-12-20 | Arms alternate every rep; no rebounding on box jump-overs; wall walk lines 60/55in and 10in |
+| 22.2 | verified (official), advice checked | official 22.2 Rx scorecard (Games assets site, 2022-03); theprogrm 22.2 strategy | 2026-12-20 | No sumo; both feet leave together over the bar; touching the bar is a no-rep |
 | 24.3 | verified, advice checked | coachweb.com 24.3; theprogrm.com 24.3 | 2026-12-20 | Thruster 95/65lb then 135/95lb; tiebreak added |
 | 26.1 | verified (official), advice checked | official 26.1 Rx scorecard V9 (Games assets site, 2026-02); official 26.1 analysis article | 2026-12-20 | Standards from scorecard; under 1% finished Rx; 75th pct Rx women 18-34 = 237 reps |
 | 26.2 | verified (official), advice checked | official 26.2 Rx scorecard V8 (Games assets site, 2026-03); official 26.2 analysis article; theprogrm.com 26.2 | 2026-12-20 | Dumbbell 50/35lb confirmed (16-54); lunge in 20ft sections, unbroken, one arm; 13% men / 4% women finished; pile-up at rep 112 |
