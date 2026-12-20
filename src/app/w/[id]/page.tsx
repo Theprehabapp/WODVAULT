@@ -8,6 +8,7 @@ import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
 import { workouts } from "@/lib/workouts";
 import { deleteScore } from "@/app/w/actions";
+import Rich from "@/components/Rich";
 import ScoreForm from "@/components/ScoreForm";
 import Board, { type BoardRow } from "@/components/Board";
 import { display, ghostBtn, kicker, primaryBtn } from "@/components/ui";
@@ -156,7 +157,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
           <section className="mt-10">
             <p className={kicker}>Tips</p>
             <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
-              {coaching.tips.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+              {coaching.tips.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3"><Rich text={c} /></li>)}
             </ul>
           </section>
           <section className="mt-10">
@@ -167,7 +168,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
                   <p className="font-mono text-[11px] text-dim">0{i + 1}</p>
                   <h3 className={`text-xl ${display}`}>{s.name}</h3>
                   <p className="mt-1 text-xs text-dim">{s.who}</p>
-                  <p className="mt-2 text-[15px] leading-relaxed">{s.plan}</p>
+                  <p className="mt-2 text-[15px] leading-relaxed"><Rich text={s.plan} /></p>
                 </div>
               ))}
             </div>
