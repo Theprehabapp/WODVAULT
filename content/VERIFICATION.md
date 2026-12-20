@@ -17,4 +17,8 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 25.2 | verified, advice checked | theprogrm.com 25.2; barbend 25.2 announcement (repeat of 22.3, same standards) | 2026-12-20 | |
 | 24.1 | verified, advice checked | boxrox 24.1 details; coachweb.com 24.1 | 2026-12-20 | Each snatch set on one arm; burpee take-off rule not found, so not stated |
 | 24.2 | verified, advice checked | theprogrm.com 24.2; coachweb.com 24.2; boxrox 24.2 standards | 2026-12-20 | 185/125lb deadlift; 10m row = 1 rep; no tiebreak |
+| 23.1 | verified (official), advice checked | official 23.1 Rx scorecard (Games assets site, 2023-02); barbend 23.1 release | 2026-12-20 | Ring muscle-ups; rig 8ft from rower and bar; tiebreak = last full set of cleans |
+| 23.2a | verified (official), advice checked | official 23.2 class plan PDF (2023-02); coachweb 23.2 standards | 2026-12-20 | Shuttle: both feet and one hand past the line |
+| 23.2b | verified (official), advice checked | official 23.2 class plan PDF; coachweb 23.2 standards | 2026-12-20 | Bars preloaded, unlimited attempts |
+| 23.3 | verified (official), advice checked | official 23.3 Rx scorecard (Games assets site, 2023-03); barbend 23.3 | 2026-12-20 | Snatch loads confirmed; no hang, no bounce |
 | all others | unchecked | | | |
