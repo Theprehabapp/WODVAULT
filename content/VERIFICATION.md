@@ -5,7 +5,6 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
-| 15.4 | verified | wodconnect.com/workouts/open-15-4--9; South Brooklyn gym blog, 2016-02-10 Open 15.4 post | 2026-12-20 | Ladder: HSPU +3 each round, cleans +3 every 3 rounds |
 | 22.1 | verified (official), advice checked | official 22.1 Rx scorecard PDF (Games assets site, 2022-02); boxrox 22.1 standards | 2026-12-20 | Arms alternate every rep; no rebounding on box jump-overs; wall walk lines 60/55in and 10in |
 | 22.2 | verified (official), advice checked | official 22.2 Rx scorecard (Games assets site, 2022-03); theprogrm 22.2 strategy | 2026-12-20 | No sumo; both feet leave together over the bar; touching the bar is a no-rep |
 | 24.3 | verified, advice checked | coachweb.com 24.3; theprogrm.com 24.3 | 2026-12-20 | Thruster 95/65lb then 135/95lb; tiebreak added |
@@ -47,4 +46,20 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 17.3 | verified (official), advice checked | official 17.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Power snatch + OHS not allowed Rx; cutoffs 8/12/16/20/24 |
 | 17.4 | verified (official), advice checked | official 17.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU, 36x24in hand box; tiebreak last full set |
 | 17.5 | verified (official), advice checked | official 17.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 40 min cap; no tiebreak |
+| 16.1 | verified (official), advice checked | official 16.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 5ft = 1 rep; drop = back to last 5ft mark; no tiebreak stated |
+| 16.2 | verified (official), advice checked | official 16.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 4 min per round; tiebreak after each DU set; power clean + FS allowed |
+| 16.3 | verified (official), advice checked | official 16.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Any snatch style; tiebreak last full round |
+| 16.4 | verified (official), advice checked | official 16.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU; tiebreak = row finish time |
+| 16.5 | verified (official), advice checked | official 16.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No cap, no tiebreak |
+| 15.1 | verified (official), advice checked | official 15.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Same running clock into 15.1a; snatch any style |
+| 15.1a | verified (official), advice checked | official 15.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 6 min from 9:00; same bar, load yourself, no help |
+| 15.2 | verified (official), advice checked | official 15.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 3 min windows, 2 rounds; ends when window missed; no tiebreak stated |
+| 15.3 | verified (official), advice checked | official 15.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Starts on rings; tiebreak = last DU set |
+| 15.4 | verified (official), advice checked | official 15.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Kipping HSPU; tiebreak at third clean set of each level |
+| 15.5 | verified (official), advice checked | official 15.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No cap, no tiebreak |
+| 14.1 | verified (official), advice checked | official 14.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 10 min AMRAP; no tiebreak stated |
+| 14.2 | verified (official), advice checked | official 14.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Window totals 40/88/144/208/280/360 |
+| 14.3 | verified (official), advice checked | official 14.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | One bar, load yourself; step-downs allowed; tiebreak after each box set |
+| 14.4 | verified (official), advice checked | official 14.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Tiebreak at 30th clean or 20th MU |
+| 14.5 | verified (official), advice checked | official 14.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No cap, no tiebreak |
 | all others | unchecked | | | |
