@@ -20,13 +20,12 @@ export default function Home() {
           <Link href="/account" className="text-xs font-semibold uppercase tracking-widest text-dim hover:text-paper">Your account</Link>
         </div>
 
-        <p className="mt-8 text-[11px] font-semibold uppercase tracking-[0.3em] text-dim">Every Open workout, {first} to {last}</p>
-        <h1 className="mt-3 font-display text-[clamp(34px,9vw,56px)] font-extrabold italic uppercase leading-[0.95] tracking-tight">
-          Know the workout.<br />Know your number.<br />Beat it.
+        <h1 className="mt-10 font-display text-[clamp(34px,9vw,56px)] font-extrabold italic uppercase leading-[0.95] tracking-tight">
+          Every Open workout since 2011.
         </h1>
-        <p className="mt-4 max-w-[56ch] text-dim">
-          Find any workout in two taps, see the loads in kilos and pounds, and run the clock. Log your scores and you&apos;ll
-          always know the one you need to beat when a workout comes back around.
+        <p className="mt-4 max-w-[56ch] text-[17px] leading-relaxed text-dim">
+          All {workouts.length}, {first} to {last}, without digging through the Games site. Loads in kilos and pounds, the
+          standards, a clock, and your past scores, so when a workout comes back around you know the number you&apos;re chasing.
         </p>
 
         {/* Product video slot: shows once /public/promo.mp4 (and promo-poster.jpg) are added. */}
@@ -47,11 +46,11 @@ export default function Home() {
         )}
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
-          <a href="/signup" className="rounded-md border border-paper bg-paper px-5 py-3 text-xs font-bold uppercase tracking-[0.15em] text-ink">
-            Start your 7-day free trial
+          <a href="/signup" className="rounded-sm border border-paper bg-paper px-5 py-3 text-sm font-bold text-ink">
+            Try it free for 7 days
           </a>
-          <a href="#archive" className="rounded-md border border-line px-5 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-dim hover:text-paper">
-            Browse workouts
+          <a href="#archive" className="rounded-sm border border-line px-5 py-3 text-sm font-semibold text-dim hover:text-paper">
+            Search the workouts
           </a>
         </div>
       </header>

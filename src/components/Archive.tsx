@@ -89,14 +89,14 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
           return (
             <div key={w.c}>
               {showYear && (
-                <h2 className="pt-6 pb-2 font-display text-2xl font-extrabold italic tracking-tight text-line-2">{w.y}</h2>
+                <h2 className="border-b border-line pt-8 pb-1.5 font-mono text-xs text-dim">{w.y}</h2>
               )}
-              <div className={`relative mb-2 overflow-hidden rounded-lg border bg-surface ${open ? "border-line-2 shadow-[inset_2px_0_0_var(--paper)]" : "border-line"}`}>
+              <div className={`relative border-b border-line ${open ? "bg-surface shadow-[inset_2px_0_0_var(--paper)]" : ""}`}>
                 <button
                   type="button"
                   aria-expanded={open}
                   onClick={() => setOpenId(open ? null : w.c)}
-                  className="flex w-full items-center gap-3 py-3 pr-11 pl-3.5 text-left"
+                  className="flex w-full items-center gap-3 py-3 pr-11 pl-1 text-left"
                 >
                   <span className="min-w-[3em] font-display text-lg font-extrabold italic tracking-tight tabular-nums">{w.c}</span>
                   <span className="min-w-0 flex-1 text-sm leading-snug">
@@ -133,7 +133,7 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`shrink-0 whitespace-nowrap rounded-full border px-2.5 py-1 font-mono text-[10px] uppercase tracking-widest ${
+      className={`shrink-0 whitespace-nowrap rounded-sm border px-2 py-1 font-mono text-[10px] uppercase tracking-widest ${
         on ? "border-paper bg-paper font-semibold text-ink" : "border-line text-dim"
       }`}
     >
