@@ -175,7 +175,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
           </section>
         </>
       ) : (
-        <p className="mt-10 text-sm text-dim">Coaching notes for this workout are being written. Score logging and the leaderboard work now.</p>
+        <p className="mt-10 text-sm text-dim">Coaching notes for this workout are being checked against the official standards before they go up. Score logging and the leaderboard work now.</p>
       )}
 
       <section className="mt-12">

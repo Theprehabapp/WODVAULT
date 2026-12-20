@@ -9,12 +9,16 @@ export interface Strategy {
 }
 export interface Coaching {
   standards: string[];
+  checked?: string; // date the notes were checked against official sources
   tips: string[];
   strategies: Strategy[];
 }
 
 const all = data as Record<string, Coaching>;
 
+// Notes only show once the workout and the advice have been checked against
+// official sources (see content/VERIFICATION.md). Unchecked notes stay hidden.
 export function getCoaching(id: string): Coaching | null {
-  return all[id] ?? null;
+  const c = all[id];
+  return c && c.checked ? c : null;
 }

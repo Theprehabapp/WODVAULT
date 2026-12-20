@@ -1,96 +1,102 @@
 {
  "26.3": {
   "standards": [
-   "Burpee over the bar: chest to the floor, then jump or step up and two-foot take off over the bar. Land facing the bar for the next rep.",
-   "Cleans: bar starts on the floor every rep. Hips and shoulders rise together, then a fast elbow turnover so you finish standing with the bar on the shoulders.",
-   "Thrusters: catch the clean high on the shoulders, elbows up, full depth with the hip crease below the knee, then drive straight to lockout overhead.",
-   "As the bar gets heavier, touch-and-go only if your back stays flat. A lost position at 61/38kg costs more than a quick reset."
+   "Burpee over the bar: chest and thighs touch the floor, back up to both feet with hands off the floor, then jump over the bar with both feet leaving the ground. Rx athletes can't step over. A no-rep means redoing the whole burpee.",
+   "Clean: bar starts on the floor every rep, any style except a hang clean. Finish with hips and knees fully extended, feet in line and elbows in front of the bar. Bouncing the bar off the floor is a no-rep.",
+   "Thruster: hip crease below the top of the knee, finish with hips, knees and arms locked and the bar over or behind the middle of your body. A front squat then a jerk isn't allowed.",
+   "One barbell. You change your own plates, and only after the 2nd and 4th sets of thrusters. Loads: women 29, 34, 38kg (65, 75, 85lb), men 43, 52, 61kg (95, 115, 135lb)."
   ],
   "tips": [
+   "**Only a few dozen people finished this Rx worldwide.** Most got capped on the thrusters at weight 2. That's where to plan your day, not stage 3.",
+   "**Thrusters are the hard part, not the cleans.** Most people can clean more than they can thruster. Save your legs and shoulders for them.",
    "**Stage 1 is a trap.** It's light enough to sprint, and you've still got to do it twice more with more on the bar. Hold back.",
-   "**144 burpees. That's where your time goes.** Find a rhythm you can hold for all of them and stop thinking about it.",
-   "**Plates stacked and ready before you start.** Each load change should take seconds, not a hunt around the floor.",
-   "**Breathe at the top, never in the bottom.** Top of the clean, top of the thruster."
+   "**You change plates yourself, between rounds only.** Have them stacked next to the bar so it takes seconds. The clock doesn't stop.",
+   "**Your tiebreak is taken after each set of thrusters.** If you're close to the cap, finish the thruster set."
   ],
   "strategies": [
    {
-    "name": "Finish stage 2",
-    "who": "61/38kg is close to your max.",
-    "plan": "Same burpee pace from start to finish. Singles on the cleans from rep one so your back is fresh for the thrusters. Thrusters in 4s. A clean stage 2 and whatever you can get in stage 3 is a good day."
+    "name": "Through weight 2",
+    "who": "Most of you.",
+    "plan": "Same burpee pace from start to finish. Singles on the cleans from rep one. Thrusters in sets of 4 to 6 at weight 2. For Rx women 18 to 34, 220 reps was the 90th percentile, which is still inside stage 3's first round. Getting through stage 2 is a strong day."
    },
    {
-    "name": "Even stages",
-    "who": "You can cycle the stage 3 bar.",
-    "plan": "Touch-and-go 3s on the cleans in stage 1, quick singles after that. Thrusters 6-6, then 4-4-4 in stage 3. Keep every round within 30 seconds of your first."
+    "name": "Into weight 3",
+    "who": "You can thruster the weight 3 bar for a few reps.",
+    "plan": "Touch-and-go cleans in stage 1, quick singles after that. Thrusters 6-6 at weight 2. There was a big pile-up at rep 204, the first clean at weight 3. Get past it."
    },
    {
     "name": "Send it",
-    "who": "Chasing the top of the board.",
-    "plan": "Unbroken stage 1, touch-and-go cleans in stage 2, hard but steady burpees, quick singles and two sets of thrusters in stage 3. If stage 1 didn't feel easy, this isn't your plan."
+    "who": "You're chasing a finish.",
+    "plan": "Unbroken stage 1, touch-and-go cleans at weight 2, two sets of thrusters at weight 3. A few dozen people did this. If stage 1 didn't feel easy, this isn't your plan."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "26.2": {
   "standards": [
-   "Overhead lunge: lock the elbow, bicep by the ear, and keep the dumbbell stacked over your shoulder and hip. Back knee touches the ground every step.",
-   "Alternating snatch: dumbbell head touches the ground between your feet, hips drive it up, and you switch hands at the floor, not in the air.",
-   "Pull ups: chin clearly over the bar. Chest to bar: contact below the collarbone. Ring muscle ups: false grip only if you already use it, and a full lockout on top.",
-   "Switch the dumbbell to the other arm halfway through the lunge to spread the shoulder load."
+   "Dumbbell overhead walking lunge: done in 20ft (6m) sections, each counting as one rep, four per round. Each section is one arm and unbroken. You can't put the dumbbell down mid-section, and a no-rep means redoing the whole section.",
+   "Alternating dumbbell snatch: dumbbell head touches the floor, finish locked out overhead, and swap hands each rep.",
+   "Pull-ups: chin over the bar. Chest-to-bar: chest clearly touches the bar below the collarbone. Ring muscle-ups: full lockout on top of the rings.",
+   "Dumbbell: 22.5kg (50lb) men, 15kg (35lb) women, ages 16 to 54."
   ],
   "tips": [
-   "**Round 3 is the workout.** Everything before it is getting to the rings with something left in your grip and shoulders.",
-   "**The lunges aren't a rest.** They cook the shoulder you need for pulling. Walk them steady and put the dumbbell down the second your arm drifts forward.",
-   "**Break the pulling early.** Sets you could repeat all day beat one hero set and a fail in round 2.",
-   "**Chalk before every pulling set.** Every one. It's free."
+   "**Only 13 percent of men and 4 percent of women finished.** For most people, the score is how many muscle-ups you get.",
+   "**Muscle-ups start at rep 113.** That's where the huge pile-up was. Everything before it is about getting there with grip and shoulders left.",
+   "**You can't put the dumbbell down in a lunge section.** Each 20ft is one arm, unbroken. Swap arms between sections, never in the middle.",
+   "**Your tiebreak is taken after each set of snatches.** Get the round 3 snatches done before the cap if you can.",
+   "**Chalk before every pulling set.** It's free."
   ],
   "strategies": [
    {
     "name": "Get to the rings",
     "who": "You've got muscle ups but can't link many.",
-    "plan": "Steady lunges, snatches 10 and 10, pull ups 10-10, chest to bar in 5s. Get to the rings with 5 minutes left and do singles every 15 to 20 seconds. That's your score."
+    "plan": "Steady lunges, snatches 12-8, pull ups 12-8, chest to bar 8-7-5. Aim to reach the rings with around 5 minutes left. Then singles every 15 to 20 seconds. That's your score."
    },
    {
     "name": "Controlled",
     "who": "Solid gymnast, want to finish.",
-    "plan": "Unbroken snatches, pull ups 12-8, chest to bar 8-6-6, muscle ups in 3s to 5s. Rest before you fail, not after."
+    "plan": "Unbroken snatches, pull ups unbroken or 12-8, chest to bar in two or three sets, then short muscle-up sets. Rest before you fail, not after."
    },
    {
     "name": "Send it",
-    "who": "10 plus ring muscle ups fresh.",
-    "plan": "Fast lunges with no set downs, unbroken snatches and pull ups, chest to bar in two, muscle ups in two or three. The lunges are where you buy your time."
+    "who": "10 plus ring muscle-ups fresh, even when tired.",
+    "plan": "Fast lunges, unbroken snatches, pull ups and chest to bar, muscle-ups in two or three sets. Only worth it if your muscle-ups hold up under fatigue. If they don't, you'll be sitting under the rings."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "26.1": {
   "standards": [
-   "Wall balls: full squat with the hip crease below the knee, then drive the ball through the target. Catch it high and ride it straight down into the next squat.",
-   "Box jump overs: two-foot take off. You can jump over or land on top, as long as both feet leave the ground together.",
-   "Medicine ball step overs: hold the ball, step up onto the box and down the other side. Keep the ball close to your chest so it doesn't pull you forward.",
-   "Breathe on the way up on wall balls, never at the bottom."
+   "Wall-ball shots: start with the ball in front of you. Hip crease clearly below the knee, and the centre of the ball hits above the target (3m/10ft men, 2.7m/9ft women).",
+   "Box jump-overs: start with both feet on the ground beside the box. Rx athletes take off with two feet. Both feet touch the top of the box, then step or jump down the far side. The rep counts when both feet are on the floor on the other side.",
+   "Medicine-ball box step-overs: hold the ball any way you like, but it can't rest on your thigh or touch the box. Both feet reach the top, then step down. You don't have to alternate legs.",
+   "One ball for the whole workout. The box must be at least 3m (10ft) from the wall-ball station."
   ],
   "tips": [
+   "**Fewer than 1 percent finished this Rx.** Most people got capped in the 66. Plan around that, not around a finish.",
    "**246 wall balls. That's the workout.** The box is your rest, so treat it like rest. Step down, breathe, get back to the ball.",
-   "**Decide your sets before 3, 2, 1.** If you make it up on the fly at the 66, you'll make it up badly. I'd go 20-16-16-14 and hold myself to it.",
-   "**Short rests, every time.** Three breaths, ball back up. The second you start looking around, you've rested too long.",
-   "**Set the ball and box a couple of steps apart.** You'll walk that gap 12 times. Don't make it longer than it needs to be."
+   "**Decide your 66 before 3, 2, 1.** Make it up on the fly and you'll make it up badly. Something like 20-16-16-14, and hold yourself to it.",
+   "**Your tiebreak is taken after every box set.** If you're going to be capped, finish the box set first. It locks in a better tiebreak.",
+   "**The box has to be at least 3m from the wall.** You'll walk that 12 times, so walk with purpose. No wandering."
   ],
   "strategies": [
    {
-    "name": "Just finish",
+    "name": "Through the 66",
     "who": "Most of you.",
-    "plan": "For most of you, 66 unbroken wall balls isn't happening, and that's fine. Sets of 10 from the first rep, 3 to 5 breaths between. You'll be surprised how far that gets you."
+    "plan": "This is where the biggest group got capped, so getting through it is a good day. Sets of 10 from the first rep, 3 to 5 breaths between, steady on the box. If you finish the 66 and the step-overs after it, you're ahead of most of the field."
    },
    {
-    "name": "Big sets",
+    "name": "Into the second 40",
     "who": "You can do 40 unbroken fresh.",
-    "plan": "20 unbroken, 15-15, 20-20, 22-22-22, then 20s on the way back out. Steady jog on the box."
+    "plan": "20 unbroken, 15-15, 20-20, 22-22-22, then sets of 10 to 15. Steady on the box. For Rx women 18 to 34, 237 reps was the 75th percentile, which is 9 reps into the second 40."
    },
    {
     "name": "Send it",
     "who": "Your wall balls don't break.",
-    "plan": "Unbroken 20 and 30, 25-15, 66 in three, unbroken on the way out, rebounding box jump overs. If you're not sure this is you, it isn't."
+    "plan": "Unbroken 20 and 30, 25-15, the 66 in three, then unbroken on the way out with rebounding box jump-overs. Under 1 percent finished. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "25.3": {
   "standards": [
