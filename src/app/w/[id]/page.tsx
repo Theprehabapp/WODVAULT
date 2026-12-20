@@ -40,7 +40,7 @@ export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
   return (
     <main className="mx-auto max-w-2xl px-4 py-8">
       <nav className="flex items-center justify-between">
-        <Link href="/" aria-label="WODVAULT home"><Logo size={22} /></Link>
+        <Link href="/" aria-label="WODVAULT home"><Logo size={24} /></Link>
         <Link href="/#archive" className="text-xs uppercase tracking-widest text-dim hover:text-paper">All workouts</Link>
       </nav>
       <p className={`mt-10 ${kicker}`}>{w.y}{w.r ? ` · Repeat of ${w.r}` : ""}</p>

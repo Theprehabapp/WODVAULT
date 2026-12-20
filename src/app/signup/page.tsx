@@ -8,7 +8,7 @@ export const metadata = { title: "Create your account - WODVAULT" };
 export default function Signup() {
   return (
     <main className="mx-auto max-w-md px-4 py-10">
-      <Link href="/" aria-label="WODVAULT home"><Logo size={22} /></Link>
+      <Link href="/" aria-label="WODVAULT home"><Logo size={24} /></Link>
       <p className={`mt-8 ${kicker}`}>Create your account</p>
       <h1 className={`mt-2 text-4xl ${display}`}>7 days free</h1>
       <p className="mt-3 text-dim">

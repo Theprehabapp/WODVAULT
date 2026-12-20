@@ -107,7 +107,7 @@ async function Progress({ userId }: { userId: string }) {
 export default function Account() {
   return (
     <main className="mx-auto max-w-md px-4 py-10">
-      <Link href="/" aria-label="WODVAULT home"><Logo size={22} /></Link>
+      <Link href="/" aria-label="WODVAULT home"><Logo size={24} /></Link>
       <p className={`mt-8 ${kicker}`}>Your account</p>
       <Suspense fallback={<p className="mt-4 text-dim">Loading...</p>}>
         <AccountBody />

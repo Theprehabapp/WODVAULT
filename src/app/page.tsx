@@ -13,7 +13,7 @@ export default function Home() {
     <main>
       <header className="mx-auto max-w-3xl px-4 pt-6 pb-8">
         <div className="flex items-center justify-between">
-          <Logo size={28} />
+          <Logo size={34} />
           <Link href="/account" className="text-xs font-semibold uppercase tracking-widest text-dim hover:text-paper">Your account</Link>
         </div>
 
