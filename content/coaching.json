@@ -1117,127 +1117,129 @@
  },
  "11.6": {
   "standards": [
-   "Thrusters: high elbows, hip crease below the knee, drive straight to lockout overhead. Let the bar bounce off the shoulders into the next rep.",
-   "Chest to bar: contact below the collarbone every rep. Short, snappy kip from the shoulders.",
-   "Grab the pull up bar straight after the last thruster. The transition is free time if you're quick.",
-   "Breathe at the top of each thruster."
+   "Thruster: 45kg (100lb) men, 29kg (65lb) women. From the floor, no rack. A squat clean into the first rep is fine. Hip crease below the knees, finish locked out.",
+   "Chest-to-bar: arms straight at the bottom, chest touches the bar. Any style of pull-up.",
+   "7 minute AMRAP. 3 and 3, 6 and 6, 9 and 9, adding 3 each round. Finishing rounds takes you to 6, 18, 36, 60, 90, 126 and 168 reps."
   ],
   "tips": [
-   "The reps climb by 3 each round, so the clock runs out in the middle of a big set. The question is only how far you get.",
-   "Seven minutes is short. Don't hold back for a second half that never comes.",
-   "Keep the barbell under the pull up bar so the transition is one step.",
-   "Chest to bar fails first for most. Break them early in the 12s and 15s before your grip goes."
+   "**You'll see this again as 12.5 and 18.5.** Write down your score.",
+   "**The ladder catches everyone.** Early rounds are fast. Don't stand around in them.",
+   "**Break chest-to-bar before you fail.** A failed rep costs more than a planned rest.",
+   "**Thrusters straight off the floor into a squat clean.** No wasted reps getting set."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes who break on chest to bar.",
-    "plan": "Unbroken thrusters up to the 9s, then 5s. Chest to bar in sets of 3 to 5 from the 9s."
+    "name": "Get it done",
+    "who": "Chest-to-bar is hard work.",
+    "plan": "Thrusters unbroken to 9, chest-to-bar in sets of 3."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Unbroken everything up to the 12s, then break thrusters once per set and chest to bar into two or three sets."
+    "who": "Most of you.",
+    "plan": "Unbroken to the 9s, then thrusters in two sets and chest-to-bar in two or three."
    },
    {
     "name": "Send it",
-    "who": "Strong gymnasts with good engines.",
-    "plan": "Unbroken up to the 15s, then quick, short breaks. Aim to be in the 18s or beyond."
+    "who": "Big sets on both.",
+    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "12.5": {
   "standards": [
-   "Thrusters: high elbows, hip crease below the knee, drive straight to lockout overhead. Let the bar bounce off the shoulders into the next rep.",
-   "Chest to bar: contact below the collarbone every rep. Short, snappy kip from the shoulders.",
-   "Grab the pull up bar straight after the last thruster. The transition is free time if you're quick.",
-   "Breathe at the top of each thruster."
+   "Thruster: 45kg (100lb) men, 29kg (65lb) women. From the floor, no rack. A squat clean into the first rep is fine. Hip crease below the knees, finish locked out.",
+   "Chest-to-bar: arms straight at the bottom, chest touches the bar. Any style of pull-up.",
+   "7 minute AMRAP. 3 and 3, 6 and 6, 9 and 9, adding 3 each round."
   ],
   "tips": [
-   "The reps climb by 3 each round, so the clock runs out in the middle of a big set. The question is only how far you get.",
-   "Seven minutes is short. Don't hold back for a second half that never comes.",
-   "Keep the barbell under the pull up bar so the transition is one step.",
-   "Chest to bar fails first for most. Break them early in the 12s and 15s before your grip goes."
+   "**This is 11.6 again.** You'll see it once more as 18.5.",
+   "**The ladder catches everyone.** Early rounds are fast. Don't stand around in them.",
+   "**Break chest-to-bar before you fail.** A failed rep costs more than a planned rest.",
+   "**Know the maths.** Finishing the 12s is 60 reps. Finishing the 15s is 90."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes who break on chest to bar.",
-    "plan": "Unbroken thrusters up to the 9s, then 5s. Chest to bar in sets of 3 to 5 from the 9s."
+    "name": "Get it done",
+    "who": "Chest-to-bar is hard work.",
+    "plan": "Thrusters unbroken to 9, chest-to-bar in sets of 3."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Unbroken everything up to the 12s, then break thrusters once per set and chest to bar into two or three sets."
+    "who": "Most of you.",
+    "plan": "Unbroken to the 9s, then thrusters in two sets and chest-to-bar in two or three."
    },
    {
     "name": "Send it",
-    "who": "Strong gymnasts with good engines.",
-    "plan": "Unbroken up to the 15s, then quick, short breaks. Aim to be in the 18s or beyond."
+    "who": "Big sets on both.",
+    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "12.4": {
   "standards": [
-   "Wall balls: full squat with the hip crease below the knee, drive the ball through the target, catch high and ride it down.",
-   "Double unders: tall posture, small jumps, spin from the wrists, elbows close to your sides.",
-   "Muscle ups: hips to the rings or bar, fast turnover, full lockout with straight arms on top.",
-   "Muscle ups here are ring muscle ups. Use a false grip only if you already train with it."
+   "Wall ball: 9kg (20lb) to 10ft (3.05m) men, 6kg (14lb) to 9ft (2.74m) women. Hip crease below the knee, ball at or above the target.",
+   "Double unders: rope passes under twice per jump.",
+   "Ring muscle-up: kipping is fine, no swings or rolls. Elbows locked above the rings.",
+   "12 minute AMRAP of 150 wall balls, 90 double unders, 30 muscle-ups."
   ],
   "tips": [
-   "150 wall balls is the whole workout for most people. Split them early and keep rests short.",
-   "Double unders come when your legs are cooked. Small sets keep you from tripping.",
-   "Every muscle up beats every wall ball on the leaderboard, so getting to the rings with time matters.",
-   "Score is total reps."
+   "**150 wall balls is the workout for most.** Sets you can repeat, not sets to failure.",
+   "**Get to the rings with time to try.** Every muscle-up puts you ahead of everyone who didn't get one.",
+   "**This came back as 13.3.** Write down your splits.",
+   "**Muscle-up singles before you fail one.**"
   ],
   "strategies": [
    {
-    "name": "Get to the rings",
-    "who": "Athletes for whom muscle ups are hard.",
-    "plan": "Wall balls in sets of 15 with 3 to 5 breaths between. Double unders in sets of 30. Then singles on the muscle ups."
+    "name": "Finish the wall balls",
+    "who": "Wall balls are the whole day for you.",
+    "plan": "Wall balls in sets of 10 to 15 with short rests."
    },
    {
-    "name": "Controlled",
-    "who": "Athletes with muscle ups.",
-    "plan": "Wall balls in sets of 25 to 30, double unders in two sets, muscle ups in sets of 3."
+    "name": "Get on the rings",
+    "who": "Most of you with muscle-ups.",
+    "plan": "Wall balls in sets of 25 to 30, double unders in two or three sets, then muscle-up singles."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes with solid muscle ups.",
-    "plan": "Wall balls in sets of 40 to 50, unbroken double unders, muscle ups in sets of 5 or more."
+    "who": "Fast wall balls and big muscle-up sets.",
+    "plan": "Wall balls 50-50-50, double unders unbroken, muscle-ups in sets of 3 to 5. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "13.3": {
   "standards": [
-   "Wall balls: full squat with the hip crease below the knee, drive the ball through the target, catch high and ride it down.",
-   "Double unders: tall posture, small jumps, spin from the wrists, elbows close to your sides.",
-   "Muscle ups: hips to the rings or bar, fast turnover, full lockout with straight arms on top.",
-   "Muscle ups here are ring muscle ups. Use a false grip only if you already train with it."
+   "Wall ball: 9kg (20lb) to 10ft (3.05m) men, 6kg (14lb) to 9ft (2.74m) women. Hip crease below the knee, ball at or above the target. If you don't catch it, let it settle.",
+   "Double unders: rope spins forwards and passes under twice.",
+   "Ring muscle-up: kipping is fine, no swings or rolls, change direction below the rings between reps. Elbows locked.",
+   "12 minute AMRAP of 150 wall balls, 90 double unders, 30 muscle-ups. Tiebreak is the time you finish your last full set."
   ],
   "tips": [
-   "150 wall balls is the whole workout for most people. Split them early and keep rests short.",
-   "Double unders come when your legs are cooked. Small sets keep you from tripping.",
-   "Every muscle up beats every wall ball on the leaderboard, so getting to the rings with time matters.",
-   "Score is total reps."
+   "**150 wall balls is the workout for most.** Sets you can repeat, not sets to failure.",
+   "**Your tiebreak is the double unders.** If muscle-ups aren't on, race to finish them.",
+   "**This is 12.4 again.** If you did it in 2012, you have a number to beat.",
+   "**Muscle-up singles before you fail one.**"
   ],
   "strategies": [
    {
-    "name": "Get to the rings",
-    "who": "Athletes for whom muscle ups are hard.",
-    "plan": "Wall balls in sets of 15 with 3 to 5 breaths between. Double unders in sets of 30. Then singles on the muscle ups."
+    "name": "Finish the wall balls",
+    "who": "Wall balls are the whole day for you.",
+    "plan": "Wall balls in sets of 10 to 15 with short rests. Get through them."
    },
    {
-    "name": "Controlled",
-    "who": "Athletes with muscle ups.",
-    "plan": "Wall balls in sets of 25 to 30, double unders in two sets, muscle ups in sets of 3."
+    "name": "Get on the rings",
+    "who": "Most of you with muscle-ups.",
+    "plan": "Wall balls in sets of 25 to 30, double unders in two or three sets. Then muscle-up singles."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes with solid muscle ups.",
-    "plan": "Wall balls in sets of 40 to 50, unbroken double unders, muscle ups in sets of 5 or more."
+    "who": "Fast wall balls and big muscle-up sets.",
+    "plan": "Wall balls 50-50-50 or close, double unders unbroken, muscle-ups in sets of 3 to 5. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "14.4": {
   "standards": [
@@ -1337,34 +1339,34 @@
  },
  "11.1": {
   "standards": [
-   "Double unders: tall posture, small jumps, spin from the wrists, elbows close to your sides.",
-   "Power snatch: bar from the floor, full extension, then a fast pull under to a catch above parallel with arms locked.",
-   "Touch-and-go snatches only while your back stays flat. At this load most people can cycle them, but a soft back costs you later.",
-   "Breathe at the top of each snatch, never with the bar on the floor."
+   "Double unders: rope passes under twice per jump. Only clean reps count.",
+   "Power snatch: 34kg (75lb) men, 25kg (55lb) women. From the floor (plates touch the ground each rep) to overhead with hips and knees fully extended and arms locked.",
+   "10 minute AMRAP. A round is 45 reps."
   ],
   "tips": [
-   "A round is 45 reps and good scores are 6 to 9 rounds. The load is light, so your breathing decides the score, not your strength.",
-   "Hold the double unders. A trip costs a few seconds, a run of tangles costs your breath and your head.",
-   "Keep the rope right beside the bar so the transition is one step.",
-   "Score is total reps, so push the last 90 seconds even if you can't finish the round."
+   "**This is a double under workout.** The bar is light. Your rope decides your score.",
+   "**Break the double unders before you trip.** A planned rest is shorter than a tangle.",
+   "**Stand all the way up on every snatch.** Full hip and knee extension or it doesn't count.",
+   "**This came back as 14.1.**"
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes whose double unders break under fatigue.",
-    "plan": "Double unders in sets of 15, snatches 5-5-5 with a breath between. Rounds of about 1 minute 30 seconds."
+    "name": "Get it done",
+    "who": "Double unders aren't reliable.",
+    "plan": "Double unders in sets of 10 to 15, snatches in sets of 5."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Unbroken double unders, snatches 8-7. Rounds of about 1 minute 15 seconds, the same every round."
+    "who": "Most of you.",
+    "plan": "Double unders in one or two sets, snatches unbroken or 8-7."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Everything unbroken, no rest between movements. Rounds under 1 minute for as long as you can hold it."
+    "who": "Unbroken double unders.",
+    "plan": "Everything unbroken, round after round. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "14.1": {
   "standards": [
@@ -1753,344 +1755,352 @@
  },
  "11.2": {
   "standards": [
-   "Deadlifts: flat back, bar close to the shins, hips and shoulders rise together, full lockout of hips and knees at the top.",
-   "Push ups: chest touches the floor and you lock out at the top. Body stays in one straight line.",
-   "Box jumps: two-foot take off and full hip and knee extension on top. Step down rather than jumping off.",
-   "Hands on the bar straight after the last box jump. Short transitions add up over 10 or more rounds."
+   "Deadlift: 70kg (155lb) men, 45kg (100lb) women. Hands outside the knees, no sumo. Hips and knees locked, shoulders behind the bar, arms straight.",
+   "Push-up: body straight, chest touches the floor, hands lift off at the bottom, elbows locked at the top.",
+   "Box jump: 60cm (24in) men, 50cm (20in) women. You must jump up with both feet landing on the box, and open your hips and knees on top. Step or jump down.",
+   "15 minute AMRAP. A round is 36 reps."
   ],
   "tips": [
-   "A round is 36 reps and you'll do 8 to 12 of them. Pick a round time you can hold for 15 minutes.",
-   "Push ups fall apart fast once you fail. Break them into 6-6 or 4-4-4 from the start.",
-   "Keep the bar, the push up spot and the box in a tight line.",
-   "Score is total reps, so the last minute matters."
+   "**The push-ups are the hard part.** Hand-release push-ups for 15 minutes fall apart fast. Break them from round one.",
+   "**Step down off the box.** It's allowed and your legs need it.",
+   "**The deadlifts are light. Don't let them rush you.** Touch-and-go with a flat back.",
+   "**Hold a round time you can repeat.** Fifteen minutes is long."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes.",
-    "plan": "Deadlifts unbroken, push ups in two or three sets, steady box jumps. Rounds of about 1 minute 30 seconds."
+    "name": "Get it done",
+    "who": "Push-ups are hard work.",
+    "plan": "Deadlifts unbroken, push-ups in sets of 3 or 4, box jumps with step-downs."
    },
    {
-    "name": "Negative split",
-    "who": "Fit athletes.",
-    "plan": "Hold rounds at about 1 minute 20 seconds for 10 minutes, then go unbroken on everything."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "Deadlifts unbroken, push-ups 6-6 or 5-4-3, steady box jumps."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Everything unbroken, rebounding box jumps. Rounds near 1 minute."
+    "who": "Big engine, strong push-ups.",
+    "plan": "Everything unbroken for as long as you can. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "11.3": {
   "standards": [
-   "Squat clean: bar from the floor, catch in a full squat, then stand all the way up.",
-   "Jerk: dip straight down, drive hard, punch under and lock out overhead with feet back in line.",
-   "Reset your back before every rep. Don't touch-and-go at this load.",
-   "Breathe at the shoulders before the jerk, never in the bottom of the squat."
+   "Squat clean and jerk: 75kg (165lb) men, 50kg (110lb) women. The clean has to pass through a full squat, hips below the knees. A power clean then front squat is fine. Any jerk.",
+   "Finish the clean before the jerk. No resting the bar on a rack between them. If you miss the jerk, you can power clean the bar back up to try again.",
+   "Touch-and-go is fine, no bouncing.",
+   "5 minute AMRAP. Score is reps."
   ],
   "tips": [
-   "Five minutes is short. Your score comes from rhythm, not rests.",
-   "Pick a rep interval and hold it, for example one every 12 seconds is 25 reps.",
-   "Drop from the top and reset quickly. Don't walk around the bar.",
-   "Score is total reps."
+   "**This is heavy singles on a clock.** Five minutes goes fast. Don't waste the first one.",
+   "**Fast singles beat failed touch-and-go reps.** Drop it, reset, go.",
+   "**Breathe in the front rack before the jerk.** A missed jerk costs you a whole rep.",
+   "**A rep every 15 seconds is 20 reps.** Pick a pace before you start."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes for whom 75/50kg is heavy.",
-    "plan": "One rep every 20 seconds, smooth and safe. That's 15 reps."
+    "name": "Get it done",
+    "who": "This weight is heavy for you.",
+    "plan": "One rep every 20 to 30 seconds, never failing one."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "One rep every 12 to 15 seconds for 20 to 25 reps."
+    "who": "Most of you.",
+    "plan": "One rep every 12 to 15 seconds from the start."
    },
    {
     "name": "Send it",
-    "who": "Strong athletes.",
-    "plan": "One rep every 8 to 10 seconds, 30 or more reps."
+    "who": "This weight is light for you.",
+    "plan": "Touch-and-go doubles where you can, singles when it slows. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "11.4": {
   "standards": [
-   "Burpees: chest and thighs to the floor, then jump with a clap overhead or touch the target as the standard requires.",
-   "Overhead squats: bar locked out overhead, hip crease below the knee, stand up fully.",
-   "Ring muscle ups: hips through, fast turnover, straight arms on top.",
-   "Keep the bar over your midfoot on the overhead squat so it doesn't pull you forward."
+   "Bar-facing burpee: perpendicular to the bar, facing it, head not over the bar. Two-foot jump, two-foot landing.",
+   "Overhead squat: 54kg (120lb) men, 41kg (90lb) women. No rack. A squat snatch into the first rep is fine. Hip crease below the knee, finish locked out.",
+   "Ring muscle-up: kipping is fine, no swings or rolls. Elbows locked above the rings.",
+   "10 minute AMRAP of 60 burpees, 30 overhead squats, 10 muscle-ups."
   ],
   "tips": [
-   "60 burpees come first. Steady pace so your shoulders are fresh for the overhead squats.",
-   "Overhead squats fail on the shoulders. Break early, before your arms soften.",
-   "Every muscle up beats every overhead squat on the leaderboard, so getting to the rings is the goal.",
-   "Score is total reps."
+   "**Sixty burpees first.** Go out too hard and the overhead squats feel twice as heavy.",
+   "**The overhead squats are the test.** Thirty at this weight is a lot. Break them before your shoulders go.",
+   "**Get to the rings with time to try.** Every muscle-up counts.",
+   "**Squat snatch the bar from the floor.** Faster than cleaning and jerking it into position."
   ],
   "strategies": [
    {
-    "name": "Get to the rings",
-    "who": "Most athletes.",
-    "plan": "Burpees at 12 to 14 a minute, overhead squats in sets of 10. Arrive at the rings with 2 or more minutes for attempts."
+    "name": "Get to the bar",
+    "who": "Most of you.",
+    "plan": "Steady burpees, overhead squats in sets of 5. Every rep counts."
    },
    {
-    "name": "Controlled",
-    "who": "Fit athletes.",
-    "plan": "Burpees at 15 a minute, overhead squats 15-15, muscle ups in sets of 2 to 3."
+    "name": "Get on the rings",
+    "who": "Strong overhead.",
+    "plan": "Steady burpees, overhead squats in sets of 10, muscle-up singles."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Burpees under 4 minutes, unbroken overhead squats, muscle ups in two sets."
+    "who": "Big engine, big overhead squat.",
+    "plan": "Fast burpees, overhead squats 15-15, muscle-ups in small sets, chase round two. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "11.5": {
   "standards": [
-   "Power clean: bar from the floor, full extension, catch above parallel with fast elbows and a full stand.",
-   "Toes to bar: both feet touch the bar together. Keep the kip tight so you don't swing out of rhythm.",
-   "Wall balls: full squat with the hip crease below the knee, drive the ball through the target, catch high and ride it down.",
-   "Keep the bar close on the clean so it doesn't swing out and tire your lower back."
+   "Power clean: 66kg (145lb) men, 45kg (100lb) women. From the floor to the shoulders, hips and knees fully extended, elbows in front. Touch-and-go is fine, no bouncing.",
+   "Toes-to-bar: from a full hang, toes touch the bar.",
+   "Wall ball: 9kg (20lb) to 10ft (3.05m) men, 6kg (14lb) to 9ft (2.74m) women. Hip crease below the knee, ball at or above the target. Catch it or let it stop on the floor.",
+   "20 minute AMRAP. A round is 30 reps."
   ],
   "tips": [
-   "Twenty minutes is long. A round is 30 reps and most athletes do 10 to 15 rounds, so the round you can repeat matters more than your fastest one.",
-   "Toes to bar fail first. Break them into 5-5 before your grip gives out, because it won't come back in 20 minutes.",
-   "Keep the bar, the ball and the pull up bar a step apart.",
-   "Score is total reps. Count rounds on a whiteboard."
+   "**Twenty minutes is long.** Pick a round time you can hold for all of it.",
+   "**Toes-to-bar go first.** Ten a round for 20 minutes. Break them early.",
+   "**Fast singles on the cleans if the weight is heavy.** Five touch-and-go reps that turn into a fight cost more.",
+   "**Wall balls unbroken only if you can do it every round.**"
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes.",
-    "plan": "Cleans unbroken, toes to bar 5-5, wall balls unbroken. Rounds of about 1 minute 30 seconds, every round."
+    "name": "Get it done",
+    "who": "Toes-to-bar or the clean are hard work.",
+    "plan": "Clean singles, toes-to-bar in sets of 3 to 5, wall balls 8-7."
    },
    {
-    "name": "Negative split",
-    "who": "Athletes who know their engine.",
-    "plan": "Rounds at about 1 minute 25 seconds for 14 minutes, then go unbroken everywhere and push the last 6."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "Cleans unbroken, toes-to-bar 5-5, wall balls unbroken. Hold your round time."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Everything unbroken, rounds near 1 minute. Expect the toes to bar to break late on."
+    "who": "Big engine.",
+    "plan": "Everything unbroken, quick transitions, push the last 5 minutes. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "12.1": {
   "standards": [
-   "Burpee: chest and thighs to the floor, then jump and touch a target 6 inches above your reach.",
-   "Land softly and drop straight into the next rep.",
-   "Step or jump your feet in close to your hands so the jump is short.",
-   "Breathe on the way up."
+   "Burpee: chest and hips to the floor. At the top, touch a target with both hands at least 6in (15cm) above your standing reach, measured feet together and shoulders shrugged.",
+   "Miss the target or touch with one hand and you can jump again without going back down.",
+   "7 minute AMRAP. No springy floors."
   ],
   "tips": [
-   "Seven minutes of one movement. Your score comes from your rhythm, not bursts and rests.",
-   "Count reps in sets of 10 and check your pace each minute. Falling 2 reps a minute behind costs 14 by the end.",
-   "A pace of 15 a minute is 105 reps. Pick your number before you start and hold it.",
-   "Score is total reps. The last minute should be your fastest."
+   "**Seven minutes of burpees is a pacing test, not a sprint.** Pick a rhythm in the first minute you can hold to the end.",
+   "**Measure the target honestly.** A rep that doesn't hit with both hands doesn't count.",
+   "**Breathe on the way up, not on the floor.** Lying down feels good and costs you reps.",
+   "**Step up out of the bottom if you need to.** It's allowed and it saves your legs."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes.",
-    "plan": "A pace of 12 to 14 burpees a minute from start to finish, about 90 reps."
+    "name": "Get it done",
+    "who": "Burpees are a long day.",
+    "plan": "A rep every 6 to 7 seconds, never stopping."
    },
    {
-    "name": "Negative split",
-    "who": "Fit athletes.",
-    "plan": "Hold 14 a minute for 5 minutes, then push to 17 or more for the last 2."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "A rep every 4 to 5 seconds, held from the first minute to the last."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Hold 17 or more a minute from the start, about 120 reps."
+    "who": "Big engine.",
+    "plan": "Faster than feels sensible in the first minute, then hold on. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "12.2": {
   "standards": [
-   "Snatch: bar from the floor, hips and shoulders rise together, full extension, then pull under to a locked-out catch overhead.",
-   "Touch-and-go on the first bar. It's light enough that resets just cost time.",
-   "From the second bar, drop from the top and reset your back and grip before every rep.",
-   "Fast elbows and a hard pull under on the heavy bars. Don't try to muscle them overhead."
+   "Snatch: 34, 61, 75, 95kg (75, 135, 165, 210lb) men, 20, 34, 45, 54kg (45, 75, 100, 120lb) women. 30 reps at each, then as many as you can at the last load.",
+   "From the floor to overhead in one motion. Muscle, power, squat or split. Touch-and-go is fine, no bouncing. No clean and jerk.",
+   "One bar for the whole workout. You load it yourself, no help.",
+   "10 minute AMRAP."
   ],
   "tips": [
-   "The first 30 at 34/20kg should take under 2 minutes. Your score is made on the 61/34kg and 75/45kg bars.",
-   "Load every bar before the clock starts and put them in order so the changes are a step, not a plate swap.",
-   "Pick a rep rhythm on the heavier bars, for example one every 8 to 10 seconds, and hold it.",
-   "Score is total reps. Getting to the third bar puts you well ahead of anyone stuck on the second."
+   "**You load your own bar on the clock.** Plates laid out in order, collars in reach.",
+   "**Touch-and-go the light bar.** That's where you buy time.",
+   "**Singles from the 61/34kg bar.** Fast singles beat failed touch-and-go reps.",
+   "**This came back as part of 13.1.**"
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes for whom 61/34kg is a heavy snatch.",
-    "plan": "Touch-and-go sets of 10 on the first bar, then singles on a steady 10 to 12 second rhythm. Aim to finish the second bar."
+    "name": "Get to the 61/34kg bar",
+    "who": "Most of you.",
+    "plan": "Light bar in sets of 10. Get your 30 at 61/34kg done."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes who snatch 75/45kg comfortably.",
-    "plan": "Unbroken or 15-15 on the first bar, fast singles every 6 to 8 seconds on the second, then steady singles on the third."
+    "who": "Good snatchers.",
+    "plan": "Light bar unbroken or 15-15, singles every 10 seconds at 61/34kg, chase the 75/45kg set."
    },
    {
     "name": "Send it",
-    "who": "Strong lifters.",
-    "plan": "First 60 inside 5 minutes, quick singles on the third bar, and attempts at the heaviest bar with whatever time is left."
+    "who": "Big snatch.",
+    "plan": "Fast through the first two bars, singles at 75/45kg, reps at 95/54kg. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "12.3": {
   "standards": [
-   "Box jumps: two-foot take off and full hip and knee extension on top. Step down rather than jumping off.",
-   "Push press: dip, drive, and press to lockout. Bar stays over your midfoot.",
-   "Toes to bar: both feet touch the bar together. Keep the kip tight so you don't swing out of rhythm.",
-   "Keep the bar close to the box so transitions are short."
+   "Box jump: 60cm (24in) men, 50cm (20in) women. Two-foot jump onto the box, hips and knees open on top. You can step or jump down, but you must jump up.",
+   "Push press: 52kg (115lb) men, 34kg (75lb) women. From the shoulders to lockout. Press, push press, push jerk or split jerk. The bar starts on the floor each round, no racks.",
+   "Toes-to-bar: from a full hang, both feet touch the bar together.",
+   "18 minute AMRAP. A round is 36 reps."
   ],
   "tips": [
-   "Eighteen minutes is long. A round is 36 reps and most athletes do 8 to 13, so pick a round time you can hold.",
-   "Push press burns the shoulders and that hits your toes to bar. Break push press into 6-6 before your arms slow.",
-   "Toes to bar fail first under fatigue. Break them early in 5-4.",
-   "Score is total reps."
+   "**Eighteen minutes is long.** Whatever round time feels easy at the start is the one to hold.",
+   "**Step down off the box.** It's allowed and your legs will thank you in minute 15.",
+   "**Push jerk the overhead.** It's allowed and it's faster.",
+   "**Toes-to-bar break early.** Grip doesn't come back in 18 minutes."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes.",
-    "plan": "Box jumps at a steady step-down pace, push press 6-6, toes to bar 5-4. Rounds of about 1 minute 45 seconds."
+    "name": "Get it done",
+    "who": "Toes-to-bar are hard work.",
+    "plan": "Box jumps with step-downs, overhead 6-6, toes-to-bar in sets of 3."
    },
    {
-    "name": "Negative split",
-    "who": "Fit athletes.",
-    "plan": "Rounds of about 1 minute 30 seconds for 12 minutes, then unbroken push press and toes to bar for the last 6."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "Steady box jumps, overhead unbroken, toes-to-bar 5-4. Hold your round time."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Rebounding box jumps and everything unbroken. Rounds near 1 minute 15 seconds."
+    "who": "Big engine.",
+    "plan": "Everything unbroken, rebound box jumps if your calves can take it. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "13.1": {
   "standards": [
-   "Burpees: chest and thighs to the floor, then jump and reach to the target at the top.",
-   "Snatch: bar from the floor, hips and shoulders rise together, full extension, then pull under to a locked-out catch overhead.",
-   "On the light bars, touch-and-go only while your back stays flat. From 75/45kg, singles with a reset every rep.",
-   "Breathe on the way up on the burpees and at the top of each snatch."
+   "Burpee: chest and hips to the floor. Touch a target with both hands at least 6in (15cm) above your standing reach. If you miss, you can jump again without going back down.",
+   "Snatch: 34, 61, 75, 95kg (75, 135, 165, 210lb) men, 20, 34, 45, 54kg (45, 75, 100, 120lb) women. From the floor to overhead in one motion. Any snatch style, and pressing out is allowed. Touch-and-go is fine, no bouncing. No clean and jerk.",
+   "One bar for the whole workout. You load it yourself, no help.",
+   "17 minute AMRAP. Tiebreak is the time you finish the 30th snatch at each load."
   ],
   "tips": [
-   "The burpees go down (40, 30, 20, 10) and the bar gets heavier. The 40 is a trap. Go out too hard and the 30 snatches at 61/34kg get slow.",
-   "Load your bars before the clock starts and set them in order.",
-   "Most of the field ends on the 75/45kg bar. Every snatch there is worth the same as a burpee, so getting there with time matters.",
-   "Score is total reps."
+   "**The 40 burpees are a trap.** Go out hard and the 61/34kg snatches feel like a max. Steady.",
+   "**You load your own bar.** Plates laid out in order. That time is part of your score.",
+   "**Your tiebreak is each set of 30 snatches.** Finish them before you start loading.",
+   "**Singles at the 75/45kg bar.** Fast singles beat failed touch-and-go reps."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes for whom 61/34kg is a heavy snatch.",
-    "plan": "Steady burpees, singles on every snatch from the first bar. Aim to reach 75/45kg."
+    "name": "Get to the 61/34kg bar",
+    "who": "Most of you.",
+    "plan": "Steady burpees, light snatches in sets of 10. Get the 30 at the second bar done."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Steady burpees, touch-and-go 10s on the first bar, fast singles on the next two. Aim to finish 75/45kg."
+    "who": "Good snatchers.",
+    "plan": "Steady burpees, touch-and-go on the light bar, quick singles from 61/34kg. Chase the 75/45kg set."
    },
    {
     "name": "Send it",
-    "who": "Strong, fit athletes.",
-    "plan": "Fast burpees, quick singles on everything heavy, attempts at 95/54kg with whatever time is left."
+    "who": "Big snatch and a big engine.",
+    "plan": "Fast burpees, singles on a strict clock, chase reps at 95/54kg. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "13.2": {
   "standards": [
-   "Shoulder to overhead: any style. Push press or push jerk is faster than a strict press once you tire. Finish locked out overhead.",
-   "Deadlifts: flat back, bar close to the shins, hips and shoulders rise together, full lockout of hips and knees at the top.",
-   "Box jumps: two-foot take off and full hip and knee extension on top. Step down rather than jumping off.",
-   "Drop the bar from the top of the deadlift set and go straight to the box. Don't stand around."
+   "Shoulder to overhead: 52kg (115lb) men, 34kg (75lb) women. From the shoulders to full lockout. Press, push press, push jerk or split jerk.",
+   "Deadlift: same bar. Hands outside the knees, no sumo. Each round starts with the bar on the floor.",
+   "Box jump: 60cm (24in) men, 50cm (20in) women. Both feet start on the floor and finish on the box with hips and knees open. You can jump or step up and down.",
+   "10 minute AMRAP. A round is 30 reps."
   ],
   "tips": [
-   "Ten minutes at a light load. A round is 30 reps and you'll do 8 to 14 of them.",
-   "Everything is light, so your breathing sets the pace. Don't sprint the first 2 minutes.",
-   "Keep the bar a step from the box so the transitions are short.",
-   "Score is total reps."
+   "**The box jumps are half the reps.** Step down. It saves your legs and breath.",
+   "**Push jerk the overhead.** Faster and easier than pressing it.",
+   "**The bar is light. Don't stand at it.** Pick it up and go.",
+   "**Pick a round time and hold it.** Ten minutes is long enough to blow up in."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Most athletes.",
-    "plan": "Everything unbroken, stepping down from the box. Rounds of about 1 minute."
+    "name": "Get it done",
+    "who": "Most new athletes.",
+    "plan": "Overhead and deadlifts unbroken, box jumps with step-downs at a steady pace."
    },
    {
-    "name": "Negative split",
-    "who": "Fit athletes.",
-    "plan": "Rounds of about 50 seconds for 6 minutes, then push."
+    "name": "Controlled",
+    "who": "Most of you.",
+    "plan": "Everything unbroken, steady box jumps. Hold your round time."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Rebounding box jumps and no rest anywhere. Rounds near 40 seconds."
+    "who": "Big engine.",
+    "plan": "Everything unbroken, rebound box jumps if your calves can take it. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "13.4": {
   "standards": [
-   "Clean and jerk: bar from the floor, catch at the shoulders, dip and drive to lockout.",
-   "Toes to bar: both feet touch the bar together. Keep the kip tight so you don't swing out of rhythm.",
-   "At 61/43kg, reset your back before every rep once you start doing singles.",
-   "Keep the bar a step from the pull up bar so the transitions are short."
+   "Clean and jerk: 61kg (135lb) men, 43kg (95lb) women. From the floor, touch-and-go is fine, no bouncing. Bar touches the shoulders, then press, push press, push jerk or split jerk to lockout. No snatching. A missed jerk can be retried from the shoulders.",
+   "Toes-to-bar: from a full hang, both feet touch the bar together inside the hands.",
+   "7 minute AMRAP. 3 and 3, 6 and 6, 9 and 9, adding 3 each round."
   ],
   "tips": [
-   "The reps climb by 3 each round, so the clock ends inside a big set. The question is how far you get.",
-   "At 61/43kg the clean and jerks are what slow you down. Fast singles beat touch-and-go that falls apart.",
-   "Keep the bar a step from the pull up bar.",
-   "Score is total reps."
+   "**Seven minutes, and the ladder gets you.** The early rounds feel easy. They aren't the test.",
+   "**Toes-to-bar break early.** A blown grip ends this workout.",
+   "**Touch-and-go the early clean and jerks.** Singles once the sets get to 9 or 12.",
+   "**Know the maths.** Finishing the 9s is 36 reps. Finishing the 12s is 60."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes for whom 61/43kg is heavy.",
-    "plan": "Fast singles on the clean and jerks from the start, one every 6 to 8 seconds. Toes to bar unbroken until the 9s."
+    "name": "Get it done",
+    "who": "Toes-to-bar are hard work.",
+    "plan": "Fast singles on the barbell, toes-to-bar in sets of 3."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Touch-and-go clean and jerks up to the 6s, then quick singles. Toes to bar in two sets from the 12s. Aim to reach the 12s."
+    "who": "Most of you.",
+    "plan": "Touch-and-go to 6, singles from 9, toes-to-bar in two sets."
    },
    {
     "name": "Send it",
-    "who": "Strong athletes.",
-    "plan": "Touch-and-go until the 12s, then fast singles. Aim to be in the 15s or beyond."
+    "who": "Strong and efficient.",
+    "plan": "Touch-and-go as long as you can, toes-to-bar unbroken to 12. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "13.5": {
   "standards": [
-   "Thrusters: high elbows, hip crease below the knee, drive straight to lockout overhead. Let the bar bounce off the shoulders into the next rep.",
-   "Chest to bar: contact below the collarbone every rep. Short, snappy kip from the shoulders.",
-   "Grab the pull up bar straight after the last thruster.",
-   "Breathe at the top of each thruster."
+   "Thruster: 45kg (100lb) men, 29kg (65lb) women. From the floor, no rack. Hip crease below the knees, finish locked out.",
+   "Chest-to-bar: arms straight at the bottom, chest touches the bar.",
+   "15 and 15 a round. Finish 90 reps inside 4 minutes and the clock goes to 8, 180 inside 8 goes to 12, and so on."
   ],
   "tips": [
-   "The clock only extends if you finish 3 rounds in 4 minutes. That's 90 reps in 240 seconds, about 80 seconds a round.",
-   "Go hard from the start. There's no second half unless you earn it.",
-   "Keep the barbell under the pull up bar so the transition is one step.",
-   "Score is total reps."
+   "**The first 4 minutes is everything.** Three rounds, 90 reps. If you don't get there, that's your workout.",
+   "**Plan your chest-to-bar breaks.** That's where the time disappears.",
+   "**Unbroken thrusters only if you can repeat it.** One unbroken 15 followed by 5-5-5 is slower than 8-7 twice.",
+   "**Every rep counts.** Miss a cutoff and your partial round still scores, so keep moving to the bell."
   ],
   "strategies": [
    {
-    "name": "Steady",
-    "who": "Athletes who break on chest to bar.",
-    "plan": "Thrusters 8-7, chest to bar 5-5-5. You may not extend the clock, but you'll get a solid score."
+    "name": "Get past 4 minutes",
+    "who": "Most of you.",
+    "plan": "Thrusters 8-7, chest-to-bar in sets of 5. Aim for 90 reps by 4:00."
    },
    {
     "name": "Controlled",
-    "who": "Most athletes.",
-    "plan": "Thrusters unbroken, chest to bar 8-7. Aim to finish round 3 inside 4 minutes."
+    "who": "Strong and efficient.",
+    "plan": "Thrusters unbroken, chest-to-bar 8-7. Chase 180 by 8:00."
    },
    {
     "name": "Send it",
-    "who": "Very fit athletes.",
-    "plan": "Everything unbroken. Each extension needs 3 rounds in 4 minutes, so you need about 80 seconds a round."
+    "who": "Elite engine.",
+    "plan": "Unbroken everything for as long as you can. If you're not sure this is you, it isn't."
    }
-  ]
+  ],
+  "checked": "2026-12-20"
  },
  "14.3": {
   "standards": [

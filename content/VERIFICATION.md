@@ -62,4 +62,20 @@ Status: `unchecked` until two sources agree. "advice checked" means the standard
 | 14.3 | verified (official), advice checked | official 14.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | One bar, load yourself; step-downs allowed; tiebreak after each box set |
 | 14.4 | verified (official), advice checked | official 14.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Tiebreak at 30th clean or 20th MU |
 | 14.5 | verified (official), advice checked | official 14.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No cap, no tiebreak |
-| all others | unchecked | | | |
+| 13.1 | verified (official), advice checked | official 13.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | One bar, load yourself; tiebreak at each 30th snatch |
+| 13.2 | verified (official), advice checked | official 13.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Step-downs allowed; each round starts bar on floor |
+| 13.3 | verified (official), advice checked | official 13.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Tiebreak = last full set |
+| 13.4 | verified (official), advice checked | official 13.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Missed jerk retried from rack; no tiebreak stated |
+| 13.5 | verified (official), advice checked | official 13.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Men 100lb (was 95lb in our data, corrected); 90 reps to extend |
+| 12.1 | verified (official), advice checked | official 12.1 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Target 6in above reach, both hands; re-jump allowed |
+| 12.2 | verified (official), advice checked | official 12.2 workout description and scorecard PDF (Games assets site) | 2026-12-20 | One bar, load yourself, no help |
+| 12.3 | verified (official), advice checked | official 12.3 workout description and scorecard PDF (Games assets site) | 2026-12-20 | Must jump up, step down allowed; bar from floor each round |
+| 12.4 | verified (official), advice checked | official 12.4 workout description and scorecard PDF (Games assets site) | 2026-12-20 | No tiebreak stated |
+| 12.5 | verified (official), advice checked | official 12.5 workout description and scorecard PDF (Games assets site) | 2026-12-20 | 100/65lb; no tiebreak stated |
+| 11.1 | verified (official), advice checked | official 11.1 workout description PDF (Games assets site) | 2026-12-20 | 10 min AMRAP; full extension each rep |
+| 11.2 | verified (official), advice checked | official 11.2 workout description PDF (Games assets site) | 2026-12-20 | Must jump up; chest to floor, hands lift on push-up |
+| 11.3 | verified (official), advice checked | official 11.3 workout description PDF (Games assets site) | 2026-12-20 | Power clean + front squat allowed; no rack between clean and jerk |
+| 11.4 | verified (official), advice checked | official 11.4 workout description PDF (Games assets site) | 2026-12-20 | Squat snatch into OHS allowed; no rack |
+| 11.5 | verified (official), advice checked | official 11.5 workout description PDF (Games assets site) | 2026-12-20 | Power clean TNG allowed |
+| 11.6 | verified (official), advice checked | official 11.6 workout description PDF (Games assets site) | 2026-12-20 | Rep totals 6/18/36/60/90/126/168 |
+| all others | none left | | 2026-12-20 | Every workout 2011-2026 checked |
