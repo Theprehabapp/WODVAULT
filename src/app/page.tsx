@@ -21,11 +21,10 @@ export default function Home() {
         </div>
 
         <h1 className="mt-10 font-display text-[clamp(34px,9vw,56px)] font-extrabold italic uppercase leading-[0.95] tracking-tight">
-          Every Open workout since 2011.
+          Know the workout.<br />Know your number.<br />Beat it.
         </h1>
         <p className="mt-4 max-w-[56ch] text-[17px] leading-relaxed text-dim">
-          All {workouts.length}, {first} to {last}, without digging through the Games site. Loads in kilos and pounds, the
-          standards, a clock, and your past scores, so when a workout comes back around you know the number you&apos;re chasing.
+          Every Open workout since 2011, with your scores beside them.
         </p>
 
         {/* Product video slot: shows once /public/promo.mp4 (and promo-poster.jpg) are added. */}
