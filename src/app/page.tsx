@@ -6,8 +6,6 @@ import { workouts } from "@/lib/workouts";
 
 const newestFirst = [...workouts].sort((a, b) => b.y - a.y || a.c.localeCompare(b.c, undefined, { numeric: true }));
 const hasVideo = existsSync(join(process.cwd(), "public", "promo.mp4"));
-const first = workouts[0]?.c;
-const last = workouts[workouts.length - 1]?.c;
 
 export default function Home() {
   return (
