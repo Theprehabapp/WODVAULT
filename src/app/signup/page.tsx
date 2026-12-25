@@ -1,4 +1,6 @@
+import { Suspense } from "react";
 import Link from "next/link";
+import { RedirectIfSignedIn } from "@/components/TrialCta";
 import Logo from "@/components/Logo";
 import SignupForm from "@/components/SignupForm";
 import { display, kicker } from "@/components/ui";
@@ -8,6 +10,9 @@ export const metadata = { title: "Create your account - WODVAULT" };
 export default function Signup() {
   return (
     <main className="mx-auto max-w-md px-4 py-10">
+      <Suspense fallback={null}>
+        <RedirectIfSignedIn />
+      </Suspense>
       <Link href="/" aria-label="WODVAULT home"><Logo size={24} /></Link>
       <p className={`mt-8 ${kicker}`}>Create your account</p>
       <h1 className={`mt-2 text-4xl ${display}`}>7 days free</h1>
