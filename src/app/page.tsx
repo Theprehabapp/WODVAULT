@@ -1,6 +1,8 @@
 import { existsSync } from "node:fs";
 import { join } from "node:path";
+import { Suspense } from "react";
 import Link from "next/link";
+import { StartTrialLink, TrialCta } from "@/components/TrialCta";
 import Logo from "@/components/Logo";
 import Archive from "@/components/Archive";
 import { workouts } from "@/lib/workouts";
@@ -63,9 +65,9 @@ export default function Home() {
         </div>
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
-          <a href="/signup" className="rounded-sm border border-paper bg-paper px-5 py-3 text-sm font-bold text-ink">
-            Try it free for 7 days
-          </a>
+          <Suspense fallback={<StartTrialLink />}>
+            <TrialCta />
+          </Suspense>
           <a href="#archive" className="rounded-sm border border-line px-5 py-3 text-sm font-semibold text-dim hover:text-paper">
             Search the workouts
           </a>
