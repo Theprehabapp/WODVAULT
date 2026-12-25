@@ -46,7 +46,7 @@ export default function Home() {
             <p className="text-xs font-semibold uppercase tracking-widest text-dim">Free, always</p>
             <ul className="mt-2 grid gap-1 text-sm text-dim">
               <li>Search every workout by movement</li>
-              <li>Rx and scaled loads, men&apos;s and women&apos;s</li>
+              <li>Rx loads, men&apos;s and women&apos;s</li>
               <li>Movement standards</li>
             </ul>
           </div>
