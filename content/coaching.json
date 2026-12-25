@@ -7,7 +7,7 @@
    "One barbell. You change your own plates, and only after the 2nd and 4th sets of thrusters. Loads: women 29, 34, 38kg (65, 75, 85lb), men 43, 52, 61kg (95, 115, 135lb)."
   ],
   "tips": [
-   "**Only a few dozen people finished this Rx worldwide.** Most got capped on the thrusters at weight 2. That's where to plan your day, not stage 3.",
+   "**Only a few dozen people finished this Rx worldwide.** Thrusters at weight 2 are where to plan your day, not stage 3.",
    "**Thrusters are the hard part, not the cleans.** Most people can clean more than they can thruster. Save your legs and shoulders for them.",
    "**Stage 1 is a trap.** It's light enough to sprint, and you've still got to do it twice more with more on the bar. Hold back.",
    "**You change plates yourself, between rounds only.** Have them stacked next to the bar so it takes seconds. The clock doesn't stop.",
@@ -16,13 +16,13 @@
   "strategies": [
    {
     "name": "Through weight 2",
-    "who": "Most of you.",
+    "who": "The weight 2 thruster is hard work.",
     "plan": "Same burpee pace from start to finish. Singles on the cleans from rep one. Thrusters in sets of 4 to 6 at weight 2. For Rx women 18 to 34, 220 reps was the 90th percentile, which is still inside stage 3's first round. Getting through stage 2 is a strong day."
    },
    {
     "name": "Into weight 3",
     "who": "You can thruster the weight 3 bar for a few reps.",
-    "plan": "Touch-and-go cleans in stage 1, quick singles after that. Thrusters 6-6 at weight 2. There was a big pile-up at rep 204, the first clean at weight 3. Get past it."
+    "plan": "Touch-and-go cleans in stage 1, quick singles after that. Thrusters 6-6 at weight 2. There was a big pile-up at 204 reps, right before the first clean at weight 3. Get past it."
    },
    {
     "name": "Send it",
@@ -30,7 +30,11 @@
     "plan": "Unbroken stage 1, touch-and-go cleans at weight 2, two sets of thrusters at weight 3. A few dozen people did this. If stage 1 didn't feel easy, this isn't your plan."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Only a few dozen athletes finished Rx. There was a pile-up at 204 reps, right before the first clean at weight 3. For women 18 to 34, 220 reps was the 90th percentile.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2026"
+  }
  },
  "26.2": {
   "standards": [
@@ -63,26 +67,30 @@
     "plan": "Fast lunges, unbroken snatches, pull ups and chest to bar, muscle-ups in two or three sets. Only worth it if your muscle-ups hold up under fatigue. If they don't, you'll be sitting under the rings."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "13 percent of men and 4 percent of women finished Rx. The big pile-up was at 112 reps, right before the first muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2026"
+  }
  },
  "26.1": {
   "standards": [
    "Wall-ball shots: start with the ball in front of you. Hip crease clearly below the knee, and the centre of the ball hits above the target (3m/10ft men, 2.7m/9ft women).",
-   "Box jump-overs: start with both feet on the ground beside the box. Rx athletes take off with two feet. Both feet touch the top of the box, then step or jump down the far side. The rep counts when both feet are on the floor on the other side.",
+   "Box jump-overs: start with both feet on the ground beside the box. Rx athletes take off with two feet. Either jump clean over, or get both feet on top and step down the far side. Jumping down from the top is a no-rep. The rep counts when both feet are on the floor on the other side.",
    "Medicine-ball box step-overs: hold the ball any way you like, but it can't rest on your thigh or touch the box. Both feet reach the top, then step down. You don't have to alternate legs.",
    "One ball for the whole workout. The box must be at least 3m (10ft) from the wall-ball station."
   ],
   "tips": [
    "**Fewer than 1 percent finished this Rx.** Most people got capped in the 66. Plan around that, not around a finish.",
    "**246 wall balls. That's the workout.** The box is your rest, so treat it like rest. Step down, breathe, get back to the ball.",
-   "**Decide your 66 before 3, 2, 1.** Make it up on the fly and you'll make it up badly. Something like 20-16-16-14, and hold yourself to it.",
+   "**Decide your 66 before 3, 2, 1.** Make it up on the fly and you'll make it up badly. Pick a set size you know you can repeat, and stop each set before you have to.",
    "**Your tiebreak is taken after every box set.** If you're going to be capped, finish the box set first. It locks in a better tiebreak.",
    "**The box has to be at least 3m from the wall.** You'll walk that 12 times, so walk with purpose. No wandering."
   ],
   "strategies": [
    {
     "name": "Through the 66",
-    "who": "Most of you.",
+    "who": "Sets of 10 are comfortable, 20s are not.",
     "plan": "This is where the biggest group got capped, so getting through it is a good day. Sets of 10 from the first rep, 3 to 5 breaths between, steady on the box. If you finish the 66 and the step-overs after it, you're ahead of most of the field."
    },
    {
@@ -93,10 +101,14 @@
    {
     "name": "Send it",
     "who": "Your wall balls don't break.",
-    "plan": "Unbroken 20 and 30, 25-15, the 66 in three, then unbroken on the way out with rebounding box jump-overs. Under 1 percent finished. If you're not sure this is you, it isn't."
+    "plan": "Unbroken 20 and 30, 25-15, the 66 in three, then unbroken on the way out. Step down off the box every time, because jumping down is a no-rep."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Fewer than 1 percent finished Rx. The biggest group was capped in the 66 wall balls. For women 18 to 34, 237 reps was the 75th percentile.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2026"
+  }
  },
  "25.3": {
   "standards": [
@@ -110,27 +122,31 @@
    "**25 wall walks will find your shoulders.** Do them steady from the first one, not fast and then ugly.",
    "**Your tiebreak is taken after every set of wall walks.** If the cap is close, finish the wall walk set.",
    "**Set up three bars before you start if you can.** Then the only thing you change is where you stand.",
-   "**Settle the bar on the floor each rep.** The summaries of the standards we found say each lift starts from a dead stop. Quick singles are the safe plan. Don't bounce them.",
+   "**Settle the bar on the floor each rep.** Published summaries of the standards say each lift starts from a dead stop, but we couldn't confirm the official wording. Resetting every rep is safe either way.",
    "**The last row is where tired athletes lose minutes.** Leave some legs for it."
   ],
   "strategies": [
    {
     "name": "Get to the snatches",
     "who": "The clean load is heavy for you.",
-    "plan": "Steady row, deadlifts in 5s, cleans as singles on a rhythm. Every snatch beats every rep before it on the board, so get there."
+    "plan": "Steady row, deadlifts in 5s with a reset on the floor each rep, cleans as singles on a rhythm. Every snatch beats every rep before it on the board, so get there."
    },
    {
     "name": "Controlled",
     "who": "You move all three loads well.",
-    "plan": "Hard but sustainable row, deadlifts in sets of 5 to 10, fast singles on the cleans and snatches, one every 4 to 6 seconds. Wall walks every 10 to 15 seconds."
+    "plan": "Hard but sustainable row, deadlifts in sets of 5 to 10 with a reset on the floor each rep, fast singles on the cleans and snatches. Keep the wall walks steady."
    },
    {
     "name": "Send it",
     "who": "Finishing well under 20.",
-    "plan": "Big deadlift sets, very fast singles on the cleans and snatches, no pauses on the wall walks, and a hard last row."
+    "plan": "Big deadlift sets, still settling the bar each rep, very fast singles on the cleans and snatches, no pauses on the wall walks, and a hard last row."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "42 percent of men aged 18 to 34 finished Rx. For women aged 18 to 34 it was just over 20 percent.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2025"
+  }
  },
  "25.2": {
   "standards": [
@@ -162,10 +178,14 @@
    {
     "name": "Send it",
     "who": "10 plus bar muscle ups fresh.",
-    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Coaches picked sub 5 minutes for women and 4:30 for men as elite when it came back in 2025."
+    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "21 percent of men and 12 percent of women finished Rx. 27 percent of women and 11 percent of men ended on 156 reps, right before the first bar muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2025"
+  }
  },
  "25.1": {
   "standards": [
@@ -175,7 +195,7 @@
    "Dumbbell: 22.5kg (50lb) men, 15kg (35lb) women."
   ],
   "tips": [
-   "**The reps go up by 3 every round, so round 5 is three times longer than round 1.** Pace the 15 minutes, not the first 3. Start slower than you think.",
+   "**The burpees and the dumbbell go up by 3 every round.** Round 1 is 3 of each. Round 5 is 15 of each. Pace the 15 minutes, not the first 3. Start slower than you think.",
    "**The lunge is your rest.** Walk it, breathe, don't race it. But hit the knee every step. A no-rep sends you back to the start of the section.",
    "**Push jerk the dumbbell, don't press it.** Your shoulders will need to last 15 minutes.",
    "**Count your rounds out loud.** You will lose track. Everyone does.",
@@ -184,7 +204,7 @@
   "strategies": [
    {
     "name": "Steady",
-    "who": "Most of you.",
+    "who": "You want an even pace all the way.",
     "plan": "Burpees at a pace you could hold all day. Switch arms on the dumbbell every 3 to 5 reps. Walk the lunges."
    },
    {
@@ -198,7 +218,11 @@
     "plan": "Hard from the start, unbroken on the dumbbell, quick lunges. You'll be hanging on in the last 4 minutes. That's the deal."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Men mostly finished early in round 8, women late in round 7. About 13 percent reached round 9.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2025"
+  }
  },
  "24.3": {
   "standards": [
@@ -231,7 +255,11 @@
     "plan": "Unbroken part 1, unbroken thrusters in part 2, muscle ups in one or two sets. Well under 15."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "About 5 percent of men and 3 percent of women finished Rx. About 14,000 women and 12,000 men ended on 107 reps, right before the first bar muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2024"
+  }
  },
  "24.2": {
   "standards": [
@@ -243,15 +271,15 @@
   "tips": [
    "**Twenty minutes is a long time.** Pick a row pace you can hold every round and don't chase the monitor.",
    "**Every 10m counts as a rep.** A round is 90 reps. So keep moving, even when it's ugly.",
-   "**Five to seven rounds is a solid score for most people.** About 8 rounds or more puts you near the top 10 percent.",
+   "**Know what a normal score looks like.** Men's scores centred on round 8 and women's on round 7.",
    "**Off the rower and on to the bar in seconds.** Slow transitions over 8 rounds cost you most of a round.",
    "**Don't rush the double unders.** Missed reps cost more than a planned break."
   ],
   "strategies": [
    {
     "name": "Steady",
-    "who": "Most of you.",
-    "plan": "Relaxed row, deadlifts in short sets with short rests, double unders in 25s. Every round about the same time. Aim for 5 to 7 rounds."
+    "who": "Double unders or the row wear you down.",
+    "plan": "Relaxed row, deadlifts in short sets with short rests, double unders in 25s. Every round about the same time."
    },
    {
     "name": "Negative split",
@@ -261,10 +289,14 @@
    {
     "name": "Send it",
     "who": "Chasing the top of the board.",
-    "plan": "Row around 1:45 per 500m for men and 1:55 to 2:00 for women, unbroken deadlifts and double unders. The best did 10 to 11 rounds."
+    "plan": "Hard row, unbroken deadlifts and double unders, no standing around between them."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Men's scores centred on round 8, women's on round 7. For women 18 to 34, 727 reps was the 90th percentile.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2024"
+  }
  },
  "24.1": {
   "standards": [
@@ -277,7 +309,7 @@
    "**Weaker arm first.** It gets the freshest set. Your strong arm can carry the tired one.",
    "**The 21s are where you stay patient.** Everyone feels great at the start. Push the 9s, not the 21s.",
    "**Step up out of the burpee if you need to.** It's slower per rep and faster over 90.",
-   "**Around 10 minutes is a realistic target for most people.** The best in the world went just over 6."
+   "**Know what a normal time looks like.** Men's times centred on about 10 minutes and women's on about 12. Fewer than 1 percent went under 7."
   ],
   "strategies": [
    {
@@ -287,7 +319,7 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken snatches, steady burpees through the 21s and 15s, then lift it in the 9s."
    },
    {
@@ -296,7 +328,11 @@
     "plan": "Unbroken snatches, quick burpees from rep one. Hang on through the 15s and empty the tank on the 9s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Men's times centred on about 10 minutes, women's on about 12. Fewer than 1 percent went under 7 minutes.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2024"
+  }
  },
  "22.3": {
   "standards": [
@@ -328,10 +364,14 @@
    {
     "name": "Send it",
     "who": "10 plus bar muscle ups fresh.",
-    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three. Coaches picked sub 5 minutes for women and 4:30 for men as elite when it came back in 2025."
+    "plan": "Unbroken pull ups, rope and round 1 thrusters. Chest to bar in two, muscle ups in two or three."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "22 percent of men and 12 percent of women finished Rx. The wall was 156 reps, right before the first bar muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2022"
+  }
  },
  "23.3": {
   "standards": [
@@ -351,20 +391,24 @@
    {
     "name": "Clear the first gate",
     "who": "Strict handstand push-ups or 61/43kg snatches are hard for you.",
-    "plan": "Steady wall walks and double unders, quick singles on the 15 snatches. Get both rounds done inside 6 minutes, then chip at the handstand push-ups."
+    "plan": "Steady wall walks and double unders, quick singles on the 15 snatches. Most of the field was capped here, so getting both rounds done inside 6 minutes is a strong result. Then chip at the handstand push-ups."
    },
    {
-    "name": "Into round 4",
-    "who": "5 or more strict handstand push-ups fresh.",
-    "plan": "Move well through rounds 1 and 2, handstand push-ups in 3s to 4s, singles on every snatch from round 2."
+    "name": "Past the first gate",
+    "who": "Strict handstand push-ups in sets of 5 when tired, and a comfortable 84/56kg snatch.",
+    "plan": "Move well through rounds 1 and 2, handstand push-ups in 3s to 4s, singles on every snatch from round 2. Only about 4 percent got as far as the 12 minute cap."
    },
    {
     "name": "Send it",
     "who": "Strong gymnast, big snatch.",
-    "plan": "Touch-and-go isn't allowed, so fast singles from round 1. Handstand push-ups in 5s to 7s. The goal is a full finish."
+    "plan": "Fast singles from round 1. Handstand push-ups in 5s to 7s. Under 1 percent finished, so treat round 4 as the goal and a finish as a bonus."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "68 percent were capped at 6:00, 28 percent at 9:00 and 4 percent at 12:00. Fewer than 1 percent finished.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2023"
+  }
  },
  "23.2b": {
   "standards": [
@@ -386,7 +430,7 @@
    },
    {
     "name": "Three lifts",
-    "who": "Most of you.",
+    "who": "You know your recent best.",
     "plan": "Open at 85 percent, then 93, then a PB attempt if the second one moved well."
    },
    {
@@ -395,7 +439,11 @@
     "plan": "Open at 90 percent and use the rest of the time for one or two heavy shots with full rest."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median Rx lift was 84kg for men and 55kg for women.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2023"
+  }
  },
  "23.2a": {
   "standards": [
@@ -403,7 +451,7 @@
    "Shuttle run: one rep is 7.6m (25ft) out and back. At each end, both feet and one hand touch the floor past the line. Touching the line doesn't count."
   ],
   "tips": [
-   "**The burpee pull-ups grow by 5 every round. The shuttles don't.** Round 6 is 30 burpee pull-ups. Pace for that.",
+   "**The burpee pull-ups grow by 5 every round. The shuttles don't.** Round 5 is 25 burpee pull-ups, and that's where most people ran out of time. Pace for that.",
    "**Hand down past the line, every turn.** It's not a foot touch. A lazy turn is a no-rep and a wasted sprint.",
    "**Mark where your hands land under the bar.** Every burpee lands in the same spot, every jump is the same.",
    "**23.2B starts the second this ends.** Have your bar loaded before 3, 2, 1."
@@ -411,8 +459,8 @@
   "strategies": [
    {
     "name": "Steady",
-    "who": "Most of you.",
-    "plan": "Even pace from the start, step out of the burpee if you need to. The official class plan set 60 plus reps as a target."
+    "who": "Burpee pull-ups are hard work.",
+    "plan": "Even pace from the start, step out of the burpee if you need to. Finishing round 4 is 90 reps. Get there with time left to work on round 5."
    },
    {
     "name": "Negative split",
@@ -425,7 +473,11 @@
     "plan": "Fast from the start, unbroken burpee pull-ups, low quick turns. The last round will hurt. That's the deal."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Most athletes ran out of time in round 5. Few got past the burpee pull-ups in round 6.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2023"
+  }
  },
  "23.1": {
   "standards": [
@@ -459,7 +511,11 @@
     "plan": "Hard row, toes to bar 25-25, wall balls 25-15, touch-and-go cleans, muscle ups in 5s or more."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Among athletes aged 18 to 34, 38 percent of men and 10 percent of women got at least one ring muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2023"
+  }
  },
  "22.2": {
   "standards": [
@@ -470,7 +526,7 @@
   ],
   "tips": [
    "**Plan for the cap.** If you don't finish inside 10 minutes, your score is total reps, so the middle of the ladder is where it's won. Don't spend everything on the way up.",
-   "**Break the deadlifts before you need to.** I'd go unbroken to about 5 or 6, then split the bigger sets. Your grip and back go before your lungs do.",
+   "**Break the deadlifts before you need to.** Split the bigger sets early, while each rep still looks the same. This is 102/70kg under fatigue, so when your back position goes, the set is over.",
    "**Don't clip the bar.** Jumping wide over a 102kg bar with tired legs is where no-reps happen. A slightly bigger jump costs less than a repeated rep.",
    "**Count out loud on the way back down.** Losing your place at 9 or 8 is common and costly.",
    "**Burpees are your rest from the bar.** Steady, never stopped."
@@ -479,20 +535,24 @@
    {
     "name": "Get it done",
     "who": "102/70kg is heavy for you.",
-    "plan": "Singles on the deadlift from about set 4, one every 5 or 6 seconds. Steady burpees. Your goal is getting through the 10s before the cap."
+    "plan": "Singles on the deadlift from about set 4, on a steady rhythm. Steady burpees. Reaching the 10s puts you where a lot of the field finished."
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
-    "plan": "Unbroken to 5, then split 6s and up into two sets. Steady burpees. Aim to hit the 10s around halfway and push the way down."
+    "who": "Comfortable with every movement at these loads.",
+    "plan": "Unbroken to 5, then split 6s and up into two sets. Steady burpees. Finishing the 10s is 110 reps. Get there with time to start back down."
    },
    {
     "name": "Send it",
     "who": "This weight is light for you.",
-    "plan": "Unbroken deadlifts up to the 8s, quick burpees, and chase a finish under the cap. If you're not sure this is you, it isn't."
+    "plan": "Unbroken deadlifts up to the 8s, quick burpees. Getting back down past the 5s is 180 reps, and fewer than 1 in 20 did it. A finish is rarer still."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Large groups ended in the 10s, 9s and 8s, from 90 to 144 reps. Among athletes aged 18 to 34, 4.7 percent of men and 3.3 percent of women passed 180.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2022"
+  }
  },
  "22.1": {
   "standards": [
@@ -517,16 +577,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Wall walks with a breath on the floor between reps. Snatches unbroken, alternating every rep. Steady box jump-overs. Hold that for 10 minutes, then lift the snatch and box pace for the last 5."
    },
    {
     "name": "Send it",
     "who": "Strong shoulders and a big engine.",
-    "plan": "Wall walks linked with no floor rest, unbroken snatches, quick box jump-overs with a tight reset on landing. If you're not sure this is you, it isn't."
+    "plan": "Wall walks linked with no floor rest, unbroken snatches, quick box jump-overs with a tight reset on landing."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median Rx score was 200 reps for men and 182 for women. Fewer than 3 percent passed 300.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2022"
+  }
  },
  "21.4": {
   "standards": [
@@ -539,7 +603,7 @@
   ],
   "tips": [
    "**You load the bar on the clock.** Plates laid out in order, collars ready, and your second attempt planned before 21.3 starts.",
-   "**Open light.** I'd start around 70 to 75 percent of your clean and jerk. You've just done 21.3. Your legs know it even if your head doesn't.",
+   "**Open light.** Around 70 to 75 percent of your clean and jerk is a sensible first lift. You've just done 21.3. Your legs know it even if your head doesn't.",
    "**The hang clean is usually the weak link.** Your number is your best hang clean from a tired grip, not your best clean.",
    "**Don't rush the attempts.** Seven minutes is enough for three or four good lifts. A missed rushed lift costs more than a minute of rest."
   ],
@@ -551,13 +615,13 @@
    },
    {
     "name": "Three lifts",
-    "who": "Most of you.",
+    "who": "You know your recent best.",
     "plan": "Open at 75 percent, then around 85, then a final attempt near your best hang clean."
    },
    {
     "name": "Big jump",
     "who": "Strong, experienced lifters.",
-    "plan": "Open at 80 percent, then two heavy attempts with full rest between. If you're not sure this is you, it isn't."
+    "plan": "Open at 80 percent, then two heavy attempts with full rest between."
    }
   ],
   "checked": "2026-12-20"
@@ -591,10 +655,14 @@
    {
     "name": "Send it",
     "who": "Strong gymnasts.",
-    "plan": "Bar unbroken, toes-to-bar unbroken, chest-to-bar in two sets, muscle-ups in two or three sets. If you're not sure this is you, it isn't."
+    "plan": "Bar unbroken, toes-to-bar unbroken, chest-to-bar in two sets, muscle-ups in two or three sets."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "17 percent of men and 5 percent of women finished Rx. There was a pile-up at 135 reps, right before the first bar muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2021"
+  }
  },
  "21.2": {
   "standards": [
@@ -618,16 +686,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken snatches through the 20s, then sets of 15 to 25. Burpee box jump-overs at the same pace every round."
    },
    {
     "name": "Send it",
     "who": "Fit and fearless.",
-    "plan": "Snatches unbroken or close to it all the way, quick burpee box jump-overs. Hang on through the 50s. If you're not sure this is you, it isn't."
+    "plan": "Snatches unbroken or close to it all the way, quick burpee box jump-overs. Hang on through the 50s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Of those aged 18 to 34 who did it Rx, 61 percent of men and 43 percent of women finished under the cap.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2021"
+  }
  },
  "21.1": {
   "standards": [
@@ -645,22 +717,26 @@
   ],
   "strategies": [
    {
-    "name": "Get to the 21s",
+    "name": "Into the 15s",
     "who": "Wall walks are hard or your double unders are patchy.",
-    "plan": "Wall walks one at a time with a breath on the floor between each. Double unders in sets of 20 to 30. Your goal is reaching the final round, not finishing it."
+    "plan": "Wall walks one at a time with a breath on the floor between each. Double unders in sets of 20 to 30. Your goal is reaching the round of 15 and banking as many wall walks there as you can."
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
-    "plan": "Wall walks linked through the 6s and 9s, then sets of 3 to 5 in the 15s and 21s. Double unders in sets of about 50."
+    "who": "Comfortable with every movement at these loads.",
+    "plan": "Wall walks linked through the 6s and 9s, then sets of 3 to 5 in the 15s. Double unders in sets of about 50. Aim to start the 21s."
    },
    {
     "name": "Send it",
     "who": "Strong shoulders and unbroken double unders.",
-    "plan": "Wall walks linked until the 15s, double unders in one or two sets a round. Chase a finish under the cap. If you're not sure this is you, it isn't."
+    "plan": "Wall walks linked until the 15s, double unders in one or two sets a round. Aim to finish the 21 wall walks. Under 1 percent finished the workout."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Fewer than 1 percent finished Rx. Most ended between the start of the 15 wall walks and the end of the 21.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2021"
+  }
  },
  "17.1": {
   "standards": [
@@ -684,16 +760,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Snatches unbroken through the 20s, then sets of 15 to 25. Burpees at the same pace every round."
    },
    {
     "name": "Send it",
     "who": "Fit and fearless.",
-    "plan": "Snatches close to unbroken, quick burpees. Hang on through the 50s. If you're not sure this is you, it isn't."
+    "plan": "Snatches close to unbroken, quick burpees. Hang on through the 50s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "44 percent of men and 27 percent of women in the individual divisions finished Rx.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2017"
+  }
  },
  "20.5": {
   "standards": [
@@ -717,16 +797,20 @@
    },
    {
     "name": "Partitioned",
-    "who": "Most of you with solid muscle-ups.",
+    "who": "You have solid muscle-ups in small sets.",
     "plan": "Ten rounds of 4 muscle-ups, 8 calories, 12 wall balls. Even rounds, steady pace."
    },
    {
     "name": "Send it",
     "who": "You can link 10 or more muscle-ups.",
-    "plan": "Four rounds of 10 muscle-ups, 20 calories, 30 wall balls. Hard row, unbroken wall balls. If you're not sure this is you, it isn't."
+    "plan": "Four rounds of 10 muscle-ups, 20 calories, 30 wall balls. Hard row, unbroken wall balls."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Among men aged 18 to 34, 67 percent got at least one muscle-up and 23 percent finished. For women it was 19 and 3 percent.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2020"
+  }
  },
  "20.4": {
   "standards": [
@@ -745,7 +829,7 @@
   "strategies": [
    {
     "name": "Get to the heavy bar",
-    "who": "Most of you.",
+    "who": "The heavier bars are a stretch.",
     "plan": "Steady box jumps, step-downs, quick singles on the clean and jerks. Get to the 84/52kg bar with at least 8 minutes on the clock."
    },
    {
@@ -756,10 +840,14 @@
    {
     "name": "Send it",
     "who": "Big lifters chasing the 125/79kg bar.",
-    "plan": "Fast box jumps, touch-and-go on the light bars, singles on a clock from 84/52kg. If you're not sure this is you, it isn't."
+    "plan": "Fast box jumps, touch-and-go on the light bars, singles on a clock from 84/52kg."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Few got stuck before the 84/52kg bar. 56 percent did at least one single-leg squat.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2020"
+  }
  },
  "20.3": {
   "standards": [
@@ -782,13 +870,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Handstand push-ups in sets of 6 to 8.",
     "plan": "Deadlifts unbroken, handstand push-ups 8-7-6, then fast singles on the heavy bar."
    },
    {
     "name": "Send it",
     "who": "Big handstand push-ups and a solid walk.",
-    "plan": "Unbroken first half, fast singles on the heavy bar, no falls on the walk. If you're not sure this is you, it isn't."
+    "plan": "Unbroken first half, fast singles on the heavy bar, no falls on the walk."
    }
   ],
   "checked": "2026-12-20"
@@ -814,16 +902,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Handstand push-ups in sets of 6 to 8.",
     "plan": "Deadlifts unbroken, handstand push-ups 8-7-6, then fast singles on the heavy bar."
    },
    {
     "name": "Send it",
     "who": "Big handstand push-ups and a solid walk.",
-    "plan": "Unbroken first half, fast singles on the heavy bar, no falls on the walk. If you're not sure this is you, it isn't."
+    "plan": "Unbroken first half, fast singles on the heavy bar, no falls on the walk."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "41 percent of men and 26 percent of women finished the first half Rx. Fewer than 1 percent finished the whole workout.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "20.2": {
   "standards": [
@@ -847,16 +939,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Thrusters unbroken, toes-to-bar 3-3, double unders in one or two sets. Rounds around 1:30 or just under."
    },
    {
     "name": "Send it",
     "who": "Fast and efficient on all three.",
-    "plan": "Everything unbroken, rounds near a minute, and no standing between movements. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, rounds near a minute, and no standing between movements."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median Rx score was 449 reps for men and 386 for women, about 13 and 11 rounds.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2020"
+  }
  },
  "20.1": {
   "standards": [
@@ -867,9 +963,9 @@
   ],
   "tips": [
    "**The burpees decide this one.** The bar is light for most. Pick a burpee pace you can hold for all 10 rounds and match it every round.",
-   "**Choose your lift before you start.** Snatches are quicker per rep but cost more breath. Clean and jerks are slower but easier to hold. I'd snatch only if 43/29kg feels like nothing.",
+   "**Choose your lift before you start.** Snatches are quicker per rep but cost more breath. Clean and jerks are slower but easier to hold. Only plan on snatches if 43/29kg feels light.",
    "**Don't clip the bar on the burpee.** A no-rep means the whole burpee again, not just the jump.",
-   "**Get out of the burpee and straight to the bar.** The time is lost standing around between movements, not in the reps.",
+   "**A finish needs about 1:30 a round.** Plenty of people did round 1 in a minute and paid for it. Start at the pace you want to finish at.",
    "**If you're capped, your score is reps.** Keep moving to the end."
   ],
   "strategies": [
@@ -880,16 +976,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Lifts unbroken or 5-3, burpees at a steady rhythm. Hold the first round's time for all ten."
    },
    {
     "name": "Send it",
     "who": "The bar is light and burpees don't scare you.",
-    "plan": "Touch-and-go snatches unbroken, quick burpees from rep one. If you're not sure this is you, it isn't."
+    "plan": "Touch-and-go snatches unbroken, quick burpees from rep one."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Among athletes aged 18 to 34, 24 percent of men and 15 percent of women finished Rx. Most were capped in round 8 or 9.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2020"
+  }
  },
  "19.5": {
   "standards": [
@@ -898,7 +998,7 @@
    "33-27-21-15-9. 20 minute cap. No tiebreak."
   ],
   "tips": [
-   "**The 33s are more than a third of the workout.** Break them early. Nobody wins in round one.",
+   "**The 33s are nearly a third of the workout.** Break them early. Nobody wins in round one.",
    "**Chest-to-bar is where your grip goes.** Small sets from the start keep you moving in the 15s and 9s.",
    "**If you're capped, your score is reps.** With no tiebreak, every rep counts right to the end.",
    "**Short rests, on purpose.** Plan your breaks before you start and stick to them."
@@ -911,16 +1011,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Thrusters 17-16, then 14-13, then unbroken. Chest-to-bar in sets of 7 to 11."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Thrusters unbroken after the 27s, chest-to-bar in big sets. Push from the 15s. If you're not sure this is you, it isn't."
+    "plan": "Thrusters unbroken after the 27s, chest-to-bar in big sets. Push from the 15s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "25 percent of men and 11 percent of women finished Rx.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2019"
+  }
  },
  "19.4": {
   "standards": [
@@ -943,16 +1047,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you with muscle-ups.",
+    "who": "You have muscle-ups in small sets.",
     "plan": "Snatches unbroken, steady burpees. In the second half, muscle-ups in sets of 3 to 5 with short rests."
    },
    {
     "name": "Send it",
     "who": "Muscle-ups in big sets.",
-    "plan": "Everything unbroken in the first half, muscle-ups in two sets a round. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken in the first half, muscle-ups in two sets a round."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "73 percent of men and 26 percent of women got at least one bar muscle-up. 7 percent of men finished.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2019"
+  }
  },
  "19.3": {
   "standards": [
@@ -976,16 +1084,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Switch arms every 10 to 15ft on the lunge, steady step-ups, handstand push-ups in sets of 3 to 5 from the start."
    },
    {
     "name": "Send it",
     "who": "Strict handstand push-ups in big sets.",
-    "plan": "Fast lunges and step-ups, handstand push-ups in sets of 8 to 10, and get to the walk with time left. If you're not sure this is you, it isn't."
+    "plan": "Fast lunges and step-ups, handstand push-ups in sets of 8 to 10, and get to the walk with time left."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "4 percent of men and 2 percent of women reached the handstand walk.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2019"
+  }
  },
  "19.2": {
   "standards": [
@@ -1009,13 +1121,13 @@
    },
    {
     "name": "Into round 3",
-    "who": "Most of you.",
+    "who": "Comfortable with both bars and your gymnastics.",
     "plan": "Toes-to-bar in two or three sets, double unders unbroken or 30-20, touch-and-go on the light bar, singles from the second bar."
    },
    {
     "name": "Send it",
     "who": "Strong cleaner with fast gymnastics.",
-    "plan": "Toes-to-bar in one or two sets, unbroken double unders, singles on the heavy bars on a strict clock. Chase round 4. If you're not sure this is you, it isn't."
+    "plan": "Toes-to-bar in one or two sets, unbroken double unders, singles on the heavy bars on a strict clock. Chase round 4."
    }
   ],
   "checked": "2026-12-20"
@@ -1040,16 +1152,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Wall balls unbroken or 12-7, a steady row. Hold your round time for 10 minutes, then lift it."
    },
    {
     "name": "Send it",
     "who": "Wall balls don't scare you.",
-    "plan": "Unbroken wall balls, a hard row, no rest at the wall. If you're not sure this is you, it isn't."
+    "plan": "Unbroken wall balls, a hard row, no rest at the wall."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Most men ended in rounds 6 to 8, most women in rounds 5 to 7.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2019"
+  }
  },
  "16.2": {
   "standards": [
@@ -1068,21 +1184,25 @@
   "strategies": [
    {
     "name": "Finish round one",
-    "who": "Most of you.",
+    "who": "Toes-to-bar or double unders take you a while.",
     "plan": "Toes-to-bar in two or three sets, double unders unbroken or two sets, touch-and-go cleans in small sets. Get the 15 done inside 4 minutes."
    },
    {
     "name": "Into round three",
     "who": "Strong and efficient.",
-    "plan": "Toes-to-bar in two sets, unbroken double unders, quick singles on the 84/52kg bar. Chase the 102/65kg round."
+    "plan": "Toes-to-bar in two sets, unbroken double unders, quick singles on the 84/52kg bar. Aim to earn the 102/65kg round."
    },
    {
     "name": "Send it",
     "who": "Big cleaner with fast gymnastics.",
-    "plan": "Unbroken gymnastics, singles on a strict clock, chase the 125/79kg round. If you're not sure this is you, it isn't."
+    "plan": "Unbroken gymnastics, singles on a strict clock, chase the 125/79kg round."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "46 percent of women ended in round 1. Men most often ended in round 2.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2016"
+  }
  },
  "18.5": {
   "standards": [
@@ -1104,16 +1224,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken to 9s, then split thrusters in two and chest-to-bar in two or three sets."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken to 12s, quick transitions, hold on through the 15s. If you're not sure this is you, it isn't."
+    "plan": "Unbroken to 12s, quick transitions, hold on through the 15s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median Rx score was 88 reps for men and 75 for women.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "11.6": {
   "standards": [
@@ -1135,13 +1259,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken to the 9s, then thrusters in two sets and chest-to-bar in two or three."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s. If you're not sure this is you, it isn't."
+    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s."
    }
   ],
   "checked": "2026-12-20"
@@ -1166,13 +1290,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken to the 9s, then thrusters in two sets and chest-to-bar in two or three."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s. If you're not sure this is you, it isn't."
+    "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s."
    }
   ],
   "checked": "2026-12-20"
@@ -1198,13 +1322,13 @@
    },
    {
     "name": "Get on the rings",
-    "who": "Most of you with muscle-ups.",
+    "who": "You have muscle-ups, mostly singles.",
     "plan": "Wall balls in sets of 25 to 30, double unders in two or three sets, then muscle-up singles."
    },
    {
     "name": "Send it",
     "who": "Fast wall balls and big muscle-up sets.",
-    "plan": "Wall balls 50-50-50, double unders unbroken, muscle-ups in sets of 3 to 5. If you're not sure this is you, it isn't."
+    "plan": "Wall balls 50-50-50, double unders unbroken, muscle-ups in sets of 3 to 5."
    }
   ],
   "checked": "2026-12-20"
@@ -1230,13 +1354,13 @@
    },
    {
     "name": "Get on the rings",
-    "who": "Most of you with muscle-ups.",
+    "who": "You have muscle-ups, mostly singles.",
     "plan": "Wall balls in sets of 25 to 30, double unders in two or three sets. Then muscle-up singles."
    },
    {
     "name": "Send it",
     "who": "Fast wall balls and big muscle-up sets.",
-    "plan": "Wall balls 50-50-50 or close, double unders unbroken, muscle-ups in sets of 3 to 5. If you're not sure this is you, it isn't."
+    "plan": "Wall balls 50-50-50 or close, double unders unbroken, muscle-ups in sets of 3 to 5."
    }
   ],
   "checked": "2026-12-20"
@@ -1264,13 +1388,13 @@
    },
    {
     "name": "Get on the rings",
-    "who": "Most of you with muscle-ups.",
+    "who": "You have muscle-ups, mostly singles.",
     "plan": "Steady row, toes-to-bar in sets of 10, wall balls 20-20, cleans in sets of 5. Singles on the rings."
    },
    {
     "name": "Send it",
     "who": "Fast and efficient.",
-    "plan": "Hard row, toes-to-bar 25-25, wall balls unbroken or 20-20, touch-and-go cleans, muscle-ups in sets of 3 to 5. If you're not sure this is you, it isn't."
+    "plan": "Hard row, toes-to-bar 25-25, wall balls unbroken or 20-20, touch-and-go cleans, muscle-ups in sets of 3 to 5."
    }
   ],
   "checked": "2026-12-20"
@@ -1283,7 +1407,7 @@
   ],
   "tips": [
    "**The 21s and 18s are where it's won or lost.** Break them early. The back half is short and you'll want to push it.",
-   "**Burpees decide your time.** 84 of them. Steady, never stopped.",
+   "**84 burpees.** Pick a steady rhythm you can keep to the end.",
    "**No cap, so everyone finishes.** Pace for a finish, not a fast start.",
    "**You'll see this again as 16.5.**"
   ],
@@ -1295,13 +1419,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Thrusters 11-10, 9-9, then unbroken from 15. Steady burpees."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Unbroken thrusters from 15 down, burpees fast and continuous. If you're not sure this is you, it isn't."
+    "plan": "Thrusters unbroken from the 21s if you can recover from it, burpees fast and continuous."
    }
   ],
   "checked": "2026-12-20"
@@ -1315,7 +1439,7 @@
   "tips": [
    "**This is the same workout as 14.5.** If you did it in 2014, you have a number to beat.",
    "**The 21s and 18s are where it's won or lost.** Break them early. The back half is short and you'll want to push it.",
-   "**Burpees decide your time.** 84 of them. Pick a steady rhythm and never stop.",
+   "**84 burpees.** Pick a steady rhythm you can keep to the end.",
    "**No cap, so everyone finishes.** Pace for a finish, not a fast start."
   ],
   "strategies": [
@@ -1326,16 +1450,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Thrusters 11-10, 9-9, then unbroken from 15. Steady burpees."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Unbroken thrusters from 15 down, burpees fast and continuous. If you're not sure this is you, it isn't."
+    "plan": "Thrusters unbroken from the 21s if you can recover from it, burpees fast and continuous."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median Rx time was 17:00 for men and 17:34 for women. 80 percent of people who had also done 14.5 beat their old time.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2016"
+  }
  },
  "11.1": {
   "standards": [
@@ -1357,13 +1485,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Double unders in one or two sets, snatches unbroken or 8-7."
    },
    {
     "name": "Send it",
     "who": "Unbroken double unders.",
-    "plan": "Everything unbroken, round after round. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, round after round."
    }
   ],
   "checked": "2026-12-20"
@@ -1388,13 +1516,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Double unders in one or two sets, snatches unbroken or 8-7."
    },
    {
     "name": "Send it",
     "who": "Unbroken double unders.",
-    "plan": "Everything unbroken, round after round. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, round after round."
    }
   ],
   "checked": "2026-12-20"
@@ -1419,13 +1547,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Overhead squats unbroken through the 14s, chest-to-bar unbroken early then split. Chase the 16s."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond. If you're not sure this is you, it isn't."
+    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond."
    }
   ],
   "checked": "2026-12-20"
@@ -1450,13 +1578,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Overhead squats unbroken through the 14s, chest-to-bar unbroken early then split. Chase the 16s."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond. If you're not sure this is you, it isn't."
+    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond."
    }
   ],
   "checked": "2026-12-20"
@@ -1473,7 +1601,7 @@
    "**Your tiebreak is the row.** If handstand push-ups aren't your strength, get off that rower as fast as you can.",
    "**The deadlifts are sneaky.** Fifty-five reps at 102/70kg costs your grip and back more than you'd expect. Break early.",
    "**Wall balls before the row will empty your legs.** Sets you can repeat, not sets to failure.",
-   "**You'll do this again in 2017.** Write your splits down."
+   "**This came back as 17.4.** Write your splits down."
   ],
   "strategies": [
    {
@@ -1483,16 +1611,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Deadlifts in sets of 10 to 15, wall balls in sets of 20, a hard row, handstand push-ups in sets of 5."
    },
    {
     "name": "Send it",
     "who": "Big engine, big handstand push-ups.",
-    "plan": "Big sets of deadlifts, wall balls 30-25, hard row, handstand push-ups in sets of 7 to 10. If you're not sure this is you, it isn't."
+    "plan": "Big sets of deadlifts, wall balls 30-25, hard row, handstand push-ups in sets of 7 to 10."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Those who finished the row did it in 10:21 (men) and 10:49 (women) on average.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2016"
+  }
  },
  "17.4": {
   "standards": [
@@ -1511,7 +1643,7 @@
   "strategies": [
    {
     "name": "Get to the wall",
-    "who": "Most of you.",
+    "who": "Handstand push-ups are hard work.",
     "plan": "Deadlifts in sets of 5 to 10, wall balls in sets of 10 to 15, a steady row. Get to the handstand push-ups with time left."
    },
    {
@@ -1522,10 +1654,14 @@
    {
     "name": "Send it",
     "who": "Big engine, big handstand push-ups.",
-    "plan": "Deadlifts in big sets, wall balls 30-25, hard row, handstand push-ups in sets of 7 to 10. Chase all 55 handstand push-ups. If you're not sure this is you, it isn't."
+    "plan": "Deadlifts in big sets, wall balls 30-25, hard row, handstand push-ups in sets of 7 to 10. Chase all 55 handstand push-ups."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "54 percent of men ended on the handstand push-ups. Women mostly ended on the row.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2017"
+  }
  },
  "17.5": {
   "standards": [
@@ -1537,7 +1673,7 @@
    "**This is a lungs workout.** Nine thrusters isn't heavy. Ten rounds of them back to back is.",
    "**Your double unders decide your time.** If they fall apart when you're breathing hard, break them on purpose before they do.",
    "**Unbroken thrusters only if you can do it for all ten.** One 9 that turns into 5-4 in round 7 is slower than 5-4 from round 1.",
-   "**Don't rest at the bar or the rope.** Rest is fine. Standing around isn't."
+   "**Plan your rests.** A few breaths before you pick up the bar or rope is fine. Drifting between them with no plan isn't."
   ],
   "strategies": [
    {
@@ -1547,16 +1683,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
-    "plan": "Thrusters unbroken, double unders in one or two sets. Rounds around a minute and a half."
+    "who": "Comfortable with every movement at these loads.",
+    "plan": "Thrusters unbroken, double unders in one or two sets. Pick a round time you can hold for all ten."
    },
    {
     "name": "Send it",
     "who": "Big engine, unbroken double unders.",
-    "plan": "Everything unbroken from start to finish. Rounds around a minute. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken from start to finish, with as little time between movements as you can manage."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The average Rx time was 19:04 for men and 20:54 for women. The most common times were 12 to 16 minutes.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2017"
+  }
  },
  "17.3": {
   "standards": [
@@ -1574,8 +1714,8 @@
   "strategies": [
    {
     "name": "Through 8 minutes",
-    "who": "Most of you.",
-    "plan": "Chest-to-bar in small sets, touch-and-go snatches on the light bars. Get to the 84/61kg bar."
+    "who": "The 61/43kg squat snatch is a stretch.",
+    "plan": "Chest-to-bar in small sets, touch-and-go on the lightest bar, singles after that. Aim for as many rounds as you can at 61/43kg. Beating the 8 minute cutoff is a strong day: about 3 in 10 men and 1 in 10 women did it."
    },
    {
     "name": "Into the heavy bars",
@@ -1585,10 +1725,14 @@
    {
     "name": "Send it",
     "who": "Elite lifters.",
-    "plan": "Unbroken pulling, singles on a strict clock, chase the 111/79kg bar. If you're not sure this is you, it isn't."
+    "plan": "Unbroken pulling, singles on a strict clock, chase the 111/79kg bar."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "31 percent of men and 11 percent of women beat the 8 minute cutoff.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2017"
+  }
  },
  "17.2": {
   "standards": [
@@ -1618,10 +1762,14 @@
    {
     "name": "Send it",
     "who": "Big sets of bar muscle-ups.",
-    "plan": "Toes-to-bar unbroken, muscle-ups in two or three sets, chase round 5. If you're not sure this is you, it isn't."
+    "plan": "Toes-to-bar unbroken, muscle-ups in two or three sets, chase round 5."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "84 percent ended in rounds 3 and 4.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2017"
+  }
  },
  "18.1": {
   "standards": [
@@ -1644,16 +1792,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Toes-to-bar 4-4 or unbroken early, dumbbell unbroken, steady row. Lift the pace in the last 5 minutes."
    },
    {
     "name": "Send it",
     "who": "Fit and efficient.",
-    "plan": "Everything unbroken, a hard row, no standing around. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, a hard row, no standing around."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Men mostly ended in rounds 9 and 10, women in rounds 8 and 9.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "18.2": {
   "standards": [
@@ -1676,16 +1828,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Unbroken squats, steady burpees to 7, then push. Aim to finish 18.2 with 4 or more minutes for the clean."
    },
    {
     "name": "Send it",
     "who": "Fast burpees and a big clean.",
-    "plan": "Unbroken squats, quick burpees from the start, then a planned clean ladder. If you're not sure this is you, it isn't."
+    "plan": "Unbroken squats, quick burpees from the start, then a planned clean ladder."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "82 percent of men and 62 percent of women finished 18.2 Rx.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "18.2a": {
   "standards": [
@@ -1708,16 +1864,20 @@
    },
    {
     "name": "Three lifts",
-    "who": "Most of you.",
+    "who": "You know your recent best.",
     "plan": "About 80, 90, then 95 to 100 percent of your best clean."
    },
    {
     "name": "Go big",
     "who": "Lots of time left and a strong clean.",
-    "plan": "Open at 85 percent, then PB attempts with full rest. If you're not sure this is you, it isn't."
+    "plan": "Open at 85 percent, then PB attempts with full rest."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The average Rx clean was 93kg (205lb) for men and 55kg (121lb) for women.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "18.3": {
   "standards": [
@@ -1738,20 +1898,24 @@
    {
     "name": "Get to the rings",
     "who": "Ring muscle-ups are new or patchy.",
-    "plan": "Double unders in sets of 25 to 50, overhead squats 10-10 or smaller. Get to the rings fast and spend the rest of the time there."
+    "plan": "Double unders in sets of 25 to 50, overhead squats 10-10 or smaller. Get to the rings fast and spend the rest of the time there. 220 reps gets you there."
    },
    {
     "name": "Controlled",
-    "who": "Most of you with ring muscle-ups.",
+    "who": "You have muscle-ups in small sets.",
     "plan": "Double unders in two sets, overhead squats 10-10, muscle-ups in sets of 3 to 4."
    },
    {
     "name": "Send it",
     "who": "Everything unbroken.",
-    "plan": "Double unders unbroken, overhead squats unbroken, muscle-ups in two sets. Chase a finish. If you're not sure this is you, it isn't."
+    "plan": "Double unders unbroken, overhead squats unbroken, muscle-ups in two sets. Aim for as far into round 2 as you can. Only two competitors finished it."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "Only two competitors finished. 53 percent of women and 16 percent of men ended on 220 reps, right before the first ring muscle-up.",
+   "source": "Beyond the Whiteboard analysis of Open scores, 2018"
+  }
  },
  "11.2": {
   "standards": [
@@ -1774,13 +1938,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Deadlifts unbroken, push-ups 6-6 or 5-4-3, steady box jumps."
    },
    {
     "name": "Send it",
     "who": "Big engine, strong push-ups.",
-    "plan": "Everything unbroken for as long as you can. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken for as long as you can."
    }
   ],
   "checked": "2026-12-20"
@@ -1806,13 +1970,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "One rep every 12 to 15 seconds from the start."
    },
    {
     "name": "Send it",
     "who": "This weight is light for you.",
-    "plan": "Touch-and-go doubles where you can, singles when it slows. If you're not sure this is you, it isn't."
+    "plan": "Touch-and-go doubles where you can, singles when it slows."
    }
   ],
   "checked": "2026-12-20"
@@ -1833,7 +1997,7 @@
   "strategies": [
    {
     "name": "Get to the bar",
-    "who": "Most of you.",
+    "who": "Overhead squats are hard work.",
     "plan": "Steady burpees, overhead squats in sets of 5. Every rep counts."
    },
    {
@@ -1844,7 +2008,7 @@
    {
     "name": "Send it",
     "who": "Big engine, big overhead squat.",
-    "plan": "Fast burpees, overhead squats 15-15, muscle-ups in small sets, chase round two. If you're not sure this is you, it isn't."
+    "plan": "Fast burpees, overhead squats 15-15, muscle-ups in small sets, chase round two."
    }
   ],
   "checked": "2026-12-20"
@@ -1870,13 +2034,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Cleans unbroken, toes-to-bar 5-5, wall balls unbroken. Hold your round time."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Everything unbroken, quick transitions, push the last 5 minutes. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, quick transitions, push the last 5 minutes."
    }
   ],
   "checked": "2026-12-20"
@@ -1901,13 +2065,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "A rep every 4 to 5 seconds, held from the first minute to the last."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Faster than feels sensible in the first minute, then hold on. If you're not sure this is you, it isn't."
+    "plan": "Faster than feels sensible in the first minute, then hold on."
    }
   ],
   "checked": "2026-12-20"
@@ -1928,7 +2092,7 @@
   "strategies": [
    {
     "name": "Get to the 61/34kg bar",
-    "who": "Most of you.",
+    "who": "The second bar is heavy for you.",
     "plan": "Light bar in sets of 10. Get your 30 at 61/34kg done."
    },
    {
@@ -1939,7 +2103,7 @@
    {
     "name": "Send it",
     "who": "Big snatch.",
-    "plan": "Fast through the first two bars, singles at 75/45kg, reps at 95/54kg. If you're not sure this is you, it isn't."
+    "plan": "Fast through the first two bars, singles at 75/45kg, reps at 95/54kg."
    }
   ],
   "checked": "2026-12-20"
@@ -1965,13 +2129,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Steady box jumps, overhead unbroken, toes-to-bar 5-4. Hold your round time."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Everything unbroken, rebound box jumps if your calves can take it. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, quick box jumps. Step down, because rebounding this many reps loads your Achilles hard."
    }
   ],
   "checked": "2026-12-20"
@@ -1992,7 +2156,7 @@
   "strategies": [
    {
     "name": "Get to the 61/34kg bar",
-    "who": "Most of you.",
+    "who": "The second bar is heavy for you.",
     "plan": "Steady burpees, light snatches in sets of 10. Get the 30 at the second bar done."
    },
    {
@@ -2003,7 +2167,7 @@
    {
     "name": "Send it",
     "who": "Big snatch and a big engine.",
-    "plan": "Fast burpees, singles on a strict clock, chase reps at 95/54kg. If you're not sure this is you, it isn't."
+    "plan": "Fast burpees, singles on a strict clock, chase reps at 95/54kg."
    }
   ],
   "checked": "2026-12-20"
@@ -2024,18 +2188,18 @@
   "strategies": [
    {
     "name": "Get it done",
-    "who": "Most new athletes.",
+    "who": "Box jumps or this bar slow you down.",
     "plan": "Overhead and deadlifts unbroken, box jumps with step-downs at a steady pace."
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Everything unbroken, steady box jumps. Hold your round time."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Everything unbroken, rebound box jumps if your calves can take it. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, quick box jumps. Step down, because rebounding this many reps loads your Achilles hard."
    }
   ],
   "checked": "2026-12-20"
@@ -2060,13 +2224,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Touch-and-go to 6, singles from 9, toes-to-bar in two sets."
    },
    {
     "name": "Send it",
     "who": "Strong and efficient.",
-    "plan": "Touch-and-go as long as you can, toes-to-bar unbroken to 12. If you're not sure this is you, it isn't."
+    "plan": "Touch-and-go as long as you can, toes-to-bar unbroken to 12."
    }
   ],
   "checked": "2026-12-20"
@@ -2078,29 +2242,33 @@
    "15 and 15 a round. Finish 90 reps inside 4 minutes and the clock goes to 8, 180 inside 8 goes to 12, and so on."
   ],
   "tips": [
-   "**The first 4 minutes is everything.** Three rounds, 90 reps. If you don't get there, that's your workout.",
+   "**The first 4 minutes is everything.** Three rounds, 90 reps, or that's your workout. In partial results from the week, about 6 percent of men and 1 percent of women got there.",
    "**Plan your chest-to-bar breaks.** That's where the time disappears.",
    "**Unbroken thrusters only if you can repeat it.** One unbroken 15 followed by 5-5-5 is slower than 8-7 twice.",
    "**Every rep counts.** Miss a cutoff and your partial round still scores, so keep moving to the bell."
   ],
   "strategies": [
    {
-    "name": "Get past 4 minutes",
-    "who": "Most of you.",
-    "plan": "Thrusters 8-7, chest-to-bar in sets of 5. Aim for 90 reps by 4:00."
+    "name": "Score in the first window",
+    "who": "Chest-to-bar in small sets.",
+    "plan": "Thrusters 8-7, chest-to-bar in sets of 5. Bank as many reps as you can in the first 4 minutes. Making 90 reps by 4:00 was rare."
    },
    {
     "name": "Controlled",
     "who": "Strong and efficient.",
-    "plan": "Thrusters unbroken, chest-to-bar 8-7. Chase 180 by 8:00."
+    "plan": "Thrusters unbroken, chest-to-bar 8-7. Aim for the 90 reps by 4:00 that earn you another 4 minutes."
    },
    {
     "name": "Send it",
     "who": "Elite engine.",
-    "plan": "Unbroken everything for as long as you can. If you're not sure this is you, it isn't."
+    "plan": "Unbroken everything for as long as you can. Chase 180 by 8:00."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "In scores from partway through the week, 5.9 percent of men and 1.2 percent of women made 90 reps by 4:00.",
+   "source": "CFG Analysis blog, 2013 (partial results)"
+  }
  },
  "14.3": {
   "standards": [
@@ -2118,7 +2286,7 @@
   "strategies": [
    {
     "name": "Get to the heavy bar",
-    "who": "Most of you.",
+    "who": "The heavier bars are a stretch.",
     "plan": "Steady box jumps with step-downs, light deadlifts touch-and-go in big sets. Get to the 102/70kg bar."
    },
    {
@@ -2129,7 +2297,7 @@
    {
     "name": "Send it",
     "who": "Big deadlift and fast loading.",
-    "plan": "Touch-and-go to the 125/84kg bar, then singles. If you're not sure this is you, it isn't."
+    "plan": "Touch-and-go to the 125/84kg bar, then singles."
    }
   ],
   "checked": "2026-12-20"
@@ -2155,13 +2323,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Toes-to-bar 8-7 or 5-5-5, bar unbroken. Hold it for all 9 minutes."
    },
    {
     "name": "Send it",
     "who": "Unbroken toes-to-bar.",
-    "plan": "Everything unbroken, no rest at the bar. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, no rest at the bar."
    }
   ],
   "checked": "2026-12-20"
@@ -2185,13 +2353,13 @@
    },
    {
     "name": "Three lifts",
-    "who": "Most of you.",
+    "who": "You know your recent best.",
     "plan": "About 80, 90, then 95 to 100 percent of your best."
    },
    {
     "name": "Go big",
     "who": "Strong, experienced lifters.",
-    "plan": "Open at 85 percent, then two PB attempts with full rest. If you're not sure this is you, it isn't."
+    "plan": "Open at 85 percent, then two PB attempts with full rest."
    }
   ],
   "checked": "2026-12-20"
@@ -2217,13 +2385,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you with muscle-ups.",
+    "who": "You have muscle-ups in small sets.",
     "plan": "Muscle-ups 3-2-2, wall balls 25-25, double unders in two sets."
    },
    {
     "name": "Send it",
     "who": "Muscle-ups in big sets.",
-    "plan": "Muscle-ups unbroken or 4-3, wall balls in two sets, double unders unbroken. If you're not sure this is you, it isn't."
+    "plan": "Muscle-ups unbroken or 4-3, wall balls in two sets, double unders unbroken."
    }
   ],
   "checked": "2026-12-20"
@@ -2237,7 +2405,7 @@
   "tips": [
    "**Handstand push-ups are the workout.** The cleans are heavy, but the push-ups climb every round.",
    "**Your tiebreak is a clean set.** Finish the cleans fast.",
-   "**Singles on the cleans from rep one.** Touch-and-go at this weight is a no-rep waiting to happen.",
+   "**Singles on the cleans from rep one.** They're heavy, there are only a few a round, and your shoulders need the breather.",
    "**Break the push-ups early.** Failing reps at the wall costs more than a planned rest."
   ],
   "strategies": [
@@ -2248,13 +2416,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Handstand push-ups unbroken to 9, then sets of 4 to 6. Clean singles on a steady clock."
    },
    {
     "name": "Send it",
     "who": "Big handstand push-ups.",
-    "plan": "Handstand push-ups unbroken to 15, fast clean singles. If you're not sure this is you, it isn't."
+    "plan": "Handstand push-ups unbroken to 15, fast clean singles."
    }
   ],
   "checked": "2026-12-20"
@@ -2266,8 +2434,8 @@
    "27-21-15-9 calories and thrusters. No time cap. No tiebreak."
   ],
   "tips": [
-   "**The row is not rest.** Calories at 27 build lactic fast, and the thrusters start straight after.",
-   "**Don't row the 27 like it's 9.** Your legs need to work on the thrusters straight after.",
+   "**The row is not rest.** The thrusters start straight after it.",
+   "**Don't row the 27 like it's 9.** Save your legs for the thrusters.",
    "**The 27 thrusters are the hardest set.** Break them early.",
    "**No cap, so everyone finishes.** Pace for a finish."
   ],
@@ -2279,16 +2447,20 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Hard but repeatable row, thrusters 15-12, 11-10, then unbroken."
    },
    {
     "name": "Send it",
     "who": "Big engine.",
-    "plan": "Hard row, thrusters unbroken from 21. If you're not sure this is you, it isn't."
+    "plan": "Hard row, thrusters unbroken from 21."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The average Rx time was 12:07 for men and 13:35 for women. Most finished in 10 to 15 minutes.",
+   "source": "Official leaderboard analysis, 2015"
+  }
  },
  "16.1": {
   "standards": [
@@ -2298,7 +2470,7 @@
    "20 minute AMRAP. A round is 25ft lunge (5 reps), 8 burpees, 25ft lunge, 8 chest-to-bar: 26 reps."
   ],
   "tips": [
-   "**Twenty minutes, and the lunges are the trap.** Holding a bar overhead for that long gets your shoulders before your lungs. Take it off your head before it falls.",
+   "**Twenty minutes, and the lunges are the trap.** Holding a bar overhead for that long gets your shoulders before your lungs. Put it down under control before you lose it.",
    "**Plan to put the bar down at the end of each lunge, not halfway.** A drop mid-section sends you back to the last 5ft mark.",
    "**Burpees are where you breathe.** Steady, not fast.",
    "**Chest-to-bar in small sets from the start.** Grip doesn't come back in 20 minutes."
@@ -2311,13 +2483,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you.",
+    "who": "Comfortable with every movement at these loads.",
     "plan": "Lunges unbroken, steady burpees, chest-to-bar unbroken or 5-3. Lift the pace in the last 5 minutes."
    },
    {
     "name": "Send it",
     "who": "Fit with strong shoulders.",
-    "plan": "Unbroken everything, quick transitions, no rest on the burpees. If you're not sure this is you, it isn't."
+    "plan": "Unbroken everything, quick transitions, no rest on the burpees."
    }
   ],
   "checked": "2026-12-20"
@@ -2342,13 +2514,13 @@
    },
    {
     "name": "Controlled",
-    "who": "Most of you with muscle-ups.",
-    "plan": "Snatches unbroken, muscle-ups 2-1 or singles on the minute."
+    "who": "You have muscle-ups in small sets.",
+    "plan": "Snatches unbroken, muscle-ups 2-1 or quick singles. Same round time every round."
    },
    {
     "name": "Send it",
     "who": "Muscle-ups in big sets.",
-    "plan": "Everything unbroken, no rest at the bar. If you're not sure this is you, it isn't."
+    "plan": "Everything unbroken, no rest at the bar."
    }
   ],
   "checked": "2026-12-20"

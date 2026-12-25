@@ -20,7 +20,7 @@ const LIBRARY: { name: string; re: RegExp; cues: string[] }[] = [
     "Land facing the bar so you're square for the next rep." ] },
   { name: "Burpee", re: /\bburpees?\b/gi, cues: [
     "Fall into the burpee, don't lower yourself.",
-    "Breathe out on the way down, in on the way up. Let your breathing set the rhythm." ] },
+    "Find a breathing rhythm you can repeat on every rep, and let it set your pace." ] },
   { name: "Dumbbell overhead lunge", re: /dumbbell overhead (walking )?lunge/gi, cues: [
     "Squeeze the handle and push up into it. A loose arm drifts forward and burns the shoulder.",
     "Short, even steps. Long steps make the back knee hunt for the floor." ] },
@@ -51,10 +51,10 @@ const LIBRARY: { name: string; re: RegExp; cues: string[] }[] = [
   { name: "Wall ball", re: /wall balls?/gi, cues: [
     "Catch the ball high and ride it down into the squat. Don't catch it at your chin and dive.",
     "Throw with your legs. Your arms just guide the ball.",
-    "Stand a little further from the wall than feels natural so the ball doesn't drift into your face." ] },
+    "Start about an arm's length from the wall, then adjust until the ball drops back into your hands." ] },
   { name: "Box jump over", re: /box jump overs?/gi, cues: [
-    "Rebound off the floor if your calves can take it. Pausing at the bottom resets your momentum.",
-    "Step down off the far side instead of jumping. It's barely slower and much easier on your legs." ] },
+    "Step down off the far side, don't jump down. It's easier on your calves and Achilles, and some years a jump down is a no-rep.",
+    "Turn as you step down so you're set for the next jump." ] },
   { name: "Box jump", re: /box jumps?/gi, cues: [
     "Swing your arms to lift. They do more than you think.",
     "Step down, don't jump down. It saves your calves and your Achilles." ] },
@@ -69,7 +69,7 @@ const LIBRARY: { name: string; re: RegExp; cues: string[] }[] = [
     "Tight midline, no arching. Every centimetre of banana back makes the press harder." ] },
   { name: "Handstand push up", re: /handstand push ups?/gi, cues: [
     "Get your kip consistent early. A big, uncontrolled kick costs more than it gives.",
-    "Rest before you fail. A failed rep costs you 20 or more seconds." ] },
+    "Rest before you fail. A failed rep costs you more than a short break does." ] },
   { name: "Ring muscle up", re: /ring muscle ups?/gi, cues: [
     "Big hollow to arch swing, then pull your hips to the rings and snap the elbows through.",
     "Keep the rings close on the turnover. If they drift wide you'll be pressing out of a deep dip." ] },
@@ -90,10 +90,10 @@ const LIBRARY: { name: string; re: RegExp; cues: string[] }[] = [
     "Pull your chest towards the bar so the chin clears without craning your neck." ] },
   { name: "Double under", re: /double unders?/gi, cues: [
     "Relax your shoulders and let your wrists do the work.",
-    "Look straight ahead, not at your feet. Breathe through your nose for as long as you can." ] },
+    "Look straight ahead, not at your feet, and keep breathing." ] },
   { name: "Row", re: /\brow\b/gi, cues: [
     "Push with the legs, then swing your body, then pull with the arms. Reverse it on the way back.",
-    "Long, powerful strokes at a lower rate beat short, fast ones for calories." ] },
+    "Use the full length of every stroke. Don't let it get short and rushed when you tire." ] },
   { name: "Shuttle run", re: /shuttle runs?/gi, cues: [
     "Shorten your last two steps into the line and turn low.",
     "Push off with the outside leg so you change direction fast." ] },

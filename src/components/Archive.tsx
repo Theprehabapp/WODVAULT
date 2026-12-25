@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { TAGS, capMinutes, type Workout } from "@/lib/workouts";
+import { TAGS, capMinutes, isStaged, type Workout } from "@/lib/workouts";
 
 export default function Archive({ workouts }: { workouts: Workout[] }) {
   const [query, setQuery] = useState("");
@@ -102,7 +102,7 @@ export default function Archive({ workouts }: { workouts: Workout[] }) {
                   <span className="min-w-0 flex-1 text-sm leading-snug">
                     {w.n}
                     <span className="mt-0.5 block font-mono text-[10px] uppercase tracking-wider text-dim">
-                      {cap ? `${cap} min` : "no cap"}
+                      {cap ? `${cap} min` : isStaged(w.b) ? "staged cutoffs" : "no cap"}
                       {w.r ? " · repeat" : ""}
                     </span>
                   </span>
@@ -203,7 +203,7 @@ function Clock({ w, onClose }: { w: Workout; onClose: () => void }) {
       <div className="font-display text-2xl font-extrabold italic tracking-tight">{w.c}</div>
       <div className={`font-mono text-[clamp(56px,22vw,120px)] font-semibold leading-none tabular-nums ${over ? "text-warn" : ""}`}>{fmt(shown)}</div>
       <div className="font-mono text-xs tracking-widest text-dim">
-        {capSecs ? `Counting down from ${capSecs / 60} minutes` : "Counting up, no cap"}
+        {capSecs ? `Counting down from ${capSecs / 60} minutes` : isStaged(w.b) ? "Counting up. Follow the cutoffs in the workout." : "Counting up, no cap"}
       </div>
       <div className="flex gap-2">
         <button type="button" onClick={() => setRunning(!running)} className="rounded-md border border-paper bg-paper px-4 py-2 text-[11px] font-semibold uppercase tracking-widest text-ink">

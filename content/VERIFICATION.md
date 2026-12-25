@@ -1,7 +1,9 @@
 # Workout data verification log
 
 Each workout is checked against at least two sources, one of them official where possible.
-Status: `unchecked` until two sources agree. "advice checked" means the standards, tips and strategies on the workout page were checked against the official scorecard and results data; only those workouts show coaching notes.
+Status: `unchecked` until two sources agree. "advice checked" means the rules and loads behind the tips and strategies were checked against the sources listed. It does not mean set sizes or pacing were tested: those are coaching judgement. Only checked workouts show coaching notes.
+
+Audit 2026-12-25: every tip, strategy and cue was reread against published results reports, two pacing studies and published coaches. 43 workouts now carry a `field` line with its source. Fixed: 16.2 stage 4 and 5 loads, 17.5 cap, 26.1 and 22.1 box rules, and targets that most of the field never reached. Still unconfirmed: official wording on the 25.3 dead stop. No results report found for the workouts without a `field` line.
 
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
