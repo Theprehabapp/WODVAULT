@@ -3,16 +3,12 @@
 import { useActionState } from "react";
 import { signup, type FormState } from "@/app/auth/actions";
 import { field, label, primaryBtn } from "./ui";
+import CodeForm from "./CodeForm";
 
 export default function SignupForm() {
   const [state, action, pending] = useActionState<FormState, FormData>(signup, undefined);
 
-  if (state?.sent)
-    return (
-      <p className="mt-6 rounded-md border border-line bg-surface p-4">
-        Check <strong>{state.sent}</strong> for your sign-in link. It works once, on this device.
-      </p>
-    );
+  if (state?.sent) return <CodeForm email={state.sent} />;
 
   return (
     <form action={action} className="mt-6 grid gap-4">
@@ -51,7 +47,7 @@ export default function SignupForm() {
       </label>
       {state?.error && <p role="alert" className="text-sm text-warn">{state.error}</p>}
       <button type="submit" disabled={pending} className={primaryBtn}>
-        {pending ? "Sending link..." : "Create my account"}
+        {pending ? "Sending..." : "Create my account"}
       </button>
     </form>
   );
