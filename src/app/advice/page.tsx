@@ -12,7 +12,7 @@ const sections = [
   },
   {
     title: "How the field did",
-    body: "These lines are published results, with the source named under each one. Most come from Beyond the Whiteboard's analysis of Open scores. Where we found no published results for a workout, there is no line.",
+    body: "These lines are published results, with the source named under each one. Most come from Beyond the Whiteboard's analysis of Open scores. The rest come from a peer-reviewed study of Open scores from 2011 to 2022. That study only counts people who did every workout Rx, so its scores run higher than the whole field's.",
   },
   {
     title: "Cues, tips and strategies",

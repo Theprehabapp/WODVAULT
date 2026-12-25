@@ -624,7 +624,11 @@
     "plan": "Open at 80 percent, then two heavy attempts with full rest between."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median was 96kg (211lb) for men and 59kg (130lb) for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "21.3": {
   "standards": [
@@ -879,7 +883,11 @@
     "plan": "Unbroken first half, fast singles on the heavy bar, no falls on the walk."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 92 reps for men and 90 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "18.4": {
   "standards": [
@@ -1130,7 +1138,11 @@
     "plan": "Toes-to-bar in one or two sets, unbroken double unders, singles on the heavy bars on a strict clock. Chase round 4."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 168 reps for men and 167 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "19.1": {
   "standards": [
@@ -1268,7 +1280,11 @@
     "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 90 reps for men and 76 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "12.5": {
   "standards": [
@@ -1299,7 +1315,11 @@
     "plan": "Unbroken to the 12s, quick transitions, hold on through the 15s."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 87 reps for men and 75 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "12.4": {
   "standards": [
@@ -1331,7 +1351,11 @@
     "plan": "Wall balls 50-50-50, double unders unbroken, muscle-ups in sets of 3 to 5."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 240 reps for both men and women. That is every wall ball and double under, and no muscle-up. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "13.3": {
   "standards": [
@@ -1363,7 +1387,11 @@
     "plan": "Wall balls 50-50-50 or close, double unders unbroken, muscle-ups in sets of 3 to 5."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 240 reps for both men and women. That is every wall ball and double under, and no muscle-up. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "14.4": {
   "standards": [
@@ -1397,7 +1425,11 @@
     "plan": "Hard row, toes-to-bar 25-25, wall balls unbroken or 20-20, touch-and-go cleans, muscle-ups in sets of 3 to 5."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 180 reps for men and 170 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "14.5": {
   "standards": [
@@ -1428,7 +1460,11 @@
     "plan": "Thrusters unbroken from the 21s if you can recover from it, burpees fast and continuous."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median time was about 17 minutes for men and 16 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to be slower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "16.5": {
   "standards": [
@@ -1461,8 +1497,8 @@
   ],
   "checked": "2026-12-20",
   "field": {
-   "text": "The median Rx time was 17:00 for men and 17:34 for women. 80 percent of people who had also done 14.5 beat their old time.",
-   "source": "Beyond the Whiteboard analysis of Open scores, 2016"
+   "text": "The median time was 15:22 for men and 14:09 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to be slower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
   }
  },
  "11.1": {
@@ -1494,7 +1530,11 @@
     "plan": "Everything unbroken, round after round."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 259 reps for men and 224 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "14.1": {
   "standards": [
@@ -1525,7 +1565,11 @@
     "plan": "Everything unbroken, round after round."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 249 reps for men and 235 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "14.2": {
   "standards": [
@@ -1548,15 +1592,19 @@
    {
     "name": "Controlled",
     "who": "Comfortable with every movement at these loads.",
-    "plan": "Overhead squats unbroken through the 14s, chest-to-bar unbroken early then split. Chase the 16s."
+    "plan": "Overhead squats unbroken, chest-to-bar unbroken early then split. Aim to finish the 14s, which is 144 reps."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond."
+    "plan": "Unbroken as long as you can, then planned splits. Chase the 16s and beyond."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 82 reps for men and 68 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.2": {
   "standards": [
@@ -1579,15 +1627,19 @@
    {
     "name": "Controlled",
     "who": "Comfortable with every movement at these loads.",
-    "plan": "Overhead squats unbroken through the 14s, chest-to-bar unbroken early then split. Chase the 16s."
+    "plan": "Overhead squats unbroken, chest-to-bar unbroken early then split. Aim to finish the 14s, which is 144 reps."
    },
    {
     "name": "Send it",
     "who": "Big sets on both.",
-    "plan": "Unbroken as long as you can, then planned splits. Chase the 18s and beyond."
+    "plan": "Unbroken as long as you can, then planned splits. Chase the 16s and beyond."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 127 reps for men and 133 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "16.4": {
   "standards": [
@@ -1947,31 +1999,35 @@
     "plan": "Everything unbroken for as long as you can."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 336 reps for men and 324 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "11.3": {
   "standards": [
    "Squat clean and jerk: 75kg (165lb) men, 50kg (110lb) women. The clean has to pass through a full squat, hips below the knees. A power clean then front squat is fine. Any jerk.",
    "Finish the clean before the jerk. No resting the bar on a rack between them. If you miss the jerk, you can power clean the bar back up to try again.",
    "Touch-and-go is fine, no bouncing.",
-   "5 minute AMRAP. Score is reps."
+   "5 minute AMRAP. Score is reps. The clean and the jerk count as one rep each."
   ],
   "tips": [
    "**This is heavy singles on a clock.** Five minutes goes fast. Don't waste the first one.",
    "**Fast singles beat failed touch-and-go reps.** Drop it, reset, go.",
-   "**Breathe in the front rack before the jerk.** A missed jerk costs you a whole rep.",
-   "**A rep every 15 seconds is 20 reps.** Pick a pace before you start."
+   "**Breathe in the front rack before the jerk.** Miss it and you have to clean the bar again to retry.",
+   "**The clean is one rep and the jerk is another.** One full lift every 15 seconds is 40 reps. Pick a pace before you start."
   ],
   "strategies": [
    {
     "name": "Get it done",
     "who": "This weight is heavy for you.",
-    "plan": "One rep every 20 to 30 seconds, never failing one."
+    "plan": "One full lift every 20 to 30 seconds, never failing one."
    },
    {
     "name": "Controlled",
     "who": "Comfortable with every movement at these loads.",
-    "plan": "One rep every 12 to 15 seconds from the start."
+    "plan": "One full lift every 15 seconds or so from the start."
    },
    {
     "name": "Send it",
@@ -1979,7 +2035,11 @@
     "plan": "Touch-and-go doubles where you can, singles when it slows."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 36 reps for men and 29 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "11.4": {
   "standards": [
@@ -2011,7 +2071,11 @@
     "plan": "Fast burpees, overhead squats 15-15, muscle-ups in small sets, chase round two."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 90 reps for men and 78 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "11.5": {
   "standards": [
@@ -2043,7 +2107,11 @@
     "plan": "Everything unbroken, quick transitions, push the last 5 minutes."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 252 reps for men and 233 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "12.1": {
   "standards": [
@@ -2074,7 +2142,11 @@
     "plan": "Faster than feels sensible in the first minute, then hold on."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 101 reps for men and 93 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "12.2": {
   "standards": [
@@ -2106,7 +2178,11 @@
     "plan": "Fast through the first two bars, singles at 75/45kg, reps at 95/54kg."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 60 reps for both men and women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "12.3": {
   "standards": [
@@ -2138,7 +2214,11 @@
     "plan": "Everything unbroken, quick box jumps. Step down, because rebounding this many reps loads your Achilles hard."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 260 reps for men and 251 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "13.1": {
   "standards": [
@@ -2170,7 +2250,11 @@
     "plan": "Fast burpees, singles on a strict clock, chase reps at 95/54kg."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 128 reps for men and 150 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "13.2": {
   "standards": [
@@ -2202,7 +2286,11 @@
     "plan": "Everything unbroken, quick box jumps. Step down, because rebounding this many reps loads your Achilles hard."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 235 reps for men and 260 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "13.4": {
   "standards": [
@@ -2233,7 +2321,11 @@
     "plan": "Touch-and-go as long as you can, toes-to-bar unbroken to 12."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 70 reps for men and 64 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "13.5": {
   "standards": [
@@ -2242,7 +2334,7 @@
    "15 and 15 a round. Finish 90 reps inside 4 minutes and the clock goes to 8, 180 inside 8 goes to 12, and so on."
   ],
   "tips": [
-   "**The first 4 minutes is everything.** Three rounds, 90 reps, or that's your workout. In partial results from the week, about 6 percent of men and 1 percent of women got there.",
+   "**The first 4 minutes is everything.** Three rounds, 90 reps, or that's your workout. Most people don't get there, so every rep inside the window counts.",
    "**Plan your chest-to-bar breaks.** That's where the time disappears.",
    "**Unbroken thrusters only if you can repeat it.** One unbroken 15 followed by 5-5-5 is slower than 8-7 twice.",
    "**Every rep counts.** Miss a cutoff and your partial round still scores, so keep moving to the bell."
@@ -2266,8 +2358,8 @@
   ],
   "checked": "2026-12-20",
   "field": {
-   "text": "In scores from partway through the week, 5.9 percent of men and 1.2 percent of women made 90 reps by 4:00.",
-   "source": "CFG Analysis blog, 2013 (partial results)"
+   "text": "The median score was 64 reps for men and 54 for women. Fewer than 1 in 10 of the men and 1 in 20 of the women reached the 90 reps that extend the clock. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
   }
  },
  "14.3": {
@@ -2285,9 +2377,9 @@
   ],
   "strategies": [
    {
-    "name": "Get to the heavy bar",
+    "name": "Through the 102/70kg bar",
     "who": "The heavier bars are a stretch.",
-    "plan": "Steady box jumps with step-downs, light deadlifts touch-and-go in big sets. Get to the 102/70kg bar."
+    "plan": "Steady box jumps with step-downs, light deadlifts touch-and-go in big sets, singles at 102/70kg. Aim to finish those 20 and the box jumps after them, which is 90 reps."
    },
    {
     "name": "Controlled",
@@ -2300,7 +2392,11 @@
     "plan": "Touch-and-go to the 125/84kg bar, then singles."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 110 reps for both men and women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.1": {
   "standards": [
@@ -2332,7 +2428,11 @@
     "plan": "Everything unbroken, no rest at the bar."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 147 reps for men and 158 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.1a": {
   "standards": [
@@ -2362,7 +2462,11 @@
     "plan": "Open at 85 percent, then two PB attempts with full rest."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median was 102kg (225lb) for men and 73kg (160lb) for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.3": {
   "standards": [
@@ -2394,7 +2498,11 @@
     "plan": "Muscle-ups unbroken or 4-3, wall balls in two sets, double unders unbroken."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 316 reps for men and 279 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.4": {
   "standards": [
@@ -2425,7 +2533,11 @@
     "plan": "Handstand push-ups unbroken to 15, fast clean singles."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 56 reps for men and 73 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "15.5": {
   "standards": [
@@ -2492,7 +2604,11 @@
     "plan": "Unbroken everything, quick transitions, no rest on the burpees."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 182 reps for men and 183 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  },
  "16.3": {
   "standards": [
@@ -2523,6 +2639,10 @@
     "plan": "Everything unbroken, no rest at the bar."
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-20",
+  "field": {
+   "text": "The median score was 78 reps for men and 63 for women. This covers athletes aged 18 to 54 who did every workout that year Rx, so expect the whole field to sit lower.",
+   "source": "Mangine and others, Sports, 2023 (peer reviewed)"
+  }
  }
 }
