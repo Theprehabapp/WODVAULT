@@ -4,6 +4,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { createClient } from "@/lib/supabase/server";
+import { ensureProfile } from "@/lib/profile";
 
 export type FormState = { error?: string; sent?: string } | undefined;
 
@@ -54,6 +55,23 @@ export async function login(_: FormState, form: FormData): Promise<FormState> {
   });
   if (error) return { error: "No account with that email, or the email couldn't be sent. Sign up first." };
   return { sent: email.data };
+}
+
+const Code = z.object({
+  email: z.email("Enter a valid email"),
+  token: z.string().trim().regex(/^\d{6,10}$/, "Enter the code from the email"),
+});
+
+// The code in the email works in any browser, so sign-ups that start inside
+// an app's built-in browser (Instagram, Facebook) can still finish.
+export async function verifyCode(_: FormState, form: FormData): Promise<FormState> {
+  const parsed = Code.safeParse(Object.fromEntries(form));
+  if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? "Check the code", sent: String(form.get("email") ?? "") };
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.verifyOtp({ email: parsed.data.email, token: parsed.data.token, type: "email" });
+  if (error || !data.user) return { error: "That code didn't work. Check it, or ask for a new one.", sent: parsed.data.email };
+  await ensureProfile(supabase, data.user);
+  redirect("/account");
 }
 
 export async function logout() {
