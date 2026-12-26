@@ -142,6 +142,13 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
 
       {coaching ? (
         <>
+          {coaching.field && (
+            <section className="mt-10">
+              <p className={kicker}>How the field did</p>
+              <p className="mt-3 text-[15px] leading-relaxed text-paper">{coaching.field.text}</p>
+              <p className="mt-2 text-xs text-dim">Source: {coaching.field.source}.</p>
+            </section>
+          )}
           <section className="mt-10">
             <p className={kicker}>Coaching cues</p>
             <div className="mt-3 grid gap-4">
@@ -163,6 +170,10 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
           </section>
           <section className="mt-10">
             <p className={kicker}>Three ways to attack it</p>
+            <p className="mt-2 text-xs text-dim">
+              Set sizes and pacing are coaching judgement, not measured fact. Adjust them to you, and scale or stop if your form goes or something hurts.{" "}
+              <Link href="/advice" className="underline">How we write the advice</Link>
+            </p>
             <div className="mt-3 grid gap-3">
               {coaching.strategies.map((s, i) => (
                 <div key={s.name} className="rounded-md border border-line bg-surface p-4">

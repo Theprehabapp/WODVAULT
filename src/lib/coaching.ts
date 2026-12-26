@@ -12,6 +12,7 @@ export interface Coaching {
   checked?: string; // date the notes were checked against official sources
   tips: string[];
   strategies: Strategy[];
+  field?: { text: string; source: string }; // published results, always with its source
 }
 
 const all = data as Record<string, Coaching>;

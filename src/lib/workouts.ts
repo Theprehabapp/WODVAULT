@@ -19,8 +19,12 @@ export const TAGS = [
 ];
 
 export function capMinutes(body: string): number {
-  const m =
-    body.match(/(\d+)\s*Minute(?:s)?\s*(?:Cap|starting clock|clock)?/i) ??
-    body.match(/AMRAP\s*(\d+)/i);
+  // Staged and every-x-minutes workouts have cutoffs, not one cap, so there is no single number to show.
+  if (isStaged(body)) return 0;
+  const m = body.match(/(\d+)\s*Minute/i);
   return m ? parseInt(m[1], 10) : 0;
+}
+
+export function isStaged(body: string): boolean {
+  return /^(Every \d+ Minutes|Staged|Starting \d+ Minute|\d+ Minute starting clock)/i.test(body);
 }

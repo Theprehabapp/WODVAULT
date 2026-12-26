@@ -81,6 +81,7 @@ export default function Home() {
           Loads are men&apos;s Rx first, then women&apos;s Rx. Workouts flagged red have a specific doubt noted on the card; check
           those against the official page before you program or compete on them.
         </p>
+        <p className="mb-2"><Link href="/advice" className="underline hover:text-paper">Where the advice comes from</Link></p>
         <p>WODVAULT is an independent app made by Tribe HQ. It is not affiliated with or endorsed by the organiser of the Open.</p>
       </footer>
     </main>

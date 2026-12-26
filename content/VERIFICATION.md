@@ -1,7 +1,9 @@
 # Workout data verification log
 
 Each workout is checked against at least two sources, one of them official where possible.
-Status: `unchecked` until two sources agree. "advice checked" means the standards, tips and strategies on the workout page were checked against the official scorecard and results data; only those workouts show coaching notes.
+Status: `unchecked` until two sources agree. "advice checked" means the rules and loads behind the tips and strategies were checked against the sources listed. It does not mean set sizes or pacing were tested: those are coaching judgement. Only checked workouts show coaching notes.
+
+Audit 2026-12-25: every tip, strategy and cue was reread against published results reports, two pacing studies and published coaches. Every workout now carries a `field` line with its source: official or Beyond the Whiteboard results reports, or the 50th percentile from Mangine et al., Sports 2023, 11(2):24 (athletes 18 to 54 who did every workout that year Rx). That paper's printed tables contain errors (some rows out of order, 20.5 repeats 20.1), so only rows that read in order were used, plus 14.5, which is rounded to the minute. Fixed: 16.2 stage 4 and 5 loads, 17.5 cap, 26.1 and 22.1 box rules, and targets that most of the field never reached. Still unconfirmed: official wording on the 25.3 dead stop. 11.3 scoring fixed: clean and jerk count as one rep each (same paper).
 
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
