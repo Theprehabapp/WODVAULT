@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Where the advice comes from - WODVAU
 const sections = [
   {
     title: "The workouts and rules",
-    body: "Reps, loads, caps and movement standards are checked against the official scorecard where we could get it, and against published summaries of it where we couldn't. If the two ever differ, the official page wins.",
+    body: "Reps, loads, caps and movement standards are checked against the official scorecard where it's available, and against published summaries of it where it isn't. If the two ever differ, the official page wins.",
   },
   {
     title: "How the field did",
@@ -16,11 +16,11 @@ const sections = [
   },
   {
     title: "Cues, tips and strategies",
-    body: "This is coaching judgement. Research on this kind of workout is thin. Two studies we read link better scores to a fast pace you can hold, with fewer breaks. No study we found tests exact set sizes, so treat ours as a starting point and change them to suit you.",
+    body: "This is coaching judgement. Research on this kind of workout is thin. Two studies link better scores to a fast pace you can hold, with fewer breaks. No study found so far tests exact set sizes, so treat these as a starting point and change them to suit you.",
   },
   {
     title: "Who is behind it",
-    body: "WODVAULT is made by Tribe HQ. The notes are drafted with the help of AI, then checked against the sources above. When we find a mistake, we fix it.",
+    body: "I'm Alessio Angelucci. I built WODVAULT because it helped me. The notes are drafted with the help of AI, then checked against the sources above. When I find a mistake, I fix it.",
   },
   {
     title: "Before you start",
