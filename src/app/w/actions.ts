@@ -74,3 +74,39 @@ export async function deleteScore(form: FormData) {
   await supabase.from("scores").delete().eq("id", id.data); // RLS limits this to the athlete's own rows
   refresh();
 }
+
+const BoardQuery = z.object({
+  workout: z.string().min(1).max(10),
+  scale: z.enum(["rx", "scaled", "foundations"]),
+  name: z.string().trim().max(40).default(""),
+  age: z.string().trim().max(10).default(""),
+  gym: z.string().trim().max(120).default(""),
+  region: z.string().trim().max(120).default(""),
+});
+
+export interface FilteredRow {
+  rank: number;
+  athlete: string;
+  gym: string | null;
+  region: string | null;
+  age_group: string | null;
+  raw: string;
+  is_me: boolean;
+}
+
+// Leaderboard with filters. Access is checked in the database function (paid members only).
+export async function filterBoard(input: z.input<typeof BoardQuery>): Promise<FilteredRow[]> {
+  const q = BoardQuery.safeParse(input);
+  if (!q.success) return [];
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("leaderboard_filtered", {
+    p_workout: q.data.workout,
+    p_scale: q.data.scale,
+    p_name: q.data.name,
+    p_age: q.data.age,
+    p_gym: q.data.gym,
+    p_region: q.data.region,
+    p_limit: 200,
+  });
+  return (data ?? []) as FilteredRow[];
+}
