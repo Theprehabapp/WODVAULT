@@ -19,6 +19,13 @@ export default function SignupForm() {
         <Row id="country" text="Country"><input id="country" name="country" autoComplete="country-name" required className={field} /></Row>
         <Row id="region" text="State or region"><input id="region" name="region" autoComplete="address-level1" required className={field} /></Row>
       </div>
+      <Row id="division" text="Leaderboard division">
+        <select id="division" name="division" required defaultValue="" className={field}>
+          <option value="" disabled>Choose</option>
+          <option value="men">Men&apos;s</option>
+          <option value="women">Women&apos;s</option>
+        </select>
+      </Row>
       <Row id="gym" text="Gym (optional)"><input id="gym" name="gym" className={field} /></Row>
       <div className="grid grid-cols-2 gap-3">
         <Row id="role" text="I'm a">

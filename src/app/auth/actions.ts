@@ -23,6 +23,7 @@ const Signup = z.object({
   region: z.string().trim().min(2, "Enter your state or region"),
   gym: z.string().trim().max(120).optional().default(""),
   role: z.enum(["athlete", "coach"], "Pick athlete or coach"),
+  division: z.enum(["men", "women"], "Pick the division you compete in"),
   experience: z.enum(["under_1y", "1_3y", "3_5y", "5y_plus"], "Pick your experience"),
   goal: z.string().trim().max(300).optional().default(""),
   marketing_consent: z.boolean(),

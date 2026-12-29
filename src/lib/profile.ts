@@ -15,6 +15,7 @@ export async function ensureProfile(supabase: SupabaseClient, user: User) {
     region: m.region || null,
     gym: m.gym || null,
     role: m.role || null,
+    division: m.division === "men" || m.division === "women" ? m.division : null,
     experience: m.experience || null,
     goal: m.goal || null,
     marketing_consent: m.marketing_consent === true,
