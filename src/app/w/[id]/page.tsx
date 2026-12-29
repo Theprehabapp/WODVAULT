@@ -11,7 +11,7 @@ import { workouts } from "@/lib/workouts";
 import { deleteScore } from "@/app/w/actions";
 import Rich from "@/components/Rich";
 import ScoreForm from "@/components/ScoreForm";
-import Board, { type BoardRow } from "@/components/Board";
+import Board, { type BoardOption, type BoardRow } from "@/components/Board";
 import { display, ghostBtn, kicker, primaryBtn } from "@/components/ui";
 
 export function generateStaticParams() {
@@ -111,13 +111,19 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
       .eq("user_id", viewer.userId)
       .in("workout_id", chain)
       .order("done_on", { ascending: false }),
-    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard", { p_workout: id, p_scale: s, p_limit: 100 })),
+    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard_filtered", { p_workout: id, p_scale: s, p_limit: 100 })),
+    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard_options", { p_workout: id, p_scale: s })),
   ]);
   const scoreType = wRow?.score_type ?? "reps";
   const rows: Record<string, BoardRow[]> = {
     rx: (boards[0].data ?? []) as BoardRow[],
     scaled: (boards[1].data ?? []) as BoardRow[],
     foundations: (boards[2].data ?? []) as BoardRow[],
+  };
+  const options: Record<string, BoardOption[]> = {
+    rx: (boards[3].data ?? []) as BoardOption[],
+    scaled: (boards[4].data ?? []) as BoardOption[],
+    foundations: (boards[5].data ?? []) as BoardOption[],
   };
 
   // Score to beat: your best on this workout or any repeat of it, per division.
@@ -240,7 +246,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
       <section className="mt-10">
         <p className={kicker}>Leaderboard</p>
         <p className="mt-1 text-xs text-dim">WODVAULT athletes only. Best score per athlete.</p>
-        <div className="mt-3"><Board rows={rows} /></div>
+        <div className="mt-3"><Board workout={id} rows={rows} options={options} /></div>
       </section>
     </>
   );
