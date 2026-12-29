@@ -18,6 +18,12 @@ const scales = [
   ["foundations", "Foundations"],
 ] as const;
 
+const divisions = [
+  ["men", "Men's"],
+  ["women", "Women's"],
+  ["", "All"],
+] as const;
+
 const ageOrder = ["14-15", "16-17", "18-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65+"];
 
 const empty = { name: "", age: "", gym: "", region: "" };
@@ -26,45 +32,49 @@ export default function Board({
   workout,
   rows,
   options,
+  initialDivision,
 }: {
   workout: string;
   rows: Record<string, BoardRow[]>;
   options: Record<string, BoardOption[]>;
+  initialDivision: "" | "men" | "women";
 }) {
   const [scale, setScale] = useState<string>("rx");
+  const [division, setDivision] = useState<"" | "men" | "women">(initialDivision);
   const [f, setF] = useState(empty);
   const [found, setFound] = useState<{ key: string; rows: BoardRow[] } | null>(null);
   const [pending, start] = useTransition();
   const filtering = Object.values(f).some((v) => v.trim() !== "");
-  const key = JSON.stringify([scale, f]);
+  const remote = filtering || division !== initialDivision;
+  const key = JSON.stringify([scale, division, f]);
   const results = found && found.key === key ? found.rows : null;
 
   useEffect(() => {
-    if (!filtering) return;
+    if (!remote) return;
     let live = true;
     const t = setTimeout(() => {
       start(async () => {
-        const r = await filterBoard({ workout, scale: scale as "rx", ...f });
-        if (live) setFound({ key: JSON.stringify([scale, f]), rows: r });
+        const r = await filterBoard({ workout, scale: scale as "rx", division, ...f });
+        if (live) setFound({ key: JSON.stringify([scale, division, f]), rows: r });
       });
     }, 250);
     return () => {
       live = false;
       clearTimeout(t);
     };
-  }, [workout, scale, f, filtering]);
+  }, [workout, scale, division, f, remote]);
 
   const opts = options[scale] ?? [];
   const pick = (kind: BoardOption["kind"]) => {
     const list = opts.filter((o) => o.kind === kind);
     return kind === "age" ? list.sort((a, b) => ageOrder.indexOf(a.value) - ageOrder.indexOf(b.value)) : list;
   };
-  const list = filtering ? results ?? [] : rows[scale] ?? [];
+  const list = remote ? results ?? [] : rows[scale] ?? [];
   const set = (k: keyof typeof empty) => (e: { target: { value: string } }) => setF((p) => ({ ...p, [k]: e.target.value }));
 
   return (
     <div>
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Division">
+      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Scale">
         {scales.map(([k, name]) => (
           <button
             key={k}
@@ -77,7 +87,21 @@ export default function Board({
             }}
             className={`rounded-md border px-3 py-1.5 text-[11px] font-semibold uppercase tracking-widest ${scale === k ? "border-paper bg-paper text-ink" : "border-line text-dim"}`}
           >
-            {name} <span className="opacity-60">{rows[k]?.length ?? 0}</span>
+            {name}{division === initialDivision && <span className="opacity-60"> {rows[k]?.length ?? 0}</span>}
+          </button>
+        ))}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-2" role="tablist" aria-label="Men's or women's">
+        {divisions.map(([k, name]) => (
+          <button
+            key={k || "all"}
+            type="button"
+            role="tab"
+            aria-selected={division === k}
+            onClick={() => setDivision(k)}
+            className={`rounded-md border px-3 py-1.5 text-[11px] font-semibold uppercase tracking-widest ${division === k ? "border-paper text-paper" : "border-line text-dim"}`}
+          >
+            {name}
           </button>
         ))}
       </div>
@@ -103,7 +127,10 @@ export default function Board({
           Clear
         </button>
       </div>
-      <p className="mt-2 text-[11px] text-dim">Names show as first name and last initial. Ranks are places on the whole board.</p>
+      <p className="mt-2 text-[11px] text-dim">
+        Names show as first name and last initial. Ranks are places on the whole board.
+        {division === "" ? " All includes scores logged before men's and women's were added." : ""}
+      </p>
 
       {!filtering && list.length > 0 && (
         <div className="mt-4 grid grid-cols-3 gap-2" aria-label="Top 3">
@@ -118,7 +145,7 @@ export default function Board({
         </div>
       )}
 
-      {filtering && (pending || results === null) ? (
+      {remote && (pending || results === null) ? (
         <p className="mt-4 text-sm text-dim">Searching...</p>
       ) : list.length === 0 ? (
         <p className="mt-4 text-sm text-dim">
@@ -131,8 +158,10 @@ export default function Board({
               <span className="w-8 font-mono tabular-nums">{r.rank}</span>
               <span className="min-w-0 flex-1 truncate">
                 <span className={r.is_me ? "font-semibold" : "text-paper"}>{r.athlete}{r.is_me ? " (you)" : ""}</span>
-                {(r.gym || r.region || r.age_group) && (
-                  <span className="ml-2 text-xs">{[r.gym, r.region, r.age_group].filter(Boolean).join(" · ")}</span>
+                {(r.gym || r.region || r.age_group || (division === "" && r.division)) && (
+                  <span className="ml-2 text-xs">
+                    {[division === "" && r.division ? (r.division === "men" ? "Men's" : "Women's") : null, r.gym, r.region, r.age_group].filter(Boolean).join(" · ")}
+                  </span>
                 )}
               </span>
               <span className="font-mono tabular-nums text-paper">{r.raw}</span>

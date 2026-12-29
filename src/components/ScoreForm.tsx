@@ -18,7 +18,7 @@ function hintsFor(scoreType: string, cap: number | null) {
   return { placeholder: "e.g. 150", hint: "Your total reps." };
 }
 
-export default function ScoreForm({ workout, scoreType, capSeconds, tiebreak, today }: { workout: string; scoreType: string; capSeconds: number | null; tiebreak: boolean; today: string }) {
+export default function ScoreForm({ workout, scoreType, capSeconds, tiebreak, today, division }: { workout: string; scoreType: string; capSeconds: number | null; tiebreak: boolean; today: string; division: "men" | "women" | null }) {
   const h = hintsFor(scoreType, capSeconds);
   const [state, action, pending] = useActionState<ScoreState, FormData>(logScore, {});
   return (
@@ -30,11 +30,19 @@ export default function ScoreForm({ workout, scoreType, capSeconds, tiebreak, to
           <input id="score" name="score" required className={field} placeholder={h.placeholder} autoComplete="off" />
         </div>
         <div>
-          <label className={label} htmlFor="scale">Division</label>
+          <label className={label} htmlFor="scale">Scale</label>
           <select id="scale" name="scale" className={field} defaultValue="rx">
             <option value="rx">Rx</option>
             <option value="scaled">Scaled</option>
             <option value="foundations">Foundations</option>
+          </select>
+        </div>
+        <div>
+          <label className={label} htmlFor="division">Division</label>
+          <select id="division" name="division" required className={field} defaultValue={division ?? ""}>
+            <option value="" disabled>Choose</option>
+            <option value="men">Men&apos;s</option>
+            <option value="women">Women&apos;s</option>
           </select>
         </div>
         <div>
