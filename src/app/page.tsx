@@ -6,8 +6,11 @@ import { StartTrialLink, TrialCta } from "@/components/TrialCta";
 import Logo from "@/components/Logo";
 import Archive from "@/components/Archive";
 import { workouts } from "@/lib/workouts";
+import { allStandards, getInfo } from "@/lib/standards";
 
 const newestFirst = [...workouts].sort((a, b) => b.y - a.y || a.c.localeCompare(b.c, undefined, { numeric: true }));
+const info = Object.fromEntries(workouts.flatMap((w) => { const i = getInfo(w.c); return i ? [[w.c, i]] : []; }));
+const movements = allStandards().map(({ slug, name, also }) => ({ slug, name, also }));
 const hasVideo = existsSync(join(process.cwd(), "public", "promo.mp4"));
 
 export default function Home() {
@@ -49,7 +52,7 @@ export default function Home() {
             <ul className="mt-2 grid gap-1 text-sm text-dim">
               <li>Search every workout by movement</li>
               <li>Rx loads, men&apos;s and women&apos;s</li>
-              <li>Movement standards</li>
+              <li>Clock, tiebreak and movement standards on every workout</li>
             </ul>
           </div>
           <div className="rounded-md border border-paper p-4">
@@ -71,10 +74,13 @@ export default function Home() {
           <a href="#archive" className="rounded-sm border border-line px-5 py-3 text-sm font-semibold text-dim hover:text-paper">
             Search the workouts
           </a>
+          <Link href="/standards" className="rounded-sm border border-line px-5 py-3 text-sm font-semibold text-dim hover:text-paper">
+            Movement standards
+          </Link>
         </div>
       </header>
 
-      <Archive workouts={newestFirst} />
+      <Archive workouts={newestFirst} info={info} movements={movements} />
 
       <footer className="mx-auto max-w-3xl border-t border-line px-4 pt-8 pb-12 text-xs text-dim">
         <p className="mb-2">

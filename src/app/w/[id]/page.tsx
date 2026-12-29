@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getViewer } from "@/lib/access";
 import { getCoaching } from "@/lib/coaching";
+import { getInfo } from "@/lib/standards";
+import { KeyFacts, Rules } from "@/components/KeyFacts";
 import { cuesFor } from "@/lib/movementCues";
 import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
@@ -57,15 +59,12 @@ export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
 }
 
 function Standards({ id }: { id: string }) {
-  const list = getCoaching(id)?.standards;
-  if (!list?.length) return null;
+  const info = getInfo(id);
+  if (!info) return null;
   return (
-    <section className="mt-8">
-      <p className={kicker}>Movement standards</p>
-      <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
-        {list.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
-      </ul>
-      <p className="mt-2 text-xs text-dim">A summary. The official standards for that year are the final word.</p>
+    <section className="mt-4 grid gap-8">
+      <KeyFacts info={info} />
+      <Rules info={info} />
     </section>
   );
 }

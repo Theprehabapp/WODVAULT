@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "check:words": "node scripts/check-banned-words.mjs",
-    "prebuild": "npm run check:words"
+    "check:facts": "node scripts/check-facts.mjs",
+    "prebuild": "npm run check:words && npm run check:facts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
