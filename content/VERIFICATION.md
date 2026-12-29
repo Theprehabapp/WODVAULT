@@ -7,6 +7,12 @@ Audit 2026-12-25: every tip, strategy and cue was reread against published resul
 
 Key facts 2026-12-29: `content/facts.json` holds clock, score, tiebreak and Rx loads. Loads come from `workouts.json` and the build checks them against it. Tiebreaks added this day were read from the official pages (25.1, 25.2, 25.3, 26.1, 26.2, 26.3) and official scorecards (20.1, 20.4, 23.2, 23.3). 22.3 and 23.1 come from the notes below. The last 22 were read from the official scorecard PDFs the same day: 24.1, 21.1, 21.2, 21.3, 21.4 and 15.1a have a rule; 22.1 and 20.2 say there is none; 11.1 to 11.6, 12.1, 12.2, 12.3, 13.2, 13.5, 14.2, 15.1 and 18.5 do not mention one.
 
+Scaled 2026-12-29: `content/scaled.json` holds the Scaled version of all 52 workouts from 2015 on (the Scaled division started in 2015; the official 2014 page lists none). Read from the official workout page and scorecard PDF for each. Loads read twice: men's and women's Scaled pages against the scorecard for 2017 to 2021, the scorecard's own variations page for 15.2, 15.3, 15.4, 15.5, 16.1, 16.2, 16.3 and 16.4, and the page against the scorecard for 2022 on. 15.1 and 16.5 loads were read once, from the scorecard. kg figures are the scorecards' minimum weights. The build checks that every load in a Scaled workout is in its table and that no Rx load carries over.
+- 22.1 Scaled wall walk line: the scorecard states 55in under the wall walk standards; wodprep and boxrox both give 55in for Scaled men and women.
+- 22.3 Scaled jumping pull-up: the scorecard gives no bar height for ages 16 to 54, so none is stated.
+- 19.2 and 18.3 tiebreaks: the scorecards say double-unders; Scaled does single-unders in the same place, so that set is used.
+- 2015 and 2016 ages: the 2015 and 2016 scorecards give 16 and 17 year olds their own Scaled version, so those years say 18 to 54.
+
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
 | 22.1 | verified (official), advice checked | official 22.1 Rx scorecard PDF (Games assets site, 2022-02); boxrox 22.1 standards | 2026-12-20 | Arms alternate every rep; no rebounding on box jump-overs; wall walk lines 60/55in and 10in |

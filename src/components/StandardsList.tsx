@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { matches, terms } from "@/lib/search";
 
-export interface StandardItem { slug: string; name: string; also: string; latest: string; count: number }
+export interface StandardItem { slug: string; name: string; also: string; latest: string; count: number; scaledOnly: boolean }
 
 export default function StandardsList({ items }: { items: StandardItem[] }) {
   const [query, setQuery] = useState("");
@@ -29,7 +29,7 @@ export default function StandardsList({ items }: { items: StandardItem[] }) {
         {shown.map((m) => (
           <li key={m.slug}>
             <Link href={`/standards/${m.slug}`} className="flex items-baseline justify-between gap-3 py-3 hover:bg-surface">
-              <span className="text-[15px] font-semibold text-paper">{m.name}</span>
+              <span className="text-[15px] font-semibold text-paper">{m.name}{m.scaledOnly && <span className="ml-2 text-xs font-normal text-dim">Scaled</span>}</span>
               <span className="shrink-0 font-mono text-[11px] text-dim">{m.count} {m.count === 1 ? "workout" : "workouts"} · last {m.latest}</span>
             </Link>
           </li>

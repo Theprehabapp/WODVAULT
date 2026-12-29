@@ -6,6 +6,7 @@ import { TAGS, capMinutes, isStaged, type Workout } from "@/lib/workouts";
 import { matches, terms } from "@/lib/search";
 import type { WorkoutInfo } from "@/lib/standards";
 import { KeyFacts, Rules } from "@/components/KeyFacts";
+import { ScaleSwitch, useScaled } from "@/components/ScaleSwitch";
 
 export interface MovementLink { slug: string; name: string; also: string }
 
@@ -39,10 +40,10 @@ export default function Archive({ workouts, info, movements }: { workouts: Worko
     return workouts.filter((w) => {
       if (savedOnly && !saved[w.c]) return false;
       if (active.some((t) => !w.t.includes(t))) return false;
-      if (wanted.length && !matches(`${w.c} ${w.n} ${w.t.join(" ")} ${w.b}`, wanted)) return false;
+      if (wanted.length && !matches(`${w.c} ${w.n} ${w.t.join(" ")} ${w.b} ${info[w.c]?.scaled?.body ?? ""}`, wanted)) return false;
       return true;
     });
-  }, [workouts, query, active, savedOnly, saved]);
+  }, [workouts, info, query, active, savedOnly, saved]);
 
   // Movements whose standard answers this search. Skipped for one letter and for workout numbers.
   const standards = useMemo(() => {
@@ -165,16 +166,20 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
 
 function Panel({ w, info, onClock }: { w: Workout; info?: WorkoutInfo; onClock: () => void }) {
   const [copied, setCopied] = useState(false);
+  const scaled = useScaled();
+  const version = scaled ? info?.scaled : null;
+  const body = version?.body ?? w.b;
   const copy = async () => {
     try {
-      await navigator.clipboard.writeText(`${w.c}\n\n${w.b}`);
+      await navigator.clipboard.writeText(`${w.c}${version ? " Scaled" : ""}\n\n${body}`);
       setCopied(true);
       setTimeout(() => setCopied(false), 1400);
     } catch {}
   };
   return (
     <div className="border-t border-line bg-surface-2 p-3.5">
-      <pre className="whitespace-pre-wrap break-words rounded-md border border-line bg-ink p-3 font-mono text-[12.5px] leading-relaxed">{w.b}</pre>
+      {info && <div className="mb-2.5"><ScaleSwitch info={info} /></div>}
+      <pre className="whitespace-pre-wrap break-words rounded-md border border-line bg-ink p-3 font-mono text-[12.5px] leading-relaxed">{body}</pre>
       <div className="mt-2.5 flex flex-wrap gap-2">
         <button type="button" onClick={copy} className="rounded-md border border-line px-3.5 py-2 text-[11px] font-semibold uppercase tracking-widest text-dim hover:text-paper">
           {copied ? "Copied" : "Copy"}
@@ -188,8 +193,8 @@ function Panel({ w, info, onClock }: { w: Workout; info?: WorkoutInfo; onClock: 
       </div>
       {info && (
         <div className="mt-4 grid gap-5">
-          <KeyFacts info={info} />
-          <Rules info={info} />
+          <KeyFacts info={info} scaled={scaled} />
+          <Rules info={info} scaled={scaled} />
         </div>
       )}
       <div className="mt-4 flex flex-wrap gap-1.5">

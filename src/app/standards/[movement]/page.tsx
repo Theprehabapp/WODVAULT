@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Logo from "@/components/Logo";
 import { display, kicker } from "@/components/ui";
-import { allStandards, getStandard, type Standard } from "@/lib/standards";
+import { allStandards, getStandard, type StandardEntry } from "@/lib/standards";
 
 export function generateStaticParams() {
   return allStandards().map((m) => ({ movement: m.slug }));
@@ -16,7 +16,6 @@ export async function generateMetadata({ params }: PageProps<"/standards/[moveme
 export default async function MovementPage({ params }: PageProps<"/standards/[movement]">) {
   const m = getStandard((await params).movement);
   if (!m) notFound();
-  const [latest, ...earlier] = m.entries;
   return (
     <main className="mx-auto max-w-2xl px-4 py-8">
       <nav className="flex items-center justify-between">
@@ -24,26 +23,37 @@ export default async function MovementPage({ params }: PageProps<"/standards/[mo
         <Link href="/standards" className="text-xs uppercase tracking-widest text-dim hover:text-paper">All standards</Link>
       </nav>
       <h1 className={`mt-10 text-4xl ${display}`}>{m.name}</h1>
-      <section className="mt-6 rounded-md border border-paper p-4">
-        <p className={kicker}>Most recent, {latest.year}</p>
-        <Entry entry={latest} name={m.name} />
-      </section>
-      {earlier.length > 0 && (
-        <section className="mt-8">
-          <p className={kicker}>Earlier wording</p>
-          <div className="mt-1 divide-y divide-line">
-            {earlier.map((e) => <div key={e.ids[0]} className="py-3"><Entry entry={e} name={m.name} /></div>)}
-          </div>
-        </section>
-      )}
+      {m.rx.length > 0 && <Group title={m.scaled.length ? "Rx" : null} entries={m.rx} name={m.name} />}
+      {m.scaled.length > 0 && <Group title={m.rx.length ? "Scaled, where it differs" : "Scaled only"} entries={m.scaled} name={m.name} />}
       <p className="mt-6 text-xs text-dim">
-        Rx only, summarised in our words. Shorter wording in an older year doesn&apos;t always mean a looser rule. The official standards for that year are the final word.
+        For the main adult divisions, summarised in our words. Shorter wording in an older year doesn&apos;t always mean a looser rule. The official standards for that year are the final word.
       </p>
     </main>
   );
 }
 
-function Entry({ entry, name }: { entry: Standard["entries"][number]; name: string }) {
+function Group({ title, entries, name }: { title: string | null; entries: StandardEntry[]; name: string }) {
+  const [latest, ...earlier] = entries;
+  return (
+    <section className="mt-8">
+      {title && <h2 className={`text-xl ${display}`}>{title}</h2>}
+      <div className="mt-3 rounded-md border border-paper p-4">
+        <p className={kicker}>Most recent, {latest.year}</p>
+        <Entry entry={latest} name={name} />
+      </div>
+      {earlier.length > 0 && (
+        <div className="mt-6">
+          <p className={kicker}>Earlier wording</p>
+          <div className="mt-1 divide-y divide-line">
+            {earlier.map((e) => <div key={e.ids[0]} className="py-3"><Entry entry={e} name={name} /></div>)}
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
+function Entry({ entry, name }: { entry: StandardEntry; name: string }) {
   return (
     <>
       <p className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">

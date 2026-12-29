@@ -3,6 +3,7 @@ const SHORT: Record<string, string> = {
   t2b: "toes to bar", ttb: "toes to bar", c2b: "chest to bar", ctb: "chest to bar",
   du: "double under", dus: "double under", mu: "muscle up", bmu: "bar muscle up", rmu: "ring muscle up",
   hspu: "handstand push up", hsw: "handstand walk", ohs: "overhead squat", db: "dumbbell",
+  hkr: "hanging knee raise", su: "single under", sus: "single under",
   wb: "wall ball", bjo: "box jump over", bbjo: "burpee box jump over", pullup: "pull up", pullups: "pull up",
   pushup: "push up", pushups: "push up", g2oh: "ground to overhead", s2oh: "shoulder to overhead",
   pistol: "single leg squat", pistols: "single leg squat", kb: "kettlebell",
