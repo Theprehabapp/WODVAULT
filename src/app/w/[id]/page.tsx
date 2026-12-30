@@ -5,7 +5,7 @@ import { Suspense } from "react";
 import { getViewer } from "@/lib/access";
 import { getCoaching } from "@/lib/coaching";
 import { getInfo } from "@/lib/standards";
-import { KeyFacts, Rules } from "@/components/KeyFacts";
+import WorkoutVersion from "@/components/ScaleSwitch";
 import { cuesFor } from "@/lib/movementCues";
 import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
@@ -48,24 +48,12 @@ export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
       <p className={`mt-10 ${kicker}`}>{w.y}{w.r ? ` · Repeat of ${w.r}` : ""}</p>
       <h1 className={`mt-2 text-5xl ${display}`}>{w.c}</h1>
       <p className="mt-1 text-lg text-paper">{w.n}</p>
-      <pre className="mt-6 whitespace-pre-wrap rounded-md border border-line bg-surface p-4 font-sans text-[15px] leading-relaxed text-paper">{w.b}</pre>
+      <WorkoutVersion body={w.b} info={getInfo(w.c)} />
       {w.k && <p className="mt-2 text-sm text-warn">{w.k}</p>}
-      <Standards id={w.c} />
       <Suspense fallback={<p className="mt-10 text-dim">Loading...</p>}>
         <Member id={w.c} tiebreak={/tiebreak/i.test(w.b)} />
       </Suspense>
     </main>
-  );
-}
-
-function Standards({ id }: { id: string }) {
-  const info = getInfo(id);
-  if (!info) return null;
-  return (
-    <section className="mt-4 grid gap-8">
-      <KeyFacts info={info} />
-      <Rules info={info} />
-    </section>
   );
 }
 

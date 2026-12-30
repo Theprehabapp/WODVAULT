@@ -11,13 +11,17 @@ export const metadata: Metadata = {
 };
 
 export default function StandardsPage() {
-  const items = allStandards().map((m) => ({
-    slug: m.slug,
-    name: m.name,
-    also: m.also,
-    latest: m.entries[0].ids[0],
-    count: new Set(m.entries.flatMap((e) => e.ids)).size,
-  }));
+  const items = allStandards().map((m) => {
+    const entries = m.rx.length ? m.rx : m.scaled;
+    return {
+      slug: m.slug,
+      name: m.name,
+      also: m.also,
+      latest: entries[0].ids[0],
+      count: new Set(entries.flatMap((e) => e.ids)).size,
+      scaledOnly: !m.rx.length,
+    };
+  });
   return (
     <main className="mx-auto max-w-2xl px-4 py-8">
       <nav className="flex items-center justify-between">

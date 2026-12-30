@@ -51,7 +51,7 @@ export default function Home() {
             <p className="text-xs font-semibold uppercase tracking-widest text-dim">Free, always</p>
             <ul className="mt-2 grid gap-1 text-sm text-dim">
               <li>Search every workout by movement</li>
-              <li>Rx loads, men&apos;s and women&apos;s</li>
+              <li>Rx and Scaled loads, men&apos;s and women&apos;s</li>
               <li>Clock, tiebreak and movement standards on every workout</li>
             </ul>
           </div>
@@ -84,7 +84,7 @@ export default function Home() {
 
       <footer className="mx-auto max-w-3xl border-t border-line px-4 pt-8 pb-12 text-xs text-dim">
         <p className="mb-2">
-          Loads are men&apos;s Rx first, then women&apos;s Rx. Workouts flagged red have a specific doubt noted on the card; check
+          Loads are men&apos;s first, then women&apos;s. Scaled starts in 2015. Workouts flagged red have a specific doubt noted on the card; check
           those against the official page before you program or compete on them.
         </p>
         <p className="mb-2"><Link href="/advice" className="underline hover:text-paper">Where the advice comes from</Link></p>
