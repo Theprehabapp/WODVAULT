@@ -88,7 +88,7 @@ export default function Home() {
           those against the official page before you program or compete on them.
         </p>
         <p className="mb-2"><Link href="/advice" className="underline hover:text-paper">Where the advice comes from</Link></p>
-        <p>WODVAULT is an independent app built by Alessio Angelucci. It is not affiliated with or endorsed by the organiser of the Open.</p>
+        <p>WODVAULT is an independent app made by Tribe HQ. It is not affiliated with or endorsed by the organiser of the Open.</p>
       </footer>
     </main>
   );
