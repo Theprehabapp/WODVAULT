@@ -16,11 +16,11 @@ const sections = [
   },
   {
     title: "Cues, tips and strategies",
-    body: "This is coaching judgement. Research on this kind of workout is thin. Two studies we read link better scores to a fast pace you can hold, with fewer breaks. No study we found tests exact set sizes, so treat ours as a starting point and change them to suit you.",
+    body: "These are our suggestions, not measured fact. Research on this kind of workout is thin. Two studies we read link better scores to a fast pace you can hold, with fewer breaks. No study we found tests exact set sizes, so treat ours as a starting point and change them to suit you.",
   },
   {
     title: "Who is behind it",
-    body: "WODVAULT is made by Tribe HQ. The notes are drafted with the help of AI, then checked against the sources above. When we find a mistake, we fix it.",
+    body: "WODVAULT is made by Tribe HQ, and the advice comes from us. The rules and results are checked against the sources above. When we find a mistake, we fix it.",
   },
   {
     title: "Before you start",
