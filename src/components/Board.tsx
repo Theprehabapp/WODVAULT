@@ -106,14 +106,14 @@ export default function Board({
         ))}
       </div>
 
-      <div className="mt-3 grid gap-2 sm:grid-cols-4">
+      <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
         <input
           type="search"
           value={f.name}
           onChange={set("name")}
           placeholder="Search a name"
           aria-label="Search a name"
-          className={`${field} sm:col-span-4`}
+          className={`${field} col-span-2 sm:col-span-4`}
         />
         <Select label="Age group" value={f.age} onChange={set("age")} options={pick("age")} />
         <Select label="Gym" value={f.gym} onChange={set("gym")} options={pick("gym")} />

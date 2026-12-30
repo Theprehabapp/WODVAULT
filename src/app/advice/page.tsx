@@ -12,11 +12,11 @@ const sections = [
   },
   {
     title: "How the field did",
-    body: "These lines are published results, with the source named under each one. Most come from Beyond the Whiteboard's analysis of Open scores. The rest come from a peer-reviewed study of Open scores from 2011 to 2022. That study only counts people who did every workout Rx, so its scores run higher than the whole field's.",
+    body: "These lines are published results, with the source named under each one. Most come from Beyond the Whiteboard's analysis of Open scores. The rest come from a peer-reviewed study of Open scores from 2011 to 2022. That study only counts people who did every workout Rx, so its scores run higher than the whole field's. We found no published results for Scaled, so Scaled notes don't quote any.",
   },
   {
     title: "Cues, tips and strategies",
-    body: "These are our suggestions, not measured fact. Research on this kind of workout is thin. Two studies we read link better scores to a fast pace you can hold, with fewer breaks. No study we found tests exact set sizes, so treat ours as a starting point and change them to suit you.",
+    body: "These are our suggestions, not measured fact. Research on this kind of workout is thin. Two studies we read link better scores to a fast pace you can hold, with fewer breaks. No study we found tests exact set sizes, so treat ours as a starting point and change them to suit you. Workouts from 2015 on have separate notes for Rx and Scaled.",
   },
   {
     title: "Who is behind it",
