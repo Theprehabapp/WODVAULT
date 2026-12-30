@@ -118,8 +118,8 @@ function Notes({ field, tips, strategies, cues, scaled }: NotesProps) {
       <section className="mt-10">
         <p className={kicker}>Three ways to attack it</p>
         <p className="mt-2 text-xs text-dim">
-          Set sizes and pacing are coaching judgement, not measured fact. Adjust them to you, and scale or stop if your form goes or something hurts.{" "}
-          <Link href="/advice" className="underline">How we write the advice</Link>
+          Set sizes and pacing are our suggestions, not measured fact. Adjust them to you, and scale or stop if your form goes or something hurts.{" "}
+          <Link href="/advice" className="underline">Where the advice comes from</Link>
         </p>
         <div className="mt-3 grid gap-3">
           {strategies.map((s, i) => (
