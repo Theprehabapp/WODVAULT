@@ -41,6 +41,18 @@ for (const w of workouts) {
   for (const p of body) if (!table.has(p)) problems.push(`${w.c}: Scaled workout has ${p} but the table doesn't`);
   for (const p of table) if (!body.has(p)) problems.push(`${w.c}: Scaled table has ${p} but the workout doesn't`);
 }
+// Scaled notes: every Scaled workout has a full set, and every load pair they mention is in that workout.
+const notes = read("coaching-scaled");
+const RX_ONLY = /double[- ]under|toes[- ]to[- ]bar|bar muscle/i;
+for (const [id, s] of Object.entries(scaled)) {
+  const n = notes[id];
+  if (!n || n.tips.length < 3 || n.strategies.length !== 3) { problems.push(`${id}: Scaled notes are missing or incomplete`); continue; }
+  const text = [...n.tips, ...n.strategies.flatMap((x) => [x.name, x.who, x.plan])].join(" ");
+  const loads = new Set([...s.body.matchAll(/([\d.]+\/[\d.]+)kg/g)].map((m) => m[1]));
+  for (const m of text.matchAll(/([\d.]+\/[\d.]+)kg/g)) if (!loads.has(m[1])) problems.push(`${id}: Scaled notes mention ${m[0]}, which isn't in the Scaled workout`);
+  if (RX_ONLY.test(text)) problems.push(`${id}: Scaled notes mention an Rx-only movement: ${text.match(RX_ONLY)[0]}`);
+}
+for (const id of Object.keys(notes)) if (!scaled[id]) problems.push(`${id}: in coaching-scaled.json but has no Scaled workout`);
 for (const id of Object.keys(scaled)) if (!workouts.some((w) => w.c === id)) problems.push(`${id}: in scaled.json but not a workout`);
 for (const id of Object.keys(facts)) if (!workouts.some((w) => w.c === id)) problems.push(`${id}: in facts.json but not a workout`);
 if (problems.length) { console.error(problems.join("\n")); process.exit(1); }
