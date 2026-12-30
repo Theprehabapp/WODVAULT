@@ -5,7 +5,7 @@ import Link from "next/link";
 import { TAGS, capMinutes, isStaged, type Workout } from "@/lib/workouts";
 import { matches, terms } from "@/lib/search";
 import type { WorkoutInfo } from "@/lib/standards";
-import { KeyFacts, Rules } from "@/components/KeyFacts";
+import { Details, KeyFacts } from "@/components/KeyFacts";
 import { ScaleSwitch, useScaled } from "@/components/ScaleSwitch";
 
 export interface MovementLink { slug: string; name: string; also: string }
@@ -194,7 +194,7 @@ function Panel({ w, info, onClock }: { w: Workout; info?: WorkoutInfo; onClock: 
       {info && (
         <div className="mt-4 grid gap-5">
           <KeyFacts info={info} scaled={scaled} />
-          <Rules info={info} scaled={scaled} />
+          <Details info={info} scaled={scaled} />
         </div>
       )}
       <div className="mt-4 flex flex-wrap gap-1.5">

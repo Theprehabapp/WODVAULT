@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Logo from "@/components/Logo";
+import { Fold, FoldGroup } from "@/components/Fold";
 import { display, kicker } from "@/components/ui";
 import { allStandards, getStandard, type StandardEntry } from "@/lib/standards";
 
@@ -43,10 +44,13 @@ function Group({ title, entries, name }: { title: string | null; entries: Standa
       </div>
       {earlier.length > 0 && (
         <div className="mt-6">
-          <p className={kicker}>Earlier wording</p>
-          <div className="mt-1 divide-y divide-line">
-            {earlier.map((e) => <div key={e.ids[0]} className="py-3"><Entry entry={e} name={name} /></div>)}
-          </div>
+          <FoldGroup>
+            <Fold title="Earlier wording" hint={earlier.length}>
+              <div className="divide-y divide-line">
+                {earlier.map((e) => <div key={e.ids[0]} className="py-3"><Entry entry={e} name={name} /></div>)}
+              </div>
+            </Fold>
+          </FoldGroup>
         </div>
       )}
     </section>

@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import type { WorkoutInfo } from "@/lib/standards";
-import { KeyFacts, Rules } from "@/components/KeyFacts";
+import { Details, KeyFacts } from "@/components/KeyFacts";
 
 // Rx or Scaled is remembered on this device, so someone who trains Scaled only picks it once.
 const KEY = "wv_scale";
@@ -43,7 +43,7 @@ export function ScaleSwitch({ info }: { info: WorkoutInfo }) {
   );
 }
 
-// The workout page: switch, workout, key facts and standards.
+// The workout page: switch, workout and key facts, then the detail in drop-downs.
 export default function WorkoutVersion({ body, info }: { body: string; info: WorkoutInfo | null }) {
   const scaled = useScaled();
   return (
@@ -51,10 +51,10 @@ export default function WorkoutVersion({ body, info }: { body: string; info: Wor
       {info && <div className="mt-6"><ScaleSwitch info={info} /></div>}
       <pre className="mt-3 whitespace-pre-wrap rounded-md border border-line bg-surface p-4 font-sans text-[15px] leading-relaxed text-paper">{(scaled && info?.scaled?.body) || body}</pre>
       {info && (
-        <section className="mt-4 grid gap-8">
+        <div className="mt-4 grid gap-8">
           <KeyFacts info={info} scaled={scaled} />
-          <Rules info={info} scaled={scaled} />
-        </section>
+          <Details info={info} scaled={scaled} title="The workout" />
+        </div>
       )}
     </>
   );
