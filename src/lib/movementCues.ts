@@ -4,6 +4,40 @@ import "server-only";
 // Paid content, server only. Order matters: specific patterns run before general ones,
 // and each match is removed from the text so "Dumbbell Snatches" doesn't also count as "Snatches".
 const LIBRARY: { name: string; re: RegExp; cues: string[] }[] = [
+  { name: "Burpee to the pull up bar", re: /burpees? to the pull up bar/gi, cues: [
+    "Put your hands down in the same spot each time, so you stand up right under the bar.",
+    "Jump only as high as the touch needs, with both arms going up together." ] },
+  { name: "Jumping chest to bar", re: /jumping chest to bar( pull ups?)?/gi, cues: [
+    "Jump first, pull second. Your legs should get you most of the way up.",
+    "Drive your elbows down and back at the top so your chest meets the bar.",
+    "Land with soft knees. Don't lower yourself slowly with your arms, because lots of those can leave you very sore." ] },
+  { name: "Jumping pull up", re: /jumping pull ups?/gi, cues: [
+    "Dip until your arms are straight, then jump. The legs do the work and the arms only guide you.",
+    "Look slightly up so your chin clears the bar without a reach.",
+    "Land with soft knees. Don't lower yourself slowly with your arms, because lots of those can leave you very sore." ] },
+  { name: "Hanging knee raise", re: /hanging knee raises?/gi, cues: [
+    "Push down on the bar with straight arms as your knees come up. It stops you swinging out of control.",
+    "Send your heels back behind the bar after each rep to start the next one.",
+    "Curl your knees towards your chest instead of just lifting your thighs." ] },
+  { name: "Single under", re: /single unders?/gi, cues: [
+    "Small bounces on the balls of your feet, with soft knees.",
+    "Keep your elbows by your sides and turn the rope from your wrists." ] },
+  { name: "Hand release push up", re: /hand release push ups?/gi, cues: [
+    "Squeeze your bum and stomach before you press, so your chest and hips leave the floor together.",
+    "Put your hands back down beside your chest, not up by your ears.",
+    "Lift your hands just clear of the floor. Anything bigger is wasted time." ] },
+  { name: "Bear crawl", re: /bear crawl/gi, cues: [
+    "Move the opposite hand and foot together, with short steps.",
+    "Keep your hips high and look at the floor just ahead of your hands." ] },
+  { name: "Front rack walking lunge", re: /front rack walking lunge/gi, cues: [
+    "Elbows up and chest tall, so the bar rests on your shoulders and not in your hands.",
+    "Step far enough that your front heel stays flat, then drive through it to stand." ] },
+  { name: "Dumbbell front rack lunge", re: /dumbbell front rack lunge/gi, cues: [
+    "Rest the dumbbell on your shoulder with the elbow under it, and keep your ribs down.",
+    "One weight on one side pulls you over. Squeeze your stomach and stay square to the front." ] },
+  { name: "Medicine ball step up", re: /medicine ball step ups?/gi, cues: [
+    "Hug the ball high on your chest so it can't touch your legs.",
+    "Put your whole foot on the box and stand up through that heel." ] },
   { name: "Burpee box jump over", re: /burpee box jump overs?/gi, cues: [
     "Fall into the burpee, don't lower yourself. Gravity is free.",
     "Pop up with your feet already close to the box so the jump starts from where you land.",

@@ -3,9 +3,9 @@ import Logo from "@/components/Logo";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getViewer } from "@/lib/access";
-import { getCoaching } from "@/lib/coaching";
+import { getCoaching, getScaledCoaching, type Coaching, type ScaledCoaching } from "@/lib/coaching";
 import { getInfo } from "@/lib/standards";
-import WorkoutVersion from "@/components/ScaleSwitch";
+import WorkoutVersion, { PickVersion } from "@/components/ScaleSwitch";
 import { cuesFor } from "@/lib/movementCues";
 import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
@@ -65,7 +65,7 @@ function Locked({ signedIn }: { signedIn: boolean }) {
       <ul className="mt-3 grid gap-1 text-sm text-dim">
         <li>Coaching cues for every movement</li>
         <li>Pacing and setup tips</li>
-        <li>Three strategies, from finish-the-workout to send-it</li>
+        <li>Three strategies, from finish-the-workout to send-it, for Rx and for Scaled from 2015 on</li>
         <li>Log your score, see your score to beat, climb the leaderboard</li>
       </ul>
       <div className="mt-5">
@@ -82,12 +82,71 @@ function Locked({ signedIn }: { signedIn: boolean }) {
   );
 }
 
+type NotesProps = ScaledCoaching & Pick<Coaching, "field"> & { cues: ReturnType<typeof cuesFor>; scaled?: boolean };
+
+// Paid notes for one version of the workout.
+function Notes({ field, tips, strategies, cues, scaled }: NotesProps) {
+  return (
+    <>
+      {field && (
+        <section className="mt-10">
+          <p className={kicker}>How the field did</p>
+          <p className="mt-3 text-[15px] leading-relaxed text-paper">{field.text}</p>
+          <p className="mt-2 text-xs text-dim">Source: {field.source}.</p>
+        </section>
+      )}
+      {scaled && <p className="mt-10 text-xs text-dim">These notes are for Scaled. We only show results we can source, and those are all Rx, so switch to Rx to see how the field did.</p>}
+      <section className={scaled ? "mt-6" : "mt-10"}>
+        <p className={kicker}>Coaching cues</p>
+        <div className="mt-3 grid gap-4">
+          {cues.map((m) => (
+            <div key={m.name}>
+              <h3 className="text-sm font-semibold text-paper">{m.name}</h3>
+              <ul className="mt-1.5 grid gap-1.5 text-[15px] leading-relaxed">
+                {m.cues.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+      <section className="mt-10">
+        <p className={kicker}>Tips</p>
+        <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
+          {tips.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3"><Rich text={c} /></li>)}
+        </ul>
+      </section>
+      <section className="mt-10">
+        <p className={kicker}>Three ways to attack it</p>
+        <p className="mt-2 text-xs text-dim">
+          Set sizes and pacing are coaching judgement, not measured fact. Adjust them to you, and scale or stop if your form goes or something hurts.{" "}
+          <Link href="/advice" className="underline">How we write the advice</Link>
+        </p>
+        <div className="mt-3 grid gap-3">
+          {strategies.map((s, i) => (
+            <div key={s.name} className="rounded-md border border-line bg-surface p-4">
+              <p className="font-mono text-[11px] text-dim">0{i + 1}</p>
+              <h3 className={`text-xl ${display}`}>{s.name}</h3>
+              <p className="mt-1 text-xs text-dim">{s.who}</p>
+              <p className="mt-2 text-[15px] leading-relaxed"><Rich text={s.plan} /></p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}
+
 async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
   const viewer = await getViewer();
   if (!viewer?.paid) return <Locked signedIn={!!viewer} />;
 
   const coaching = getCoaching(id);
-  const cues = cuesFor(workouts.find((x) => x.c === id)?.b ?? "");
+  const scaledCoaching = getScaledCoaching(id);
+  const scaledBody = getInfo(id)?.scaled?.body;
+  const rxNotes = coaching
+    ? <Notes {...coaching} cues={cuesFor(workouts.find((x) => x.c === id)?.b ?? "")} />
+    : <p className="mt-10 text-sm text-dim">Coaching notes for this workout are being checked against the official standards before they go up. Score logging and the leaderboard work now.</p>;
+  const scaledNotes = scaledCoaching && scaledBody ? <Notes {...scaledCoaching} cues={cuesFor(scaledBody)} scaled /> : null;
   const chain = repeatChain(id);
   const supabase = await createClient();
   // Men's or women's: start the form and the board on the division this athlete last logged.
@@ -143,55 +202,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
         </p>
       )}
 
-      {coaching ? (
-        <>
-          {coaching.field && (
-            <section className="mt-10">
-              <p className={kicker}>How the field did</p>
-              <p className="mt-3 text-[15px] leading-relaxed text-paper">{coaching.field.text}</p>
-              <p className="mt-2 text-xs text-dim">Source: {coaching.field.source}.</p>
-            </section>
-          )}
-          <section className="mt-10">
-            <p className={kicker}>Coaching cues</p>
-            <div className="mt-3 grid gap-4">
-              {cues.map((m) => (
-                <div key={m.name}>
-                  <h3 className="text-sm font-semibold text-paper">{m.name}</h3>
-                  <ul className="mt-1.5 grid gap-1.5 text-[15px] leading-relaxed">
-                    {m.cues.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </section>
-          <section className="mt-10">
-            <p className={kicker}>Tips</p>
-            <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
-              {coaching.tips.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3"><Rich text={c} /></li>)}
-            </ul>
-          </section>
-          <section className="mt-10">
-            <p className={kicker}>Three ways to attack it</p>
-            <p className="mt-2 text-xs text-dim">
-              Set sizes and pacing are coaching judgement, not measured fact. Adjust them to you, and scale or stop if your form goes or something hurts.{" "}
-              <Link href="/advice" className="underline">How we write the advice</Link>
-            </p>
-            <div className="mt-3 grid gap-3">
-              {coaching.strategies.map((s, i) => (
-                <div key={s.name} className="rounded-md border border-line bg-surface p-4">
-                  <p className="font-mono text-[11px] text-dim">0{i + 1}</p>
-                  <h3 className={`text-xl ${display}`}>{s.name}</h3>
-                  <p className="mt-1 text-xs text-dim">{s.who}</p>
-                  <p className="mt-2 text-[15px] leading-relaxed"><Rich text={s.plan} /></p>
-                </div>
-              ))}
-            </div>
-          </section>
-        </>
-      ) : (
-        <p className="mt-10 text-sm text-dim">Coaching notes for this workout are being checked against the official standards before they go up. Score logging and the leaderboard work now.</p>
-      )}
+      {rxNotes && scaledNotes ? <PickVersion rx={rxNotes} scaled={scaledNotes} /> : rxNotes}
 
       <section className="mt-12">
         <p className={kicker}>Score to beat</p>

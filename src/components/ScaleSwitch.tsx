@@ -59,3 +59,8 @@ export default function WorkoutVersion({ body, info }: { body: string; info: Wor
     </>
   );
 }
+
+// Shows the part that matches the switch. Both parts come ready-made from the server.
+export function PickVersion({ rx, scaled }: { rx: React.ReactNode; scaled: React.ReactNode }) {
+  return useScaled() ? scaled : rx;
+}

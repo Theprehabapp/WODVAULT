@@ -13,6 +13,8 @@ Scaled 2026-12-29: `content/scaled.json` holds the Scaled version of all 52 work
 - 19.2 and 18.3 tiebreaks: the scorecards say double-unders; Scaled does single-unders in the same place, so that set is used.
 - 2015 and 2016 ages: the 2015 and 2016 scorecards give 16 and 17 year olds their own Scaled version, so those years say 18 to 54.
 
+Scaled notes 2026-12-30: `content/coaching-scaled.json` holds tips and strategies for the 52 Scaled workouts. Loads, rep counts and rules come from `content/scaled.json`. Set sizes, round times and who each plan suits are coaching judgement, and no coach has read them yet. No published Scaled results were found (checked the 26.1 and 26.3 analyses, which cover Rx only), so none are quoted. Set-size reference for 22.3 and 23.1: the official class plans.
+
 | Workout | Status | Sources | Date | Notes |
 | --- | --- | --- | --- | --- |
 | 22.1 | verified (official), advice checked | official 22.1 Rx scorecard PDF (Games assets site, 2022-02); boxrox 22.1 standards | 2026-12-20 | Arms alternate every rep; no rebounding on box jump-overs; wall walk lines 60/55in and 10in |
