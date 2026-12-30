@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getViewer } from "@/lib/access";
 import { getCoaching } from "@/lib/coaching";
+import { getInfo } from "@/lib/standards";
+import WorkoutVersion from "@/components/ScaleSwitch";
 import { cuesFor } from "@/lib/movementCues";
 import { repeatChain, yearOf } from "@/lib/chain";
 import { createClient } from "@/lib/supabase/server";
@@ -11,7 +13,7 @@ import { workouts } from "@/lib/workouts";
 import { deleteScore } from "@/app/w/actions";
 import Rich from "@/components/Rich";
 import ScoreForm from "@/components/ScoreForm";
-import Board, { type BoardRow } from "@/components/Board";
+import Board, { type BoardOption, type BoardRow } from "@/components/Board";
 import { display, ghostBtn, kicker, primaryBtn } from "@/components/ui";
 
 export function generateStaticParams() {
@@ -46,27 +48,12 @@ export default async function WorkoutPage({ params }: PageProps<"/w/[id]">) {
       <p className={`mt-10 ${kicker}`}>{w.y}{w.r ? ` · Repeat of ${w.r}` : ""}</p>
       <h1 className={`mt-2 text-5xl ${display}`}>{w.c}</h1>
       <p className="mt-1 text-lg text-paper">{w.n}</p>
-      <pre className="mt-6 whitespace-pre-wrap rounded-md border border-line bg-surface p-4 font-sans text-[15px] leading-relaxed text-paper">{w.b}</pre>
+      <WorkoutVersion body={w.b} info={getInfo(w.c)} />
       {w.k && <p className="mt-2 text-sm text-warn">{w.k}</p>}
-      <Standards id={w.c} />
       <Suspense fallback={<p className="mt-10 text-dim">Loading...</p>}>
         <Member id={w.c} tiebreak={/tiebreak/i.test(w.b)} />
       </Suspense>
     </main>
-  );
-}
-
-function Standards({ id }: { id: string }) {
-  const list = getCoaching(id)?.standards;
-  if (!list?.length) return null;
-  return (
-    <section className="mt-8">
-      <p className={kicker}>Movement standards</p>
-      <ul className="mt-3 grid gap-2.5 text-[15px] leading-relaxed">
-        {list.map((c) => <li key={c} className="border-l-2 border-line-2 pl-3">{c}</li>)}
-      </ul>
-      <p className="mt-2 text-xs text-dim">A summary. The official standards for that year are the final word.</p>
-    </section>
   );
 }
 
@@ -103,21 +90,37 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
   const cues = cuesFor(workouts.find((x) => x.c === id)?.b ?? "");
   const chain = repeatChain(id);
   const supabase = await createClient();
+  // Men's or women's: start the form and the board on the division this athlete last logged.
+  const { data: last } = await supabase
+    .from("scores")
+    .select("division")
+    .eq("user_id", viewer.userId)
+    .not("division", "is", null)
+    .order("created_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  const myDivision = last?.division === "men" || last?.division === "women" ? (last.division as "men" | "women") : null;
   const [{ data: wRow }, { data: mine }, ...boards] = await Promise.all([
     supabase.from("workouts").select("score_type, time_cap_seconds").eq("id", id).maybeSingle(),
     supabase
       .from("scores")
-      .select("id, workout_id, scale, raw, comparable, done_on, notes")
+      .select("id, workout_id, scale, division, raw, comparable, done_on, notes")
       .eq("user_id", viewer.userId)
       .in("workout_id", chain)
       .order("done_on", { ascending: false }),
-    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard", { p_workout: id, p_scale: s, p_limit: 100 })),
+    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard_filtered", { p_workout: id, p_scale: s, p_limit: 100, p_division: myDivision ?? "" })),
+    ...(["rx", "scaled", "foundations"] as const).map((s) => supabase.rpc("leaderboard_options", { p_workout: id, p_scale: s })),
   ]);
   const scoreType = wRow?.score_type ?? "reps";
   const rows: Record<string, BoardRow[]> = {
     rx: (boards[0].data ?? []) as BoardRow[],
     scaled: (boards[1].data ?? []) as BoardRow[],
     foundations: (boards[2].data ?? []) as BoardRow[],
+  };
+  const options: Record<string, BoardOption[]> = {
+    rx: (boards[3].data ?? []) as BoardOption[],
+    scaled: (boards[4].data ?? []) as BoardOption[],
+    foundations: (boards[5].data ?? []) as BoardOption[],
   };
 
   // Score to beat: your best on this workout or any repeat of it, per division.
@@ -211,7 +214,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
 
       <section className="mt-10">
         <p className={kicker}>Log a score</p>
-        <div className="mt-3"><ScoreForm workout={id} scoreType={scoreType} capSeconds={wRow?.time_cap_seconds ?? null} tiebreak={tiebreak} today={today} /></div>
+        <div className="mt-3"><ScoreForm workout={id} scoreType={scoreType} capSeconds={wRow?.time_cap_seconds ?? null} tiebreak={tiebreak} today={today} division={myDivision} /></div>
       </section>
 
       {!!mine?.length && (
@@ -221,7 +224,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
             {mine.map((m) => (
               <li key={m.id} className="flex items-center gap-3 py-2.5 text-sm">
                 <span className="w-24 font-mono text-xs text-dim">{m.done_on}</span>
-                <span className="w-16 text-xs uppercase tracking-widest text-dim">{scaleName[m.scale]}</span>
+                <span className="w-16 text-xs uppercase tracking-widest text-dim">{scaleName[m.scale]}{m.division ? ` ${m.division === "men" ? "M" : "W"}` : ""}</span>
                 <span className="flex-1 text-paper">
                   {showScore(m.raw, scoreType)}
                   {m.workout_id !== id && <span className="ml-2 text-xs text-dim">on {m.workout_id}</span>}
@@ -240,7 +243,7 @@ async function Member({ id, tiebreak }: { id: string; tiebreak: boolean }) {
       <section className="mt-10">
         <p className={kicker}>Leaderboard</p>
         <p className="mt-1 text-xs text-dim">WODVAULT athletes only. Best score per athlete.</p>
-        <div className="mt-3"><Board rows={rows} /></div>
+        <div className="mt-3"><Board workout={id} rows={rows} options={options} initialDivision={myDivision ?? ""} /></div>
       </section>
     </>
   );

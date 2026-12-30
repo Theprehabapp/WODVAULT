@@ -13,6 +13,7 @@ export interface ScoreState {
 const Input = z.object({
   workout: z.string().min(1).max(10),
   scale: z.enum(["rx", "scaled", "foundations"]),
+  division: z.enum(["men", "women"], "Pick men's or women's"),
   score: z.string().trim().min(1, "Enter your score").max(20),
   tiebreak: z.string().trim().max(10).optional(),
   done_on: z.iso.date(),
@@ -56,6 +57,7 @@ export async function logScore(_: ScoreState, form: FormData): Promise<ScoreStat
     user_id: user.id,
     workout_id: v.workout,
     scale: v.scale,
+    division: v.division,
     raw: v.score,
     comparable,
     tiebreak_seconds: tb,
@@ -73,4 +75,43 @@ export async function deleteScore(form: FormData) {
   const supabase = await createClient();
   await supabase.from("scores").delete().eq("id", id.data); // RLS limits this to the athlete's own rows
   refresh();
+}
+
+const BoardQuery = z.object({
+  workout: z.string().min(1).max(10),
+  scale: z.enum(["rx", "scaled", "foundations"]),
+  name: z.string().trim().max(40).default(""),
+  age: z.string().trim().max(10).default(""),
+  gym: z.string().trim().max(120).default(""),
+  region: z.string().trim().max(120).default(""),
+  division: z.enum(["", "men", "women"]).default(""),
+});
+
+export interface FilteredRow {
+  rank: number;
+  athlete: string;
+  gym: string | null;
+  region: string | null;
+  age_group: string | null;
+  division: "men" | "women" | null;
+  raw: string;
+  is_me: boolean;
+}
+
+// Leaderboard with filters. Access is checked in the database function (paid members only).
+export async function filterBoard(input: z.input<typeof BoardQuery>): Promise<FilteredRow[]> {
+  const q = BoardQuery.safeParse(input);
+  if (!q.success) return [];
+  const supabase = await createClient();
+  const { data } = await supabase.rpc("leaderboard_filtered", {
+    p_workout: q.data.workout,
+    p_scale: q.data.scale,
+    p_name: q.data.name,
+    p_age: q.data.age,
+    p_gym: q.data.gym,
+    p_region: q.data.region,
+    p_limit: 200,
+    p_division: q.data.division,
+  });
+  return (data ?? []) as FilteredRow[];
 }
